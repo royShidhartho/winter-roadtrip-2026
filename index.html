@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winter Road Trip 2026</title>
+<meta name="description" content="Family road trip map: Lubbock to Portland, Dec 21 to Jan 2. Stops, weather, photos, and what to wear.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
+<style>
+/* Layout: stop list on the left, sticky map on the right; on phones the map sits on top */
+:root{
+  --bg:#eef1f6; --panel:#ffffff; --ink:#18223a; --muted:#5b6780; --line:#d5dbe6;
+  --accent:#c2336b; --warn:#a8410f; --warn-bg:#fdebdd;
+  --display:"Outfit","Avenir Next",system-ui,sans-serif;
+  --body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0f1524;--panel:#192238;--ink:#e9edf6;--muted:#a0abc2;--line:#2f3b57;--accent:#ff7fae;--warn:#ffa873;--warn-bg:#3b2414;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0f1524;--panel:#192238;--ink:#e9edf6;--muted:#a0abc2;--line:#2f3b57;--accent:#ff7fae;--warn:#ffa873;--warn-bg:#3b2414;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
+a{color:var(--accent)}
+header{padding:20px 18px 12px;max-width:1400px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+h1{font:700 clamp(26px,4vw,38px)/1.1 var(--display);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 6px}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:600 14px var(--body);padding:7px 13px;border-radius:999px;cursor:pointer;display:flex;align-items:center;gap:7px}
+.chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.head:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1400px;margin:0 auto;padding:0 18px 48px;display:grid;grid-template-columns:minmax(340px,460px) 1fr;gap:18px;align-items:start}
+#map{position:sticky;top:12px;height:calc(100vh - 24px);min-height:420px;border-radius:14px;border:1px solid var(--line);order:2;z-index:0;background:var(--panel)}
+#list{display:flex;flex-direction:column;gap:10px;min-width:0}
+.dayhead{display:flex;align-items:baseline;gap:10px;margin:14px 2px 0;font:700 18px var(--display)}
+.dayhead:first-child{margin-top:0}
+.dayhead i{width:12px;height:12px;border-radius:50%;flex:none;align-self:center}
+.dayhead span{font:400 14px var(--body);color:var(--muted)}
+.warn{background:var(--warn-bg);border-left:4px solid var(--warn);color:var(--ink);padding:9px 12px;border-radius:0 8px 8px 0;font-size:14.5px}
+.warn b{color:var(--warn)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card.open{border-color:var(--ink)}
+.head{all:unset;box-sizing:border-box;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;width:100%;padding:12px 14px;cursor:pointer}
+.num{width:30px;height:30px;border-radius:50%;color:#fff;font:700 14px var(--display);display:grid;place-items:center}
+.name{font:700 16.5px/1.25 var(--display)}
+.meta{font-size:13.5px;color:var(--muted)}
+.temp{text-align:right;font:700 15px var(--display);font-variant-numeric:tabular-nums;white-space:nowrap}
+.temp small{display:block;font:600 11px var(--body);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.body{display:none;padding:0 14px 14px;flex-direction:column;gap:12px}
+.card.open .body{display:flex}
+.label{font:700 12px var(--body);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:5px}
+.photos{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:10px}
+.photos figure{margin:0;flex:none;width:min(86%,340px);scroll-snap-align:start}
+.photos img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block;background:var(--line)}
+.photos figcaption{font-size:11.5px;color:var(--muted);padding-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.photos figcaption a{color:inherit}
+.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw span{display:flex;align-items:center;gap:6px;font:600 13.5px var(--body);border:1px solid var(--line);border-radius:999px;padding:4px 11px 4px 5px}
+.sw i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(128,128,128,.45)}
+.why{font-size:14.5px;margin:6px 0 0}
+ul.notes{margin:0;padding-left:19px;font-size:14.5px;display:flex;flex-direction:column;gap:4px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{font:700 14px var(--body);text-decoration:none;padding:8px 13px;border-radius:9px;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.sleep{font-size:14px;font-weight:600}
+.pin{border-radius:50%;color:#fff;font:700 12px/24px var(--display);text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+.pin.sel{outline:3px solid #18223a;outline-offset:1px}
+footer{max-width:1400px;margin:0 auto;padding:0 18px 40px;color:var(--muted);font-size:13px}
+@media (max-width:820px){
+  .wrap{grid-template-columns:1fr}
+  #map{position:sticky;top:0;height:42vh;min-height:260px;order:0;border-radius:0 0 14px 14px;margin:0 -18px;border-width:0 0 1px}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Winter Road Trip: Lubbock to Portland</h1>
+  <p class="sub">Dec 21, 2026 to Jan 2, 2027 · 20 stops · tap a stop for weather, photos, and what to wear</p>
+  <div class="chips" id="chips" role="group" aria-label="Filter by day"></div>
+</header>
+<div class="wrap">
+  <div id="map" aria-label="Map of all stops"></div>
+  <div id="list"></div>
+</div>
+<footer>
+  Weather shows typical late-December highs and lows until a date is within 16 days, then a live forecast from Open-Meteo. Lines on the map connect stops in order and are not driving routes.
+  Photos are from Wikimedia Commons under the license shown on each. Map data © OpenStreetMap contributors.
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="stops.js"></script>
+<script>
+const DAYS = {
+  "2026-12-21": {label:"Mon, Dec 21", sub:"Lubbock to Flagstaff · about 8.5 h driving", color:"#c2336b"},
+  "2026-12-22": {label:"Tue, Dec 22", sub:"Flagstaff to Las Vegas · about 8.5 h driving", color:"#e07a12",
+    warn:"<b>This day is too full.</b> Grand Canyon, Page, and Lake Mead add up to about 8.5 hours of driving, and there are under 10 hours of daylight (sunrise 7:30 AM, sunset 5:15 PM). Pick the Grand Canyon plus Horseshoe Bend, and plan to reach Las Vegas after dark."},
+  "2026-12-23": {label:"Wed, Dec 23", sub:"Las Vegas to Bakersfield · about 7 h driving", color:"#8a5cd0"},
+  "2026-12-24": {label:"Thu, Dec 24", sub:"Sequoia day trip · about 5 h driving round trip", color:"#1f8a5b"},
+  "2026-12-25": {label:"Fri, Dec 25", sub:"Bakersfield to Pacifica by the coast · about 6.5 h driving", color:"#1c7fc4",
+    warn:"<b>Christmas Day:</b> many restaurants, shops, and visitor centers are closed. Fuel up and pack food."},
+  "2026-12-26": {label:"Sat, Dec 26", sub:"San Francisco, then north to Oregon · about 10 h driving", color:"#0c8f98",
+    warn:"<b>Long drive:</b> San Francisco to Portland is about 635 miles. Decide whether to drive it in one day or stop overnight on the way."},
+  "2027-01-02": {label:"Sat, Jan 2", sub:"Fly home from Portland", color:"#4b5a7a"}
+};
+const WMO = c => c===0?"Clear":c<=2?"Partly cloudy":c===3?"Cloudy":c<=48?"Fog":c<=57?"Drizzle":c<=67?"Rain":c<=77?"Snow":c<=82?"Rain showers":c<=86?"Snow showers":"Thunderstorms";
+const esc = s => String(s).replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const KIND = {start:"Start", park:"Park", sight:"Sight", stay:"Overnight stay", end:"Fly out"};
+const list = document.getElementById("list"), chips = document.getElementById("chips");
+const map = L.map("map", {scrollWheelZoom:true});
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:18, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+
+const path = [];
+STOPS.forEach((s, i) => {
+  path.push([s.lat, s.lon]);
+  if (s.name.startsWith("Sequoia")) path.push([STOPS[i-1].lat, STOPS[i-1].lon]); // day trip returns to Bakersfield
+});
+L.polyline(path, {color:"#18223a", weight:2.5, opacity:.65, dashArray:"6 7"}).addTo(map);
+
+const markers = {}, cards = {};
+let lastDay = null;
+STOPS.forEach(s => {
+  const d = DAYS[s.day];
+  if (s.day !== lastDay) {
+    lastDay = s.day;
+    const h = document.createElement("div"); h.className = "dayhead"; h.dataset.day = s.day;
+    h.innerHTML = `<i style="background:${d.color}"></i>${d.label}<span>${esc(d.sub)}</span>`;
+    list.append(h);
+    if (d.warn) { const w = document.createElement("div"); w.className = "warn"; w.dataset.day = s.day; w.innerHTML = d.warn; list.append(w); }
+  }
+  const c = document.createElement("article"); c.className = "card"; c.dataset.day = s.day; c.id = "stop-" + s.n;
+  c.innerHTML = `
+    <button class="head" aria-expanded="false" aria-controls="body-${s.n}">
+      <span class="num" style="background:${d.color}">${s.n}</span>
+      <span><span class="name">${esc(s.name)}</span><br><span class="meta">${KIND[s.kind]} · <span class="sky">${esc(s.sky)}</span></span></span>
+      <span class="temp"><span class="hl">${s.hi}° / ${s.lo}°F</span><small class="src">Typical</small></span>
+    </button>
+    <div class="body" id="body-${s.n}">
+      ${s.sleep ? `<div class="sleep">Sleeping here: ${esc(s.sleep)}</div>` : ""}
+      ${s.photos.length ? `<div class="photos">${s.photos.map(p => `<figure><img loading="lazy" data-src="${esc(p.src)}" alt="${esc(s.name)}"><figcaption><a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.credit)} · ${esc(p.license)}</a></figcaption></figure>`).join("")}</div>` : ""}
+      <div><div class="label">What to wear</div>
+        <div class="sw">${s.wear.map(([n, hex]) => `<span><i style="background:${hex}"></i>${esc(n)}</span>`).join("")}</div>
+        <p class="why">${esc(s.why)}</p></div>
+      <div><div class="label">Good to know</div><ul class="notes">${s.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul></div>
+      <div class="btns">
+        <a class="btn primary" href="${esc(s.maps)}" target="_blank" rel="noopener">Photos on Google Maps</a>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lon}" target="_blank" rel="noopener">Directions</a>
+      </div>
+    </div>`;
+  list.append(c); cards[s.n] = c;
+  c.querySelector(".head").addEventListener("click", () => select(s.n, !c.classList.contains("open"), true));
+  const m = L.marker([s.lat, s.lon], {title:s.name, icon:L.divIcon({className:"", iconSize:[28,28], iconAnchor:[14,14], html:`<div class="pin" style="background:${d.color};width:28px;height:28px">${s.n}</div>`})}).addTo(map);
+  m.on("click", () => { select(s.n, true, false); cards[s.n].scrollIntoView({behavior:"smooth", block:"start"}); });
+  markers[s.n] = m;
+});
+
+function select(n, open, fly) {
+  Object.entries(cards).forEach(([k, c]) => {
+    const on = open && +k === n;
+    c.classList.toggle("open", on);
+    c.querySelector(".head").setAttribute("aria-expanded", on);
+    markers[k].getElement()?.firstChild.classList.toggle("sel", on);
+    if (on) c.querySelectorAll("img[data-src]").forEach(i => { i.src = i.dataset.src; i.removeAttribute("data-src"); });
+  });
+  const s = STOPS[n-1];
+  if (open && fly) map.flyTo([s.lat, s.lon], Math.max(map.getZoom(), 8), {duration:.8});
+}
+
+function filter(day) {
+  [...list.children].forEach(el => el.style.display = (!day || el.dataset.day === day) ? "" : "none");
+  const shown = STOPS.filter(s => !day || s.day === day);
+  Object.entries(markers).forEach(([k, m]) => m.setOpacity(!day || STOPS[k-1].day === day ? 1 : .3));
+  map.fitBounds(L.latLngBounds(shown.map(s => [s.lat, s.lon])).pad(.15), {maxZoom:10});
+  chips.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", (b.dataset.day || "") === (day || "")));
+}
+[["", "All days"], ...Object.entries(DAYS).map(([k, v]) => [k, v.label.split(", ")[1], v.color])].forEach(([k, t, col]) => {
+  const b = document.createElement("button"); b.className = "chip"; b.dataset.day = k;
+  b.innerHTML = (col ? `<i style="background:${col}"></i>` : "") + t;
+  b.addEventListener("click", () => filter(k)); chips.append(b);
+});
+filter(""); select(1, true, false);
+
+// Live forecast replaces the typical values for stops within the forecast window
+(async () => {
+  const iso = d => d.toISOString().slice(0, 10), now = new Date();
+  const lim = iso(new Date(now.getTime() + 15 * 864e5)), today = iso(now);
+  const near = STOPS.filter(s => s.day >= today && s.day <= lim);
+  if (!near.length) return;
+  try {
+    const u = "https://api.open-meteo.com/v1/forecast?latitude=" + near.map(s => s.lat).join(",") + "&longitude=" + near.map(s => s.lon).join(",") +
+      "&daily=temperature_2m_max,temperature_2m_min,weather_code&temperature_unit=fahrenheit&timezone=auto&start_date=" + near[0].day + "&end_date=" + near[near.length-1].day;
+    let r = await (await fetch(u)).json(); if (!Array.isArray(r)) r = [r];
+    near.forEach((s, i) => {
+      const d = r[i].daily, k = d.time.indexOf(s.day); if (k < 0 || d.temperature_2m_max[k] == null) return;
+      const c = cards[s.n];
+      c.querySelector(".hl").textContent = Math.round(d.temperature_2m_max[k]) + "° / " + Math.round(d.temperature_2m_min[k]) + "°F";
+      c.querySelector(".src").textContent = "Forecast";
+      c.querySelector(".sky").textContent = WMO(d.weather_code[k]);
+    });
+  } catch (e) { /* keep typical values */ }
+})();
+</script>
+</body>
+</html>

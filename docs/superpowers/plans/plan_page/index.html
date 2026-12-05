@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road Trip Site Plan</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: one column, day strip on top, build flow second, details last */
+:root{
+  --bg:#f3f5f4; --panel:#ffffff; --ink:#1c2a2e; --muted:#5d6d70; --line:#cfd8d6;
+  --accent:#0f6e7a; --warn:#b4451f; --warn-bg:#fbe9e1;
+  --display:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#121a1c; --panel:#1b2629; --ink:#e6eeed; --muted:#9bb0b1; --line:#34464a; --accent:#5cc4d0; --warn:#f0916b; --warn-bg:#3a2219; color-scheme:dark; }
+}
+:root[data-theme="dark"]{ --bg:#121a1c; --panel:#1b2629; --ink:#e6eeed; --muted:#9bb0b1; --line:#34464a; --accent:#5cc4d0; --warn:#f0916b; --warn-bg:#3a2219; color-scheme:dark; }
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
+main{max-width:1040px;margin:0 auto;padding:28px 18px 56px;display:flex;flex-direction:column;gap:28px}
+h1{font:700 30px/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:600 19px/1.2 var(--display);margin:0 0 10px}
+p{margin:0;max-width:68ch}
+.sub{color:var(--muted)}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.day{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.day b{font:600 15px var(--display);color:var(--accent)}
+.day ol{margin:0;padding-left:18px;font-size:14px}
+.day .sleep{font-size:13px;color:var(--muted);margin-top:auto}
+.day.warn{border-color:var(--warn);background:var(--warn-bg)}
+.day.warn b{color:var(--warn)}
+.scroll{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px}
+svg{display:block;min-width:820px;width:100%;height:auto;color:var(--ink)}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted)}
+ul.steps{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+ul.steps label{display:flex;gap:8px;align-items:flex-start}
+.flag{border-left:4px solid var(--warn);background:var(--warn-bg);padding:8px 12px;border-radius:0 6px 6px 0}
+.flags{display:flex;flex-direction:column;gap:8px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Winter road trip map site: plan</h1>
+  <p class="sub">Dec 21 – Jan 2 · Lubbock to Portland · a public page the family opens on a phone. Nothing is built or published until you say go.</p>
+</header>
+
+<section>
+  <h2>The trip the site will show</h2>
+  <div class="days">
+    <div class="day"><b>Dec 21</b><ol><li>Lubbock, TX</li><li>Petrified Forest</li></ol><span class="sleep">Sleep: Flagstaff</span></div>
+    <div class="day warn"><b>Dec 22 · too full</b><ol><li>Grand Canyon</li><li>Horseshoe Bend</li><li>Page (Coppermine Rd)</li><li>The Wave / Kanab</li><li>Lake Mead</li><li>Las Vegas</li></ol><span class="sleep">Sleep: North Las Vegas</span></div>
+    <div class="day"><b>Dec 23</b><ol><li>Red Rock Canyon</li><li>Death Valley</li></ol><span class="sleep">Sleep: Bakersfield</span></div>
+    <div class="day"><b>Dec 24</b><ol><li>Sequoia (day trip)</li></ol><span class="sleep">Sleep: Bakersfield</span></div>
+    <div class="day"><b>Dec 25</b><ol><li>Big Sur</li><li>Natural Bridges</li></ol><span class="sleep">Sleep: Pacifica</span></div>
+    <div class="day"><b>Dec 26</b><ol><li>San Francisco</li><li>Muir Woods</li><li>Drive north</li></ol><span class="sleep">Sleep: Portland area</span></div>
+    <div class="day"><b>Dec 27 – Jan 2</b><ol><li>Oregon week</li><li>Fly out of PDX, Jan 2</li></ol><span class="sleep">Base: Portland area</span></div>
+  </div>
+</section>
+
+<section class="flags">
+  <h2>Things I will flag on the site, not change</h2>
+  <div class="flag"><b>Dec 22:</b> about 8.5 hours of driving and under 10 hours of daylight, before any stop. Something has to give.</div>
+  <div class="flag"><b>The Wave:</b> lottery permit only, and a 6-mile hike. Shown as "permit required".</div>
+  <div class="flag"><b>Sequoia:</b> tire chains may be required in late December and roads can close.</div>
+  <p class="sub">Stops with no overnight stay are assigned to days by me; tell me if a stop belongs on another day.</p>
+</section>
+
+<section>
+  <h2>How it gets built</h2>
+  <figure>
+  <div class="scroll">
+  <svg viewBox="0 0 960 330" role="img" aria-label="Six build steps from research to a live public site, with four gates">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+    <g font-family="Public Sans, system-ui, sans-serif" fill="currentColor">
+      <g fill="none" stroke="currentColor" stroke-width="1.4">
+        <rect x="20" y="40" width="250" height="90" rx="8"/><rect x="355" y="40" width="250" height="90" rx="8"/><rect x="690" y="40" width="250" height="90" rx="8"/>
+        <rect x="20" y="215" width="250" height="90" rx="8"/><rect x="355" y="215" width="250" height="90" rx="8"/><rect x="690" y="215" width="250" height="90" rx="8"/>
+        <path d="M270,85 H352" marker-end="url(#ar)"/><path d="M605,85 H687" marker-end="url(#ar)"/>
+        <path d="M815,130 V172 H145 V212" marker-end="url(#ar)"/>
+        <path d="M270,260 H352" marker-end="url(#ar)"/><path d="M605,260 H687" marker-end="url(#ar)"/>
+      </g>
+      <g font-size="14" font-weight="600">
+        <text x="34" y="64">1 · Research</text><text x="369" y="64">2 · Write stops.json</text><text x="704" y="64">3 · Build the page</text>
+        <text x="34" y="239">4 · Check locally</text><text x="369" y="239">5 · Publish to GitHub</text><text x="704" y="239">6 · Check live site</text>
+      </g>
+      <g font-size="12">
+        <text x="34" y="86">In: your stop list, Airbnb dates</text><text x="34" y="104">Out: coordinates, weather normals,</text><text x="34" y="120">licensed photos, permit rules</text>
+        <text x="369" y="86">In: research</text><text x="369" y="104">Out: one data file, 19 stops</text><text x="369" y="120">with weather, photos, colors</text>
+        <text x="704" y="86">In: stops.json</text><text x="704" y="104">Out: map, day filter, stop cards</text><text x="704" y="120">with swatches and forecast</text>
+        <text x="34" y="261">In: the page on this Mac</text><text x="34" y="279">Out: every pin, photo, link</text><text x="34" y="295">works; phone width is usable</text>
+        <text x="369" y="261">In: checked page</text><text x="369" y="279">Out: public repo, branch</text><text x="369" y="295">gh-pages, Pages turned on</text>
+        <text x="704" y="261">In: public link</text><text x="704" y="279">Out: link to send the family</text>
+      </g>
+      <g font-size="12" font-weight="600" fill="#b4451f">
+        <text x="20" y="24">G1 your go-ahead ▸</text>
+        <text x="282" y="250">G2 + G3</text>
+        <text x="808" y="324" text-anchor="middle">G4 after this step</text>
+      </g>
+    </g>
+  </svg>
+  </div>
+  <figcaption>Six steps, left to right then down. Gates are in orange; their rules are in the table below.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Gates</h2>
+  <div class="scroll" style="padding:0"><table>
+    <tr><th>Gate</th><th>Rule</th></tr>
+    <tr><td>G1 Go-ahead</td><td>You approve this plan. Nothing is built before that.</td></tr>
+    <tr><td>G2 Local check</td><td>All pins and photos load, no page errors, usable on a 375 px phone screen.</td></tr>
+    <tr><td>G3 Privacy</td><td>No Airbnb addresses, listing photos, faces, or personal email anywhere in the repo.</td></tr>
+    <tr><td>G4 Live check</td><td>The public link passes the same checks as G2.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>What each stop card shows</h2>
+  <div class="scroll" style="padding:0"><table>
+    <tr><th>Part</th><th>Source</th></tr>
+    <tr><td>Weather</td><td>Typical late-December high / low and conditions. A live forecast replaces it once the date is close enough.</td></tr>
+    <tr><td>Photos</td><td>2–3 openly licensed photos with credits, plus a button to the Google Maps photos for that place.</td></tr>
+    <tr><td>What to wear</td><td>3–4 color swatches picked to stand out against the backdrop (red rock, snow, redwoods, coast), with a one-line reason.</td></tr>
+    <tr><td>Notes</td><td>Permits, chains, drive time to the next stop.</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Steps</h2>
+  <ul class="steps">
+    <li><label><input type="checkbox" id="s1" disabled> 1. Research coordinates, 1501 Coppermine Rd, permits, winter road rules, weather normals, photos</label></li>
+    <li><label><input type="checkbox" id="s2" disabled> 2. Write stops.json</label></li>
+    <li><label><input type="checkbox" id="s3" disabled> 3. Build index.html</label></li>
+    <li><label><input type="checkbox" id="s4" disabled> 4. Check locally (desktop and phone width)</label></li>
+    <li><label><input type="checkbox" id="s5" disabled> 5. Create public repo, push gh-pages, turn on Pages</label></li>
+    <li><label><input type="checkbox" id="s6" disabled> 6. Check the live link</label></li>
+  </ul>
+</section>
+</main>
+</body>
+</html>
