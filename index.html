@@ -66,6 +66,12 @@ ul.notes{margin:0;padding-left:19px;font-size:14.5px;display:flex;flex-direction
 .btn{font:700 14px var(--body);text-decoration:none;padding:8px 13px;border-radius:9px;border:1.5px solid var(--ink);color:var(--ink)}
 .btn.primary{background:var(--ink);color:var(--bg)}
 .sleep{font-size:14px;font-weight:600}
+.drive{font-size:14.5px;background:var(--bg);border-radius:8px;padding:7px 10px}
+.wxtext{font-size:14.5px}
+.van{max-width:1400px;margin:0 auto 14px;padding:0 18px}
+.van summary{cursor:pointer;font:700 15px var(--body);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.van summary span{font-weight:400;color:var(--muted)}
+.van ul{margin:10px 0 0;padding-left:22px;font-size:14.5px;display:flex;flex-direction:column;gap:5px;max-width:80ch}
 .pin{border-radius:50%;color:#fff;font:700 12px/24px var(--display);text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.5)}
 .pin.sel{outline:3px solid #18223a;outline-offset:1px}
 footer{max-width:1400px;margin:0 auto;padding:0 18px 40px;color:var(--muted);font-size:13px}
@@ -81,27 +87,38 @@ footer{max-width:1400px;margin:0 auto;padding:0 18px 40px;color:var(--muted);fon
   <p class="sub">Dec 21, 2026 to Jan 2, 2027 · 20 stops · tap a stop for weather, photos, and what to wear</p>
   <div class="chips" id="chips" role="group" aria-label="Filter by day"></div>
 </header>
+<details class="van"><summary>Driving a van with 10 people: <span id="tot"></span></summary>
+  <ul>
+    <li>Ten people plus winter luggage fits a 15-passenger van better than a 12-passenger one. Ask the rental company what license and insurance it needs.</li>
+    <li>Fuel: at about 15 miles per gallon, the whole route uses roughly <span id="gal"></span> gallons. Fill up before Death Valley and before the Page to Las Vegas stretch.</li>
+    <li>Tire chains: rent a set that fits the van's tire size before Sequoia, and keep them for the drive into Oregon and any Mt. Hood trip.</li>
+    <li>High-roof vans do not fit most parking garages in Las Vegas and San Francisco; use surface lots.</li>
+    <li>National park entry is charged per vehicle, so one van pays once at each park.</li>
+    <li>Plan a 15-minute stop every 2 hours; with 10 people, stops take longer than you expect.</li>
+  </ul></details>
 <div class="wrap">
   <div id="map" aria-label="Map of all stops"></div>
   <div id="list"></div>
 </div>
 <footer>
-  Weather shows typical late-December highs and lows until a date is within 16 days, then a live forecast from Open-Meteo. Lines on the map connect stops in order and are not driving routes.
+  Weather shows typical values for the same week of the year until a date is within 16 days, then a live forecast from Open-Meteo. Typical highs and rain or snow odds come from Open-Meteo records for 2016 to 2025; lows are long-term station averages.
+  Routes and distances are road routes from the OSRM routing engine on OpenStreetMap data. Its times run slower than phone navigation for a car, which suits a full van with short breaks; check live navigation on the day.
   Photos are from Wikimedia Commons under the license shown on each. Map data © OpenStreetMap contributors.
 </footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="stops.js"></script>
+<script src="routes.js"></script>
 <script>
 const DAYS = {
-  "2026-12-21": {label:"Mon, Dec 21", sub:"Lubbock to Flagstaff · about 8.5 h driving", color:"#c2336b"},
-  "2026-12-22": {label:"Tue, Dec 22", sub:"Flagstaff to Las Vegas · about 8.5 h driving", color:"#e07a12",
-    warn:"<b>This day is too full.</b> Grand Canyon, Page, and Lake Mead add up to about 8.5 hours of driving, and there are under 10 hours of daylight (sunrise 7:30 AM, sunset 5:15 PM). Pick the Grand Canyon plus Horseshoe Bend, and plan to reach Las Vegas after dark."},
-  "2026-12-23": {label:"Wed, Dec 23", sub:"Las Vegas to Bakersfield · about 7 h driving", color:"#8a5cd0"},
-  "2026-12-24": {label:"Thu, Dec 24", sub:"Sequoia day trip · about 5 h driving round trip", color:"#1f8a5b"},
-  "2026-12-25": {label:"Fri, Dec 25", sub:"Bakersfield to Pacifica by the coast · about 6.5 h driving", color:"#1c7fc4",
+  "2026-12-21": {label:"Mon, Dec 21", sub:"Lubbock to Flagstaff", color:"#c2336b"},
+  "2026-12-22": {label:"Tue, Dec 22", sub:"Flagstaff to Las Vegas", color:"#e07a12",
+    warn:"<b>This day is too full.</b> Every stop listed adds up to {mi} miles and about {h} on the road, and there are under 10 hours of daylight (sunrise 7:30 AM, sunset 5:15 PM). Pick the Grand Canyon plus Horseshoe Bend, and plan to reach Las Vegas after dark."},
+  "2026-12-23": {label:"Wed, Dec 23", sub:"Las Vegas to Bakersfield", color:"#8a5cd0"},
+  "2026-12-24": {label:"Thu, Dec 24", sub:"Sequoia day trip", color:"#1f8a5b"},
+  "2026-12-25": {label:"Fri, Dec 25", sub:"Bakersfield to Pacifica by the coast", color:"#1c7fc4",
     warn:"<b>Christmas Day:</b> many restaurants, shops, and visitor centers are closed. Fuel up and pack food."},
-  "2026-12-26": {label:"Sat, Dec 26", sub:"San Francisco, then north to Oregon · about 10 h driving", color:"#0c8f98",
-    warn:"<b>Long drive:</b> San Francisco to Portland is about 635 miles. Decide whether to drive it in one day or stop overnight on the way."},
+  "2026-12-26": {label:"Sat, Dec 26", sub:"San Francisco, then north to Oregon", color:"#0c8f98",
+    warn:"<b>Long drive:</b> this day is {mi} miles and about {h} on the road. Decide whether to drive it in one day or stop overnight on the way."},
   "2027-01-02": {label:"Sat, Jan 2", sub:"Fly home from Portland", color:"#4b5a7a"}
 };
 const WMO = c => c===0?"Clear":c<=2?"Partly cloudy":c===3?"Cloudy":c<=48?"Fog":c<=57?"Drizzle":c<=67?"Rain":c<=77?"Snow":c<=82?"Rain showers":c<=86?"Snow showers":"Thunderstorms";
@@ -111,13 +128,18 @@ const list = document.getElementById("list"), chips = document.getElementById("c
 const map = L.map("map", {scrollWheelZoom:true});
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:18, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
 
-const path = [];
-STOPS.forEach((s, i) => {
-  path.push([s.lat, s.lon]);
-  if (s.name.startsWith("Sequoia")) path.push([STOPS[i-1].lat, STOPS[i-1].lon]); // day trip returns to Bakersfield
+const fmtH = m => Math.floor(m/60) + " h" + (m%60 ? " " + String(m%60).padStart(2,"0") + " min" : "");
+const fmtD = mi => mi.toLocaleString() + " mi (" + Math.round(mi*1.609).toLocaleString() + " km)";
+const dayTotals = {};
+LEGS.forEach(l => {
+  const t = dayTotals[l.day] ||= {mi:0, min:0}; t.mi += l.mi; t.min += l.min;
+  L.polyline(l.line, {color:"#fff", weight:6, opacity:.9}).addTo(map);
+  L.polyline(l.line, {color:DAYS[l.day].color, weight:3.5, opacity:.95}).addTo(map)
+    .bindTooltip(l.frm + " to " + l.to + ": " + l.mi + " mi, about " + fmtH(l.min), {sticky:true});
 });
-L.polyline(path, {color:"#18223a", weight:2.5, opacity:.65, dashArray:"6 7"}).addTo(map);
+const legsTo = n => LEGS.filter(l => l.to_n === n), legBack = name => LEGS.find(l => l.to_n === null && l.frm === name);
 
+const wetLine = s => `Rain or snow on ${s.precip}% of days` + (s.snow ? ` · Snow ${s.snow}%` : "");
 const markers = {}, cards = {};
 let lastDay = null;
 STOPS.forEach(s => {
@@ -125,18 +147,22 @@ STOPS.forEach(s => {
   if (s.day !== lastDay) {
     lastDay = s.day;
     const h = document.createElement("div"); h.className = "dayhead"; h.dataset.day = s.day;
-    h.innerHTML = `<i style="background:${d.color}"></i>${d.label}<span>${esc(d.sub)}</span>`;
+    const T = dayTotals[s.day];
+    h.innerHTML = `<i style="background:${d.color}"></i>${d.label}<span>${esc(d.sub)}${T ? " · " + fmtD(T.mi) + " · about " + fmtH(T.min) + " on the road" : ""}</span>`;
     list.append(h);
-    if (d.warn) { const w = document.createElement("div"); w.className = "warn"; w.dataset.day = s.day; w.innerHTML = d.warn; list.append(w); }
+    if (d.warn) { const w = document.createElement("div"); w.className = "warn"; w.dataset.day = s.day; w.innerHTML = d.warn.replace("{mi}", T ? T.mi : "").replace("{h}", T ? fmtH(T.min) : ""); list.append(w); }
   }
   const c = document.createElement("article"); c.className = "card"; c.dataset.day = s.day; c.id = "stop-" + s.n;
   c.innerHTML = `
     <button class="head" aria-expanded="false" aria-controls="body-${s.n}">
       <span class="num" style="background:${d.color}">${s.n}</span>
-      <span><span class="name">${esc(s.name)}</span><br><span class="meta">${KIND[s.kind]} · <span class="sky">${esc(s.sky)}</span></span></span>
-      <span class="temp"><span class="hl">${s.hi}° / ${s.lo}°F</span><small class="src">Typical</small></span>
+      <span><span class="name">${esc(s.name)}</span><br><span class="meta">${KIND[s.kind]} · <span class="sky">${esc(s.sky)}</span></span><br><span class="meta wet">${wetLine(s)}</span></span>
+      <span class="temp"><span class="hl">${s.hi}° / ${s.lo}°C</span><small class="src">Typical</small></span>
     </button>
     <div class="body" id="body-${s.n}">
+      ${legsTo(s.n).map(l => `<div class="drive"><b>Drive here</b> from ${esc(l.frm)}: ${fmtD(l.mi)} · about ${fmtH(l.min)}</div>`).join("")}
+      ${legBack(s.name) ? `<div class="drive"><b>Drive back</b> to ${esc(legBack(s.name).to)}: ${fmtD(legBack(s.name).mi)} · about ${fmtH(legBack(s.name).min)}</div>` : ""}
+      <div class="wx"><div class="label">Rain and snow</div><span class="wxtext">In the same week over the last 10 years, it rained or snowed on ${s.precip}% of days${s.snow ? `, with snow on ${s.snow}%` : ", with no snow"}.</span></div>
       ${s.sleep ? `<div class="sleep">Sleeping here: ${esc(s.sleep)}</div>` : ""}
       ${s.photos.length ? `<div class="photos">${s.photos.map(p => `<figure><img loading="lazy" data-src="${esc(p.src)}" alt="${esc(s.name)}"><figcaption><a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.credit)} · ${esc(p.license)}</a></figcaption></figure>`).join("")}</div>` : ""}
       <div><div class="label">What to wear</div>
@@ -180,6 +206,9 @@ function filter(day) {
   b.addEventListener("click", () => filter(k)); chips.append(b);
 });
 filter(""); select(1, true, false);
+{ const mi = LEGS.reduce((a, l) => a + l.mi, 0), mn = LEGS.reduce((a, l) => a + l.min, 0);
+  document.getElementById("tot").textContent = fmtD(mi) + " and about " + Math.round(mn/60) + " hours on the road in total";
+  document.getElementById("gal").textContent = Math.round(mi / 15 / 10) * 10; }
 
 // Live forecast replaces the typical values for stops within the forecast window
 (async () => {
@@ -189,12 +218,16 @@ filter(""); select(1, true, false);
   if (!near.length) return;
   try {
     const u = "https://api.open-meteo.com/v1/forecast?latitude=" + near.map(s => s.lat).join(",") + "&longitude=" + near.map(s => s.lon).join(",") +
-      "&daily=temperature_2m_max,temperature_2m_min,weather_code&temperature_unit=fahrenheit&timezone=auto&start_date=" + near[0].day + "&end_date=" + near[near.length-1].day;
+      "&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_sum,snowfall_sum,precipitation_probability_max&timezone=auto&start_date=" + near[0].day + "&end_date=" + near[near.length-1].day;
     let r = await (await fetch(u)).json(); if (!Array.isArray(r)) r = [r];
     near.forEach((s, i) => {
       const d = r[i].daily, k = d.time.indexOf(s.day); if (k < 0 || d.temperature_2m_max[k] == null) return;
       const c = cards[s.n];
-      c.querySelector(".hl").textContent = Math.round(d.temperature_2m_max[k]) + "° / " + Math.round(d.temperature_2m_min[k]) + "°F";
+      c.querySelector(".hl").textContent = Math.round(d.temperature_2m_max[k]) + "° / " + Math.round(d.temperature_2m_min[k]) + "°C";
+      const mm = d.precipitation_sum[k] || 0, cm = d.snowfall_sum[k] || 0, pr = d.precipitation_probability_max[k];
+      const amt = (cm >= 0.1 ? cm.toFixed(1) + " cm snow" : "") + (cm >= 0.1 && mm >= 0.1 ? ", " : "") + (mm >= 0.1 ? mm.toFixed(1) + " mm total precipitation" : "");
+      c.querySelector(".wet").textContent = (pr != null ? pr + "% chance of rain or snow" : "Forecast") + (cm >= 0.1 ? " · " + cm.toFixed(1) + " cm snow" : mm >= 0.1 ? " · " + mm.toFixed(1) + " mm" : "");
+      c.querySelector(".wxtext").textContent = "Forecast for this day: " + (pr != null ? pr + "% chance of rain or snow. " : "") + (amt ? "Expected: " + amt + "." : "No rain or snow expected.") + ` Typical for the week: rain or snow on ${s.precip}% of days, snow on ${s.snow}%.`;
       c.querySelector(".src").textContent = "Forecast";
       c.querySelector(".sky").textContent = WMO(d.weather_code[k]);
     });

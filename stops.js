@@ -6,8 +6,8 @@ window.STOPS = [
   "lat": 33.5779,
   "lon": -101.8552,
   "kind": "start",
-  "hi": 54,
-  "lo": 27,
+  "hi": 15,
+  "lo": -3,
   "sky": "Sunny, dry, windy",
   "wear": [
    [
@@ -44,7 +44,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Lubbock%2C%20TX",
-  "n": 1
+  "n": 1,
+  "precip": 6,
+  "snow": 1
  },
  {
   "name": "Petrified Forest National Park",
@@ -52,8 +54,8 @@ window.STOPS = [
   "lat": 35.0655,
   "lon": -109.7815,
   "kind": "park",
-  "hi": 47,
-  "lo": 21,
+  "hi": 9,
+  "lo": -6,
   "sky": "Sunny, cold wind",
   "wear": [
    [
@@ -100,7 +102,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Petrified%20Forest%20National%20Park",
-  "n": 2
+  "n": 2,
+  "precip": 13,
+  "snow": 0
  },
  {
   "name": "Flagstaff, AZ",
@@ -108,8 +112,8 @@ window.STOPS = [
   "lat": 35.1983,
   "lon": -111.6513,
   "kind": "stay",
-  "hi": 43,
-  "lo": 17,
+  "hi": 8,
+  "lo": -8,
   "sky": "Cold; snow on the ground is common",
   "wear": [
    [
@@ -131,7 +135,7 @@ window.STOPS = [
   ],
   "why": "Snow and dark pines: warm red and mustard look best. Skip white outerwear in snow.",
   "notes": [
-   "Elevation 7,000 ft: nights well below freezing. Pack real winter coats, gloves, and hats.",
+   "Elevation 2,100 m (7,000 ft): nights well below freezing. Pack real winter coats, gloves, and hats.",
    "Roads can be icy in the morning."
   ],
   "photos": [
@@ -150,7 +154,9 @@ window.STOPS = [
   ],
   "sleep": "Airbnb, Dec 21 to 22",
   "maps": "https://www.google.com/maps/search/?api=1&query=Flagstaff%2C%20AZ",
-  "n": 3
+  "n": 3,
+  "precip": 16,
+  "snow": 11
  },
  {
   "name": "Grand Canyon National Park (South Rim)",
@@ -158,8 +164,8 @@ window.STOPS = [
   "lat": 36.0579,
   "lon": -112.1431,
   "kind": "park",
-  "hi": 43,
-  "lo": 18,
+  "hi": 7,
+  "lo": -8,
   "sky": "Cold, clear; ice on rim paths",
   "wear": [
    [
@@ -206,7 +212,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Grand%20Canyon%20National%20Park%20%28South%20Rim%29",
-  "n": 4
+  "n": 4,
+  "precip": 11,
+  "snow": 6
  },
  {
   "name": "Horseshoe Bend",
@@ -214,8 +222,8 @@ window.STOPS = [
   "lat": 36.8791,
   "lon": -111.5104,
   "kind": "sight",
-  "hi": 46,
-  "lo": 27,
+  "hi": 7,
+  "lo": -3,
   "sky": "Cool, sunny, breezy at the rim",
   "wear": [
    [
@@ -256,7 +264,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Horseshoe%20Bend",
-  "n": 5
+  "n": 5,
+  "precip": 9,
+  "snow": 4
  },
  {
   "name": "Page, AZ (1501 Coppermine Rd)",
@@ -264,8 +274,8 @@ window.STOPS = [
   "lat": 36.9,
   "lon": -111.458,
   "kind": "sight",
-  "hi": 46,
-  "lo": 27,
+  "hi": 7,
+  "lo": -3,
   "sky": "Cool, sunny",
   "wear": [
    [
@@ -302,7 +312,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=1501%20Coppermine%20Rd%2C%20Page%2C%20AZ%2086040",
-  "n": 6
+  "n": 6,
+  "precip": 13,
+  "snow": 4
  },
  {
   "name": "The Wave (Coyote Buttes North)",
@@ -310,8 +322,8 @@ window.STOPS = [
   "lat": 36.9959,
   "lon": -112.0062,
   "kind": "sight",
-  "hi": 44,
-  "lo": 22,
+  "hi": 6,
+  "lo": -6,
   "sky": "Cold, sunny; no shade or water",
   "wear": [
    [
@@ -359,7 +371,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=The%20Wave%20Trail%2C%20Kanab%2C%20UT%2084741",
-  "n": 7
+  "n": 7,
+  "precip": 14,
+  "snow": 9
  },
  {
   "name": "Lake Mead National Recreation Area",
@@ -367,8 +381,8 @@ window.STOPS = [
   "lat": 36.0106,
   "lon": -114.796,
   "kind": "park",
-  "hi": 57,
-  "lo": 38,
+  "hi": 14,
+  "lo": 3,
   "sky": "Mild, sunny",
   "wear": [
    [
@@ -405,7 +419,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Lake%20Mead%20National%20Recreation%20Area",
-  "n": 8
+  "n": 8,
+  "precip": 17,
+  "snow": 0
  },
  {
   "name": "Las Vegas, NV",
@@ -413,8 +429,8 @@ window.STOPS = [
   "lat": 36.1147,
   "lon": -115.1728,
   "kind": "stay",
-  "hi": 57,
-  "lo": 38,
+  "hi": 14,
+  "lo": 3,
   "sky": "Mild days, cold nights",
   "wear": [
    [
@@ -437,7 +453,7 @@ window.STOPS = [
   "why": "Neon at night: black with one bright or metallic piece looks sharp on the Strip.",
   "notes": [
    "Staying in North Las Vegas, about 20 minutes from the Strip.",
-   "Evenings drop into the 30s; bring a jacket for walking the Strip."
+   "Evenings drop to about 3 °C; bring a jacket for walking the Strip."
   ],
   "photos": [
    {
@@ -461,7 +477,9 @@ window.STOPS = [
   ],
   "sleep": "Airbnb in North Las Vegas, Dec 22 to 23",
   "maps": "https://www.google.com/maps/search/?api=1&query=Las%20Vegas%2C%20NV",
-  "n": 9
+  "n": 9,
+  "precip": 14,
+  "snow": 0
  },
  {
   "name": "Red Rock Canyon National Conservation Area",
@@ -469,8 +487,8 @@ window.STOPS = [
   "lat": 36.1357,
   "lon": -115.4279,
   "kind": "park",
-  "hi": 52,
-  "lo": 34,
+  "hi": 11,
+  "lo": 1,
   "sky": "Cool, sunny",
   "wear": [
    [
@@ -517,7 +535,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Red%20Rock%20Canyon%20National%20Conservation%20Area",
-  "n": 10
+  "n": 10,
+  "precip": 20,
+  "snow": 0
  },
  {
   "name": "Death Valley National Park",
@@ -525,8 +545,8 @@ window.STOPS = [
   "lat": 36.457,
   "lon": -116.866,
   "kind": "park",
-  "hi": 65,
-  "lo": 39,
+  "hi": 19,
+  "lo": 4,
   "sky": "Mild, sunny; the best season to visit",
   "wear": [
    [
@@ -573,7 +593,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Death%20Valley%20National%20Park",
-  "n": 11
+  "n": 11,
+  "precip": 10,
+  "snow": 0
  },
  {
   "name": "Bakersfield, CA",
@@ -581,8 +603,8 @@ window.STOPS = [
   "lat": 35.3733,
   "lon": -119.0187,
   "kind": "stay",
-  "hi": 57,
-  "lo": 39,
+  "hi": 16,
+  "lo": 4,
   "sky": "Cool; dense morning fog is common",
   "wear": [
    [
@@ -618,7 +640,9 @@ window.STOPS = [
   ],
   "sleep": "Airbnb, Dec 23 to 25",
   "maps": "https://www.google.com/maps/search/?api=1&query=Bakersfield%2C%20CA",
-  "n": 12
+  "n": 12,
+  "precip": 26,
+  "snow": 0
  },
  {
   "name": "Sequoia National Park",
@@ -626,8 +650,8 @@ window.STOPS = [
   "lat": 36.5647,
   "lon": -118.7727,
   "kind": "park",
-  "hi": 40,
-  "lo": 24,
+  "hi": 7,
+  "lo": -4,
   "sky": "Cold; snow on the ground in the Giant Forest",
   "wear": [
    [
@@ -675,7 +699,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Sequoia%20National%20Park",
-  "n": 13
+  "n": 13,
+  "precip": 36,
+  "snow": 21
  },
  {
   "name": "Big Sur, CA",
@@ -683,8 +709,8 @@ window.STOPS = [
   "lat": 36.3715,
   "lon": -121.9018,
   "kind": "sight",
-  "hi": 60,
-  "lo": 43,
+  "hi": 15,
+  "lo": 6,
   "sky": "Cool; rain and wind are possible",
   "wear": [
    [
@@ -732,7 +758,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Bixby%20Creek%20Bridge%2C%20Big%20Sur%2C%20CA",
-  "n": 14
+  "n": 14,
+  "precip": 37,
+  "snow": 0
  },
  {
   "name": "Natural Bridges State Beach",
@@ -740,8 +768,8 @@ window.STOPS = [
   "lat": 36.9503,
   "lon": -122.0575,
   "kind": "sight",
-  "hi": 60,
-  "lo": 41,
+  "hi": 15,
+  "lo": 5,
   "sky": "Cool, breezy",
   "wear": [
    [
@@ -782,7 +810,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Natural%20Bridges%20State%20Beach%2C%20Santa%20Cruz%2C%20CA",
-  "n": 15
+  "n": 15,
+  "precip": 43,
+  "snow": 0
  },
  {
   "name": "Pacifica, CA",
@@ -790,8 +820,8 @@ window.STOPS = [
   "lat": 37.6138,
   "lon": -122.4869,
   "kind": "stay",
-  "hi": 57,
-  "lo": 45,
+  "hi": 13,
+  "lo": 7,
   "sky": "Cool, damp, windy by the water",
   "wear": [
    [
@@ -827,7 +857,9 @@ window.STOPS = [
   ],
   "sleep": "Airbnb, Dec 25 to 26",
   "maps": "https://www.google.com/maps/search/?api=1&query=Pacifica%2C%20CA",
-  "n": 16
+  "n": 16,
+  "precip": 36,
+  "snow": 0
  },
  {
   "name": "San Francisco, CA",
@@ -835,8 +867,8 @@ window.STOPS = [
   "lat": 37.8078,
   "lon": -122.475,
   "kind": "sight",
-  "hi": 57,
-  "lo": 46,
+  "hi": 13,
+  "lo": 8,
   "sky": "Cool; fog or showers possible",
   "wear": [
    [
@@ -883,7 +915,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Golden%20Gate%20Bridge%20Welcome%20Center%2C%20San%20Francisco",
-  "n": 17
+  "n": 17,
+  "precip": 40,
+  "snow": 0
  },
  {
   "name": "Muir Woods National Monument",
@@ -891,8 +925,8 @@ window.STOPS = [
   "lat": 37.897,
   "lon": -122.5811,
   "kind": "park",
-  "hi": 55,
-  "lo": 41,
+  "hi": 12,
+  "lo": 5,
   "sky": "Cool, damp, dim under the trees",
   "wear": [
    [
@@ -933,7 +967,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Muir%20Woods%20National%20Monument",
-  "n": 18
+  "n": 18,
+  "precip": 43,
+  "snow": 0
  },
  {
   "name": "Portland, OR",
@@ -941,8 +977,8 @@ window.STOPS = [
   "lat": 45.5152,
   "lon": -122.6784,
   "kind": "stay",
-  "hi": 46,
-  "lo": 36,
+  "hi": 7,
+  "lo": 2,
   "sky": "Rain most days; snow or ice is possible",
   "wear": [
    [
@@ -996,7 +1032,9 @@ window.STOPS = [
   ],
   "sleep": "Portland area, Dec 26 to Jan 2",
   "maps": "https://www.google.com/maps/search/?api=1&query=Portland%2C%20OR",
-  "n": 19
+  "n": 19,
+  "precip": 67,
+  "snow": 11
  },
  {
   "name": "Portland International Airport (PDX)",
@@ -1004,8 +1042,8 @@ window.STOPS = [
   "lat": 45.5898,
   "lon": -122.5951,
   "kind": "end",
-  "hi": 46,
-  "lo": 36,
+  "hi": 7,
+  "lo": 2,
   "sky": "Rain likely",
   "wear": [
    [
@@ -1024,6 +1062,8 @@ window.STOPS = [
   "photos": [],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Portland%20International%20Airport",
-  "n": 20
+  "n": 20,
+  "precip": 73,
+  "snow": 9
  }
 ];

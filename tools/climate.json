@@ -1,0 +1,142 @@
+{
+ "Lubbock, TX": {
+  "hi": 59,
+  "lo": 33,
+  "precip": 6,
+  "snow": 1,
+  "n": 70
+ },
+ "Petrified Forest National Park": {
+  "hi": 48,
+  "lo": 26,
+  "precip": 13,
+  "snow": 0,
+  "n": 70
+ },
+ "Flagstaff, AZ": {
+  "hi": 47,
+  "lo": 28,
+  "precip": 16,
+  "snow": 11,
+  "n": 70
+ },
+ "Grand Canyon National Park (South Rim)": {
+  "hi": 44,
+  "lo": 26,
+  "precip": 11,
+  "snow": 6,
+  "n": 70
+ },
+ "Horseshoe Bend": {
+  "hi": 45,
+  "lo": 31,
+  "precip": 9,
+  "snow": 4,
+  "n": 70
+ },
+ "Page, AZ (1501 Coppermine Rd)": {
+  "hi": 45,
+  "lo": 31,
+  "precip": 13,
+  "snow": 4,
+  "n": 70
+ },
+ "The Wave (Coyote Buttes North)": {
+  "hi": 42,
+  "lo": 27,
+  "precip": 14,
+  "snow": 9,
+  "n": 70
+ },
+ "Lake Mead National Recreation Area": {
+  "hi": 58,
+  "lo": 42,
+  "precip": 17,
+  "snow": 0,
+  "n": 70
+ },
+ "Las Vegas, NV": {
+  "hi": 57,
+  "lo": 41,
+  "precip": 14,
+  "snow": 0,
+  "n": 70
+ },
+ "Red Rock Canyon National Conservation Area": {
+  "hi": 52,
+  "lo": 40,
+  "precip": 20,
+  "snow": 0,
+  "n": 70
+ },
+ "Death Valley National Park": {
+  "hi": 66,
+  "lo": 53,
+  "precip": 10,
+  "snow": 0,
+  "n": 70
+ },
+ "Bakersfield, CA": {
+  "hi": 60,
+  "lo": 41,
+  "precip": 26,
+  "snow": 0,
+  "n": 70
+ },
+ "Sequoia National Park": {
+  "hi": 44,
+  "lo": 26,
+  "precip": 36,
+  "snow": 21,
+  "n": 70
+ },
+ "Big Sur, CA": {
+  "hi": 59,
+  "lo": 51,
+  "precip": 37,
+  "snow": 0,
+  "n": 70
+ },
+ "Natural Bridges State Beach": {
+  "hi": 59,
+  "lo": 46,
+  "precip": 43,
+  "snow": 0,
+  "n": 70
+ },
+ "Pacifica, CA": {
+  "hi": 56,
+  "lo": 46,
+  "precip": 36,
+  "snow": 0,
+  "n": 70
+ },
+ "San Francisco, CA": {
+  "hi": 55,
+  "lo": 45,
+  "precip": 40,
+  "snow": 0,
+  "n": 70
+ },
+ "Muir Woods National Monument": {
+  "hi": 54,
+  "lo": 43,
+  "precip": 43,
+  "snow": 0,
+  "n": 70
+ },
+ "Portland, OR": {
+  "hi": 45,
+  "lo": 35,
+  "precip": 67,
+  "snow": 11,
+  "n": 70
+ },
+ "Portland International Airport (PDX)": {
+  "hi": 45,
+  "lo": 35,
+  "precip": 73,
+  "snow": 9,
+  "n": 70
+ }
+}
