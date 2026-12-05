@@ -22,11 +22,11 @@ w = lambda *k: [C[x] for x in k]
 
 stop("Lubbock, TX", "2026-12-21", 33.5779, -101.8552, "start", 54, 27, "Sunny, dry, windy",
      w("denim", "cream", "rust"), "A long car day: comfortable layers. Rust and denim suit the plains light at sunrise.",
-     ["Leave before sunrise: about 6.5 hours to Petrified Forest, which closes around 5 PM.", "Time zone changes to Mountain time in New Mexico (gain 1 hour)."],
+     ["Leave before sunrise: Petrified Forest closes around 5 PM and it is the longest leg of the day.", "Time zone changes to Mountain time in New Mexico (gain 1 hour)."],
      ph("Lubbock Skyline.jpg", "Lubbock April 2022 05"))
 stop("Petrified Forest National Park", "2026-12-21", 35.0655, -109.7815, "park", 47, 21, "Sunny, cold wind",
      w("teal", "cobalt", "white", "mustard"), "The Painted Desert is red, pink, and lavender. Teal, blue, and white stand out; red and brown blend in.",
-     ["Park road gates close in late afternoon; last entry is earlier. Check hours on the day.", "28-mile park road runs north to south; exit at the south end onto US-180 toward Holbrook, then I-40 to Flagstaff (about 1 h 45 min)."],
+     ["Park road gates close in late afternoon; last entry is earlier. Check hours on the day.", "28-mile park road runs north to south; exit at the south end onto US-180 toward Holbrook, then I-40 to Flagstaff."],
      ph("Blue Mesa Painted Desert.jpg", "Fossilized wood at Petrified Forest.jpg", "The PEFO Tepees.jpg"))
 stop("Flagstaff, AZ", "2026-12-21", 35.1983, -111.6513, "stay", 43, 17, "Cold; snow on the ground is common",
      w("red", "mustard", "cream", "forest"), "Snow and dark pines: warm red and mustard look best. Skip white outerwear in snow.",
@@ -34,11 +34,11 @@ stop("Flagstaff, AZ", "2026-12-21", 35.1983, -111.6513, "stay", 43, 17, "Cold; s
      ph("Flagstaff, United States (Unsplash).jpg", "Route 66 in Flagstaff"), sleep="Airbnb, Dec 21 to 22")
 stop("Grand Canyon National Park (South Rim)", "2026-12-22", 36.0579, -112.1431, "park", 43, 18, "Cold, clear; ice on rim paths",
      w("cobalt", "teal", "yellow", "white"), "The canyon is layered orange and red with a haze of blue. Cobalt, teal, and yellow separate you from the rock.",
-     ["About 1 h 30 min from Flagstaff. Rim paths can be icy; wear shoes with grip.", "Leave east on Desert View Drive (AZ-64) toward Cameron to reach Page without backtracking."],
+     ["Rim paths can be icy; wear shoes with grip.", "Leave east on Desert View Drive (AZ-64) toward Cameron to reach Page without backtracking."],
      ph("Dawn on the S rim", "Grand Canyon Powell Point", "Grand Canyon - Hopi Point"))
 stop("Horseshoe Bend", "2026-12-22", 36.8791, -111.5104, "sight", 46, 27, "Cool, sunny, breezy at the rim",
      w("white", "yellow", "turq", "coral"), "Orange cliffs around a green river. White and yellow pop on the rim; turquoise echoes the water.",
-     ["City of Page parking fee (about $10 per car). 1.5-mile round-trip walk.", "About 2 h 30 min from the Grand Canyon by Desert View and US-89."],
+     ["City of Page parking fee (about $10 per car). 1.5-mile round-trip walk.", "Reached from the Grand Canyon by Desert View Drive and US-89."],
      ph("Grand Canyon Horseshoe Bend.jpg", "Horse Shoe Bend Hike.jpg"))
 stop("Page, AZ (1501 Coppermine Rd)", "2026-12-22", 36.9000, -111.4580, "sight", 46, 27, "Cool, sunny",
      w("white", "turq", "mustard"), "Sandstone and desert sky: light, bright colors read well.",
@@ -50,7 +50,7 @@ stop("The Wave (Coyote Buttes North)", "2026-12-22", 36.9959, -112.0062, "sight"
      ph("TheWave 1600pixels.jpg", "Wave Panorama.jpg", "Landscape-Arizona-Wave"), q="The Wave Trail, Kanab, UT 84741")
 stop("Lake Mead National Recreation Area", "2026-12-22", 36.0106, -114.7960, "park", 57, 38, "Mild, sunny",
      w("white", "coral", "yellow"), "Deep blue water against pale desert hills: white and warm brights contrast both.",
-     ["About 4 h 30 min from Page. You will likely arrive after sunset (about 4:30 PM); consider moving this to the morning of Dec 23.", "Time zone changes to Pacific time in Nevada (gain 1 hour)."],
+     ["You will likely arrive after sunset (about 4:30 PM); consider moving this to the morning of Dec 23.", "Time zone changes to Pacific time in Nevada (gain 1 hour)."],
      ph("Lake Mead 1.jpg", "LakeMead-redstone.jpg"))
 stop("Las Vegas, NV", "2026-12-22", 36.1147, -115.1728, "stay", 57, 38, "Mild days, cold nights",
      w("black", "red", "gold", "silver"), "Neon at night: black with one bright or metallic piece looks sharp on the Strip.",
@@ -62,7 +62,7 @@ stop("Red Rock Canyon National Conservation Area", "2026-12-23", 36.1357, -115.4
      ph("Red Rock Canyon National Conservation Area view", "A hiker at Red Rock Canyon.jpg", "High Point Overlook.jpg"))
 stop("Death Valley National Park", "2026-12-23", 36.4570, -116.8660, "park", 65, 39, "Mild, sunny; the best season to visit",
      w("red", "cobalt", "pink", "black"), "Salt flats are white and dunes are tan: strong saturated colors and black look dramatic. Avoid beige.",
-     ["About 2 hours from Red Rock to Furnace Creek. Zabriskie Point and Badwater Basin are close together; the dunes are 30 minutes north.", "Fill the tank in Pahrump. About 4 h 30 min on to Bakersfield, mostly in the dark."],
+     ["Zabriskie Point and Badwater Basin are close together; the dunes are 30 minutes north.", "Fill the tank in Pahrump. The drive on to Bakersfield is mostly in the dark."],
      ph("Mesquite Sand Dunes", "LakeBadwater crop.jpg", "TelescopePeak031411.jpg"))
 stop("Bakersfield, CA", "2026-12-23", 35.3733, -119.0187, "stay", 57, 39, "Cool; dense morning fog is common",
      w("mustard", "denim", "cream"), "A rest stop: comfortable layers.",
@@ -70,15 +70,15 @@ stop("Bakersfield, CA", "2026-12-23", 35.3733, -119.0187, "stay", 57, 39, "Cool;
      ph("2008-0621-Bakersfield-pan", "2009-0726-CA-Bakersfield-FoxTheater.jpg"), sleep="Airbnb, Dec 23 to 25")
 stop("Sequoia National Park", "2026-12-24", 36.5647, -118.7727, "park", 40, 24, "Cold; snow on the ground in the Giant Forest",
      w("red", "yellow", "cobalt", "pink"), "Cinnamon-red trunks, dark green, and snow: red, yellow, and bright blue stand out. Skip white, brown, and green.",
-     ["Tire chains must be carried in winter and may be required even on 4-wheel drive. Rent them in Three Rivers. Check the road line: 559-565-3341.", "About 2 h 30 min from Bakersfield to the General Sherman Tree. The last hour is steep and winding.", "Christmas Eve: visitor center hours are short."],
+     ["Tire chains must be carried in winter and may be required even on 4-wheel drive. Rent them in Three Rivers. Check the road line: 559-565-3341.", "The last hour up to the General Sherman Tree is steep and winding.", "Christmas Eve: visitor center hours are short."],
      ph("Red Fir by Crescent Meadow.jpg", "Tharp's log.jpg", "Kaweah downValley.jpg"))
 stop("Big Sur, CA", "2026-12-25", 36.3715, -121.9018, "sight", 60, 43, "Cool; rain and wind are possible",
      w("red", "mustard", "white", "orange"), "Blue-gray ocean and green cliffs: red, mustard, and orange stand out even under cloud.",
-     ["About 4 hours from Bakersfield to Bixby Bridge by Paso Robles and Monterey.", "Highway 1 often has storm closures south of Big Sur; check Caltrans QuickMap that morning. Bixby Bridge is reachable from the north (Carmel).", "Christmas Day: most restaurants and shops are closed. Pack food."],
+     ["Route from Bakersfield runs by Paso Robles and Monterey.", "Highway 1 often has storm closures south of Big Sur; check Caltrans QuickMap that morning. Bixby Bridge is reachable from the north (Carmel).", "Christmas Day: most restaurants and shops are closed. Pack food."],
      ph("Bixby Bridge por Gustavo Gerdel.jpg", "McWay Falls", "Central Californian Coastline"), q="Bixby Creek Bridge, Big Sur, CA")
 stop("Natural Bridges State Beach", "2026-12-25", 36.9503, -122.0575, "sight", 60, 41, "Cool, breezy",
      w("orange", "yellow", "coral", "white"), "Monarch butterflies winter here and the sunsets are gold: orange, yellow, and coral match the scene.",
-     ["Monarch butterflies cluster in the eucalyptus grove from mid-October through January.", "Sunset about 4:55 PM, a good time for the rock arch. 1 h 15 min on to Pacifica."],
+     ["Monarch butterflies cluster in the eucalyptus grove from mid-October through January.", "Sunset about 4:55 PM, a good time for the rock arch."],
      ph("2025-08-11 15 22 42", "2025-08-11 16 34 37"), q="Natural Bridges State Beach, Santa Cruz, CA")
 stop("Pacifica, CA", "2026-12-25", 37.6138, -122.4869, "stay", 57, 45, "Cool, damp, windy by the water",
      w("mustard", "navy", "cream"), "Gray coast: a mustard or cream layer brightens photos.",
@@ -90,7 +90,7 @@ stop("San Francisco, CA", "2026-12-26", 37.8078, -122.4750, "sight", 57, 46, "Co
      ph("GoldenGateBridge BakerBeach MC.jpg", "FerryBuildingEmbarcaderoBayBridge.JPG", "Bay Bridge 2022.jpg"), q="Golden Gate Bridge Welcome Center, San Francisco")
 stop("Muir Woods National Monument", "2026-12-26", 37.8970, -122.5811, "park", 55, 41, "Cool, damp, dim under the trees",
      w("red", "yellow", "white", "pink"), "A dark green and brown forest with low light: red, yellow, and white keep you visible in photos.",
-     ["Parking or shuttle reservation is required in advance (gomuirwoods.com). No cell signal at the park.", "It is about 10 hours of driving from here to Portland. Leaving by late morning means arriving near midnight; consider splitting the drive."],
+     ["Parking or shuttle reservation is required in advance (gomuirwoods.com). No cell signal at the park.", "Leaving for Portland by late morning means arriving after midnight; consider splitting the drive."],
      ph("Muir Woods National Monument (47879029461).jpg", "Muir Woods Entry Sign"))
 stop("Portland, OR", "2026-12-26", 45.5152, -122.6784, "stay", 46, 36, "Rain most days; snow or ice is possible",
      w("mustard", "red", "teal", "forest"), "Gray skies and evergreen: mustard and red rain jackets look great. Waterproof shoes matter more than color.",

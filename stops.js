@@ -25,7 +25,7 @@ window.STOPS = [
   ],
   "why": "A long car day: comfortable layers. Rust and denim suit the plains light at sunrise.",
   "notes": [
-   "Leave before sunrise: about 6.5 hours to Petrified Forest, which closes around 5 PM.",
+   "Leave before sunrise: Petrified Forest closes around 5 PM and it is the longest leg of the day.",
    "Time zone changes to Mountain time in New Mexico (gain 1 hour)."
   ],
   "photos": [
@@ -78,7 +78,7 @@ window.STOPS = [
   "why": "The Painted Desert is red, pink, and lavender. Teal, blue, and white stand out; red and brown blend in.",
   "notes": [
    "Park road gates close in late afternoon; last entry is earlier. Check hours on the day.",
-   "28-mile park road runs north to south; exit at the south end onto US-180 toward Holbrook, then I-40 to Flagstaff (about 1 h 45 min)."
+   "28-mile park road runs north to south; exit at the south end onto US-180 toward Holbrook, then I-40 to Flagstaff."
   ],
   "photos": [
    {
@@ -187,7 +187,7 @@ window.STOPS = [
   ],
   "why": "The canyon is layered orange and red with a haze of blue. Cobalt, teal, and yellow separate you from the rock.",
   "notes": [
-   "About 1 h 30 min from Flagstaff. Rim paths can be icy; wear shoes with grip.",
+   "Rim paths can be icy; wear shoes with grip.",
    "Leave east on Desert View Drive (AZ-64) toward Cameron to reach Page without backtracking."
   ],
   "photos": [
@@ -246,7 +246,7 @@ window.STOPS = [
   "why": "Orange cliffs around a green river. White and yellow pop on the rim; turquoise echoes the water.",
   "notes": [
    "City of Page parking fee (about $10 per car). 1.5-mile round-trip walk.",
-   "About 2 h 30 min from the Grand Canyon by Desert View and US-89."
+   "Reached from the Grand Canyon by Desert View Drive and US-89."
   ],
   "photos": [
    {
@@ -400,7 +400,7 @@ window.STOPS = [
   ],
   "why": "Deep blue water against pale desert hills: white and warm brights contrast both.",
   "notes": [
-   "About 4 h 30 min from Page. You will likely arrive after sunset (about 4:30 PM); consider moving this to the morning of Dec 23.",
+   "You will likely arrive after sunset (about 4:30 PM); consider moving this to the morning of Dec 23.",
    "Time zone changes to Pacific time in Nevada (gain 1 hour)."
   ],
   "photos": [
@@ -568,8 +568,8 @@ window.STOPS = [
   ],
   "why": "Salt flats are white and dunes are tan: strong saturated colors and black look dramatic. Avoid beige.",
   "notes": [
-   "About 2 hours from Red Rock to Furnace Creek. Zabriskie Point and Badwater Basin are close together; the dunes are 30 minutes north.",
-   "Fill the tank in Pahrump. About 4 h 30 min on to Bakersfield, mostly in the dark."
+   "Zabriskie Point and Badwater Basin are close together; the dunes are 30 minutes north.",
+   "Fill the tank in Pahrump. The drive on to Bakersfield is mostly in the dark."
   ],
   "photos": [
    {
@@ -674,7 +674,7 @@ window.STOPS = [
   "why": "Cinnamon-red trunks, dark green, and snow: red, yellow, and bright blue stand out. Skip white, brown, and green.",
   "notes": [
    "Tire chains must be carried in winter and may be required even on 4-wheel drive. Rent them in Three Rivers. Check the road line: 559-565-3341.",
-   "About 2 h 30 min from Bakersfield to the General Sherman Tree. The last hour is steep and winding.",
+   "The last hour up to the General Sherman Tree is steep and winding.",
    "Christmas Eve: visitor center hours are short."
   ],
   "photos": [
@@ -732,7 +732,7 @@ window.STOPS = [
   ],
   "why": "Blue-gray ocean and green cliffs: red, mustard, and orange stand out even under cloud.",
   "notes": [
-   "About 4 hours from Bakersfield to Bixby Bridge by Paso Robles and Monterey.",
+   "Route from Bakersfield runs by Paso Robles and Monterey.",
    "Highway 1 often has storm closures south of Big Sur; check Caltrans QuickMap that morning. Bixby Bridge is reachable from the north (Carmel).",
    "Christmas Day: most restaurants and shops are closed. Pack food."
   ],
@@ -792,7 +792,7 @@ window.STOPS = [
   "why": "Monarch butterflies winter here and the sunsets are gold: orange, yellow, and coral match the scene.",
   "notes": [
    "Monarch butterflies cluster in the eucalyptus grove from mid-October through January.",
-   "Sunset about 4:55 PM, a good time for the rock arch. 1 h 15 min on to Pacifica."
+   "Sunset about 4:55 PM, a good time for the rock arch."
   ],
   "photos": [
    {
@@ -949,7 +949,7 @@ window.STOPS = [
   "why": "A dark green and brown forest with low light: red, yellow, and white keep you visible in photos.",
   "notes": [
    "Parking or shuttle reservation is required in advance (gomuirwoods.com). No cell signal at the park.",
-   "It is about 10 hours of driving from here to Portland. Leaving by late morning means arriving near midnight; consider splitting the drive."
+   "Leaving for Portland by late morning means arriving after midnight; consider splitting the drive."
   ],
   "photos": [
    {
