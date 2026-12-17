@@ -33,5 +33,5 @@ Each agent returns the same JSON: region, stop, common name, scientific name, wh
 - [x] 4. Write `tools/build_plants.py` → `plants.js`
 - [x] 5. Build `plants.html` and add the pill to `index.html`
 - [x] 6. Verify locally: desktop, phone width, dark mode, every image loads, no console errors, `index.html` diff is the pill only
-- [ ] 7. Commit on a feature branch `feat/biodiversity`, push that branch
+- [x] 7. Commit on a feature branch `feat/biodiversity`, push that branch
 - [ ] 8. Gate: Sid says go → merge into `gh-pages` and push (this makes it live)
