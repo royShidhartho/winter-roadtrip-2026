@@ -10,6 +10,10 @@ def get(u):
     raise SystemExit("failed " + u)
 # ---- routes: consecutive stops in driving order; Sequoia is an out-and-back from Bakersfield
 ROUTE_AT = {"The Wave (Coyote Buttes North)": (37.0191, -112.0247)}  # route to the Wire Pass trailhead
+# The drive to Portland takes the coast road (CA-1 / US-101), not I-5: Mendocino, the redwoods, the Oregon coast, Cannon Beach
+VIA = {("Muir Woods National Monument", "Portland, OR"): [(39.307, -123.799), (39.4457, -123.8053), (40.351, -123.926), (41.363, -124.023),
+       (41.756, -124.201), (42.4071, -124.4210), (43.3665, -124.2179), (43.7022, -124.0960), (43.983, -124.100), (44.3112, -124.1040),
+       (44.6368, -124.0535), (44.9582, -124.0179), (45.4562, -123.8440), (45.892, -123.961)]}
 pts = []
 for i, s in enumerate(S):
     pts.append(s)
@@ -17,7 +21,8 @@ for i, s in enumerate(S):
 legs = []
 for a, b in zip(pts, pts[1:]):
     (la, lo_), (lb, lob) = [ROUTE_AT.get(x["name"], (x["lat"], x["lon"])) for x in (a, b)]
-    r = get(f"https://router.project-osrm.org/route/v1/driving/{lo_},{la};{lob},{lb}?overview=simplified&geometries=geojson")["routes"][0]
+    way = ";".join(f"{x},{y}" for y, x in [(la, lo_), *VIA.get((a["name"], b["name"]), []), (lb, lob)])
+    r = get(f"https://router.project-osrm.org/route/v1/driving/{way}?overview=simplified&geometries=geojson")["routes"][0]
     day = S[S.index(next(x for x in S if x["name"] == a["name"]))]["day"] if b.get("back") else b["day"]
     legs.append(dict(frm=a["name"], to=b["name"], to_n=None if b.get("back") else b["n"], day=day, mi=round(r["distance"] / 1609.34), min=round(r["duration"] / 60),
                      line=[[round(y, 4), round(x, 4)] for x, y in r["geometry"]["coordinates"]]))

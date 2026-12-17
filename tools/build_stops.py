@@ -90,11 +90,11 @@ stop("San Francisco, CA", "2026-12-26", 37.8078, -122.4750, "sight", 57, 46, "Co
      ph("GoldenGateBridge BakerBeach MC.jpg", "FerryBuildingEmbarcaderoBayBridge.JPG", "Bay Bridge 2022.jpg"), q="Golden Gate Bridge Welcome Center, San Francisco")
 stop("Muir Woods National Monument", "2026-12-26", 37.8970, -122.5811, "park", 55, 41, "Cool, damp, dim under the trees",
      w("red", "yellow", "white", "pink"), "A dark green and brown forest with low light: red, yellow, and white keep you visible in photos.",
-     ["Parking or shuttle reservation is required in advance (gomuirwoods.com). No cell signal at the park.", "Leaving for Portland by late morning means arriving after midnight; consider splitting the drive."],
+     ["Parking or shuttle reservation is required in advance (gomuirwoods.com). No cell signal at the park.", "From here the trip takes the coast road (CA-1 and US-101) to Portland: about two days of driving, with Crescent City near the halfway point."],
      ph("Muir Woods National Monument (47879029461).jpg", "Muir Woods Entry Sign"))
 stop("Portland, OR", "2026-12-26", 45.5152, -122.6784, "stay", 46, 36, "Rain most days; snow or ice is possible",
      w("mustard", "red", "teal", "forest"), "Gray skies and evergreen: mustard and red rain jackets look great. Waterproof shoes matter more than color.",
-     ["Base for the week, Dec 26 to Jan 2.", "Day-trip ideas: Columbia River Gorge and Multnomah Falls (40 min), Cannon Beach (1 h 30 min), Mt. Hood (1 h 30 min; carry chains).", "I-5 over Siskiyou Summit (Oregon border) can require chains in storms; check TripCheck before the drive north."],
+     ["Base for the week, Dec 26 to Jan 2.", "Day-trip ideas: Columbia River Gorge and Multnomah Falls (40 min), Cannon Beach (1 h 30 min), Mt. Hood (1 h 30 min; carry chains).", "Winter storms can close stretches of US-101 with slides or flooding; check Caltrans QuickMap and Oregon TripCheck before the drive north."],
      ph("Pearl District and Broadway Bridge.jpg", "HawthorneBridge-Pano.jpg", "Haystack Rock, Oregon (drone photograph).jpg", "Multnomah Falls Lodge"), sleep="Portland area, Dec 26 to Jan 2")
 stop("Portland International Airport (PDX)", "2027-01-02", 45.5898, -122.5951, "end", 46, 36, "Rain likely",
      w("navy", "cream"), "Travel day: comfortable layers.",

@@ -949,7 +949,7 @@ window.STOPS = [
   "why": "A dark green and brown forest with low light: red, yellow, and white keep you visible in photos.",
   "notes": [
    "Parking or shuttle reservation is required in advance (gomuirwoods.com). No cell signal at the park.",
-   "Leaving for Portland by late morning means arriving after midnight; consider splitting the drive."
+   "From here the trip takes the coast road (CA-1 and US-101) to Portland: about two days of driving, with Crescent City near the halfway point."
   ],
   "photos": [
    {
@@ -1002,7 +1002,7 @@ window.STOPS = [
   "notes": [
    "Base for the week, Dec 26 to Jan 2.",
    "Day-trip ideas: Columbia River Gorge and Multnomah Falls (40 min), Cannon Beach (1 h 30 min), Mt. Hood (1 h 30 min; carry chains).",
-   "I-5 over Siskiyou Summit (Oregon border) can require chains in storms; check TripCheck before the drive north."
+   "Winter storms can close stretches of US-101 with slides or flooding; check Caltrans QuickMap and Oregon TripCheck before the drive north."
   ],
   "photos": [
    {
