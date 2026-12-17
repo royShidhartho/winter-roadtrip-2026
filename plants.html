@@ -108,7 +108,7 @@ const route = line => { L.polyline(line, {color:"#fff", weight:6, opacity:.8}).a
 LEGS.filter(l => !(l.to === "Portland, OR")).forEach(l => route(l.line));
 route(COAST.line);
 
-document.getElementById("sub").textContent = `What you can see in late December · ${PLANTS.length} plants in ${REGIONS.length} regions · tap a plant for photos and where to find it`;
+document.getElementById("sub").textContent = `What you can see in late December · ${new Set(PLANTS.map(p => p.sci)).size} species in ${REGIONS.length} regions · tap a plant for photos and where to find it`;
 
 // Spread pins that share a spot (several plants in one garden) into a small ring
 const spots = {};
@@ -144,7 +144,7 @@ PLANTS.forEach((p, i) => {
       <p class="meta">${esc(p.family)}${p.native ? "" : '<span class="tag">Not native</span>'}</p>
       <div class="btns">
         <a class="btn primary" href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}" target="_blank" rel="noopener">Directions</a>
-        <a class="btn" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(p.sci)}" target="_blank" rel="noopener">iNaturalist</a>
+        <a class="btn" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(p.sci.split(" (")[0])}" target="_blank" rel="noopener">iNaturalist</a>
         ${p.source ? `<a class="btn" href="${esc(p.source)}" target="_blank" rel="noopener">Source</a>` : ""}
       </div>
     </div>`;
