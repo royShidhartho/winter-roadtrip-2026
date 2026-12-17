@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plants page plan</title>
+<meta name="claude:search" content="A plan for adding a plants page to a road trip map site. It shows the build as a flow diagram with approval gates, the six research regions, and the default decisions on scope, season and layout. Green on white, with a step checklist.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--panel:light-dark(#f1f6f2,#18261e);--ink:light-dark(#12201a,#e6f0ea);--muted:light-dark(#4f6359,#a3b8ad);--line:light-dark(#cfdcd4,#2c4036);--green:light-dark(#1f6b3f,#6fd39a);--gate:light-dark(#b3420f,#ff9d6b);--gate-bg:light-dark(#fdebdd,#3a2416)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+.band{background:var(--green);color:var(--bg);padding:34px 18px 28px}
+.band div,main{max-width:1100px;margin:0 auto}
+h1{font:700 clamp(30px,5vw,46px)/1.05 Outfit,system-ui,sans-serif;margin:0 0 10px}
+.band p{margin:0;max-width:68ch;font-size:17px}
+main{padding:26px 18px 56px;display:flex;flex-direction:column;gap:30px}
+h2{font:700 22px/1.2 Outfit,system-ui,sans-serif;margin:0 0 10px}
+p{max-width:70ch;margin:0}
+figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.scroll{overflow-x:auto}
+svg{display:block;width:100%;min-width:760px;height:auto;color:var(--ink)}
+figcaption{color:var(--muted);font-size:14.5px;margin-top:10px}
+.g{color:var(--gate)}
+.regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.regions div{background:var(--panel);border-left:5px solid var(--green);border-radius:0 10px 10px 0;padding:10px 14px}
+.regions b{font:700 16px Outfit,system-ui,sans-serif;display:block}
+.regions span{color:var(--muted);font-size:14.5px}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:75ch}
+ul.check{list-style:none;padding:0}
+ul.check li{display:flex;gap:10px;align-items:baseline}
+ul.check input{width:18px;height:18px;flex:none;accent-color:var(--green);transform:translateY(3px)}
+.gatebox{background:var(--gate-bg);border-left:5px solid var(--gate);padding:12px 16px;border-radius:0 10px 10px 0}
+</style>
+</head>
+<body>
+<header class="band"><div>
+<h1>Plants along the route: build plan</h1>
+<p>A new Biodiversity page for the trip map, opened by one pill in the header. It shows what Dad can actually see in late December: photos, short descriptions, and where each plant grows, on an interactive map. The current trip page stays as it is.</p>
+</div></header>
+<main>
+<section>
+<h2>How it gets built, with three gates</h2>
+<figure>
+<div class="scroll">
+<svg viewBox="0 0 1060 330" role="img" aria-label="Flow: your approval, seven research agents in parallel, merge and verify photos, build plants.js, build plants.html and the pill, local checks, push a feature branch, then your go before the live site changes.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
+<g font-family="Nunito Sans,system-ui,sans-serif" font-size="13" fill="currentColor" text-anchor="middle">
+<!-- gate 1 -->
+<g class="g"><polygon points="60,90 110,130 60,170 10,130" fill="none" stroke="currentColor" stroke-width="2"/><text x="60" y="127" font-weight="700">Gate 1</text><text x="60" y="143">your OK</text></g>
+<line x1="110" y1="130" x2="148" y2="130" stroke="currentColor" stroke-width="1.5" marker-end="url(#a)"/>
+<!-- agents -->
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="150" y="20" width="170" height="30" rx="6"/><rect x="150" y="56" width="170" height="30" rx="6"/><rect x="150" y="92" width="170" height="30" rx="6"/><rect x="150" y="128" width="170" height="30" rx="6"/><rect x="150" y="164" width="170" height="30" rx="6"/><rect x="150" y="200" width="170" height="30" rx="6"/><rect x="150" y="236" width="170" height="30" rx="6"/></g>
+<text x="235" y="40">High Plains, Flagstaff</text><text x="235" y="76">Grand Canyon, Page</text><text x="235" y="112">Mojave, Death Valley</text><text x="235" y="148">Sequoia, Bakersfield</text><text x="235" y="184">Big Sur to Muir Woods</text><text x="235" y="220">Redwood and Oregon coast</text><text x="235" y="256">Portland week, day trips</text>
+<text x="235" y="291" font-weight="700">7 research agents</text><text x="235" y="307">same JSON schema each</text>
+<g stroke="currentColor" stroke-width="1.2"><line x1="320" y1="35" x2="370" y2="125"/><line x1="320" y1="71" x2="370" y2="125"/><line x1="320" y1="107" x2="370" y2="125"/><line x1="320" y1="143" x2="370" y2="125"/><line x1="320" y1="179" x2="370" y2="125"/><line x1="320" y1="215" x2="370" y2="125"/><line x1="320" y1="251" x2="370" y2="125"/></g>
+<line x1="370" y1="125" x2="388" y2="125" stroke="currentColor" stroke-width="1.5" marker-end="url(#a)"/>
+<!-- merge -->
+<rect x="390" y="95" width="130" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="455" y="120" font-weight="700">Merge + photo</text><text x="455" y="137">check (Commons API)</text>
+<text x="455" y="180" font-size="12">drops any photo that</text><text x="455" y="195" font-size="12">is missing or wrong species</text>
+<line x1="520" y1="125" x2="548" y2="125" stroke="currentColor" stroke-width="1.5" marker-end="url(#a)"/>
+<!-- build -->
+<rect x="550" y="95" width="130" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="615" y="120" font-weight="700">build_plants.py</text><text x="615" y="137">writes plants.js</text>
+<line x1="680" y1="125" x2="708" y2="125" stroke="currentColor" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="710" y="95" width="130" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="775" y="120" font-weight="700">plants.html</text><text x="775" y="137">+ pill on trip page</text>
+<line x1="775" y1="155" x2="775" y2="203" stroke="currentColor" stroke-width="1.5" marker-end="url(#a)"/>
+<!-- gate 2 -->
+<g class="g"><polygon points="775,205 835,240 775,275 715,240" fill="none" stroke="currentColor" stroke-width="2"/><text x="775" y="237" font-weight="700">Gate 2</text><text x="775" y="253">local checks</text></g>
+<line x1="835" y1="240" x2="868" y2="240" stroke="currentColor" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="870" y="212" width="120" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="930" y="236" font-weight="700">push branch</text><text x="930" y="252">feat/biodiversity</text>
+<line x1="930" y1="212" x2="930" y2="167" stroke="currentColor" stroke-width="1.5" marker-end="url(#a)"/>
+<!-- gate 3 -->
+<g class="g"><polygon points="930,85 985,125 930,165 875,125" fill="none" stroke="currentColor" stroke-width="2"/><text x="930" y="122" font-weight="700">Gate 3</text><text x="930" y="138">your go</text></g>
+<line x1="930" y1="85" x2="930" y2="52" stroke="currentColor" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="870" y="12" width="120" height="38" rx="8" fill="var(--green)"/>
+<text x="930" y="36" fill="var(--bg)" font-weight="700">live on gh-pages</text>
+</g>
+</svg>
+</div>
+<figcaption>Orange diamonds are gates. Gate 1 is this page. Gate 2: desktop, phone width and dark mode all render, every photo loads, no console errors, and the only change to the trip page is the pill. Gate 3: the live site changes only after you say go, because the repo is public.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2>Seven research regions, about 55 plants, with Oregon weighted most</h2>
+<div class="regions">
+<div><b>High Plains and southern Colorado Plateau</b><span>Lubbock, the drive west, Petrified Forest, Flagstaff</span></div>
+<div><b>Grand Canyon and Glen Canyon</b><span>South Rim, Horseshoe Bend, Page, The Wave / Toadstools</span></div>
+<div><b>Mojave</b><span>Lake Mead, Las Vegas, Red Rock Canyon, Death Valley</span></div>
+<div><b>Southern Sierra and Central Valley</b><span>Bakersfield, Sequoia</span></div>
+<div><b>Central coast to Marin</b><span>Big Sur, Natural Bridges, Pacifica, San Francisco, Muir Woods</span></div>
+<div><b>Redwood coast and Oregon coast</b><span>Coast drive on US-101: Mendocino, the Humboldt and Del Norte redwoods, then the Oregon coast to Cannon Beach</span></div>
+<div><b>Portland week and Oregon day trips</b><span>The biggest region, since you spend Dec 26 to Jan 2 here: Portland gardens and arboretums (with holiday hours), Forest Park, Columbia Gorge, Mt. Hood, Silver Falls, Willamette Valley. Target 12 to 15 plants.</span></div>
+</div>
+<p style="margin-top:12px">Each agent returns the same fields: common and scientific name, where to see it (place + coordinates), what it looks like in December, a two-sentence description, a fun fact, a source (NPS species lists, iNaturalist observations from Dec/Jan, botanical gardens), and candidate Commons photos.</p>
+</section>
+
+<section>
+<h2>Defaults I'll use unless you change them</h2>
+<ul>
+<li><b>Plants first.</b> Each region gets one "also look for" line (for example, the wintering monarchs at Natural Bridges), nothing more.</li>
+<li><b>Late-December only.</b> Conifers, evergreens, cacti, yuccas, bark, ferns and mosses, and the few winter bloomers. No spring wildflower lists.</li>
+<li><b>Separate page, same look.</b> <code>plants.html</code> with a back pill, same fonts, colors and dark mode as the trip map. The trip page gains only the Biodiversity pill.</li>
+<li><b>Interactive map.</b> Route line, one pin per plant spot colored by region, region filter pills, and a card per plant with photo, description, "what you'll see in December", where to see it, and a Google Maps link.</li>
+<li><b>Same data pattern as the stops.</b> <code>tools/build_plants.py</code> writes <code>plants.js</code>; nothing is hand-edited.</li>
+</ul>
+</section>
+
+<section>
+<h2>Steps</h2>
+<ul class="check">
+<li><input type="checkbox" disabled> Approve this plan (Gate 1)</li>
+<li><input type="checkbox" disabled> Research: 7 agents in parallel</li>
+<li><input type="checkbox" disabled> Merge, de-duplicate, check every Commons photo through the API</li>
+<li><input type="checkbox" disabled> Write <code>tools/build_plants.py</code> → <code>plants.js</code></li>
+<li><input type="checkbox" disabled> Build <code>plants.html</code> and add the pill to <code>index.html</code></li>
+<li><input type="checkbox" disabled> Verify locally (Gate 2)</li>
+<li><input type="checkbox" disabled> Commit on <code>feat/biodiversity</code> and push that branch</li>
+<li><input type="checkbox" disabled> Your go → merge into <code>gh-pages</code> and push (Gate 3, makes it live)</li>
+</ul>
+</section>
+<p class="gatebox">Plan file: <code>winter-roadtrip-2026/docs/superpowers/plans/2026-12-17-biodiversity-page.md</code></p>
+</main>
+</body>
+</html>
