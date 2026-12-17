@@ -32,6 +32,8 @@ h1{font:700 clamp(26px,4vw,38px)/1.1 var(--display);margin:0;text-wrap:balance}
 .chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chip:focus-visible,.head:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.bio{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;text-decoration:none;font:700 14.5px var(--body);color:#fff;background:#1f7a45;padding:7px 15px 7px 11px;border-radius:999px;min-height:38px}
+.bio:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .wrap{max-width:1400px;margin:0 auto;padding:0 18px 48px;display:grid;grid-template-columns:minmax(340px,460px) 1fr;gap:18px;align-items:start}
 #map{position:sticky;top:12px;height:calc(100vh - 24px);min-height:420px;border-radius:14px;border:1px solid var(--line);order:2;z-index:0;background:var(--panel)}
 #list{display:flex;flex-direction:column;gap:10px;min-width:0}
@@ -85,6 +87,7 @@ footer{max-width:1400px;margin:0 auto;padding:0 18px 40px;color:var(--muted);fon
 <header>
   <h1>Winter Road Trip: Lubbock to Portland</h1>
   <p class="sub">Dec 21, 2026 to Jan 2, 2027 · 20 stops · tap a stop for weather, photos, and what to wear</p>
+  <a class="bio" href="plants.html"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 3c-9 0-15 4-15 12 0 1.6.4 3 1 4.2C7.8 14.6 11 11.4 15 9.6c-3.3 2.3-6 5.7-7.4 10.2 1.1.5 2.3.7 3.6.7C18 20.5 21 13 20 3z"/></svg>Biodiversity: plants on the route</a>
   <div class="chips" id="chips" role="group" aria-label="Filter by day"></div>
 </header>
 <details class="van"><summary>Driving a van with 10 people: <span id="tot"></span></summary>

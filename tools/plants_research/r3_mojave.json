@@ -1,0 +1,238 @@
+{
+ "region": "Mojave Desert",
+ "also_look_for": "Desert bighorn sheep live around Lake Mead and Red Rock Canyon and can be seen in winter.",
+ "plants": [
+  {
+   "common": "Eastern Joshua tree",
+   "scientific": "Yucca jaegeriana",
+   "family": "Asparagaceae",
+   "type": "tree",
+   "stop": "Red Rock Canyon National Conservation Area",
+   "where": "Red Rock Canyon Visitor Center area",
+   "lat": 36.1336,
+   "lon": -115.4259,
+   "december": "Tall, shaggy, spiky-armed trees stand out against the red sandstone; the dark green leaf clusters stay on the plant all winter.",
+   "desc": "A tree-sized yucca of the Mojave Desert, recently recognized as a species distinct from the western Joshua tree. It is an icon of the Mojave and one of the plants most often seen near the Red Rock visitor center.",
+   "fact": "Joshua trees depend on small yucca moths to pollinate their flowers.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Yucca%20jaegeriana&lat=36.1336&lng=-115.4259&radius=3&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Yucca jaegeriana kz01.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Krzysztof Ziarnek, Kenraiz",
+     "width": 4684
+    },
+    {
+     "file": "File:Eastern Joshua tree (Yucca jaegeriana), Lee Canyon Rd, Las Vegas, NV, US imported from iNaturalist photo 386587935.jpg",
+     "license": "CC BY 4.0",
+     "artist": "(c) CK2AZ, some rights reserved (CC BY)",
+     "width": 1536
+    }
+   ]
+  },
+  {
+   "common": "Utah agave",
+   "scientific": "Agave utahensis",
+   "family": "Asparagaceae",
+   "type": "succulent",
+   "stop": "Red Rock Canyon National Conservation Area",
+   "where": "Calico Basin",
+   "lat": 36.1496,
+   "lon": -115.4233,
+   "december": "Blue-gray rosettes edged with small teeth sit on rocky slopes; dried flower stalks from past years may still stand.",
+   "desc": "A small agave that grows on limestone and sandstone slopes in the Mojave. It blooms once, sending up a tall stalk, then the rosette dies.",
+   "fact": "Native peoples roasted agave hearts as food.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Agave%20utahensis&lat=36.13&lng=-115.43&radius=12&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Agave utahensis 16.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Stan Shebs",
+     "width": 1800
+    },
+    {
+     "file": "File:Agave utahensis 17.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Stan Shebs",
+     "width": 1600
+    }
+   ]
+  },
+  {
+   "common": "Engelmann's hedgehog cactus",
+   "scientific": "Echinocereus engelmannii",
+   "family": "Cactaceae",
+   "type": "cactus",
+   "stop": "Red Rock Canyon National Conservation Area",
+   "where": "Red Rock Canyon Visitor Center area",
+   "lat": 36.1351,
+   "lon": -115.4271,
+   "december": "Clustered green stems with dense, pale to pinkish spines; no flowers in December, but the spines are striking in low sun.",
+   "desc": "A clumping cactus with many cylindrical stems, common on Red Rock's rocky slopes. In spring it carries some of the brightest magenta flowers in the desert.",
+   "fact": "A single clump can hold dozens of stems.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Echinocereus%20engelmannii&lat=36.13&lng=-115.43&radius=12&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Echinocereus engelmannii 10.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Stan Shebs",
+     "width": 2000
+    },
+    {
+     "file": "File:2016.04.24 07.23.54 DSC03692 - Flickr - andrey zharkikh.jpg",
+     "license": "CC BY 2.0",
+     "artist": "Andrey Zharkikh from Salt Lake City, USA",
+     "width": 4896
+    }
+   ]
+  },
+  {
+   "common": "Singleleaf pinyon",
+   "scientific": "Pinus monophylla",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "Red Rock Canyon National Conservation Area",
+   "where": "Willow Spring area, Scenic Drive",
+   "lat": 36.161,
+   "lon": -115.5007,
+   "december": "Evergreen, rounded pines with blue-green needles grow on higher, cooler slopes along the west side of Red Rock.",
+   "desc": "The only pine in the world with single needles instead of bundles. It grows with Utah juniper in the higher parts of Red Rock and produces edible pine nuts.",
+   "fact": "Pine nuts from this tree were a staple food of Great Basin peoples.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Pinus%20monophylla&lat=36.16&lng=-115.50&radius=5&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:2013-07-04 15 05 38 Single-leaf Pinyon and Utah Juniper woodland along Interstate 80 in the Wood Hills of Elko County in Nevada.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Famartin",
+     "width": 3264
+    },
+    {
+     "file": "File:2013-06-27 14 53 26 Single-leaf Pinyon on Spruce Mountain, Nevada.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Famartin",
+     "width": 2448
+    }
+   ]
+  },
+  {
+   "common": "Beavertail pricklypear",
+   "scientific": "Opuntia basilaris",
+   "family": "Cactaceae",
+   "type": "cactus",
+   "stop": "Lake Mead National Recreation Area",
+   "where": "Lakeshore Road near the park store",
+   "lat": 36.0402,
+   "lon": -114.8052,
+   "december": "Flat blue-gray pads, often tinged purple in cool weather, with no long spines; flowers come in spring.",
+   "desc": "A spineless-looking pricklypear with fuzzy tufts of tiny barbed bristles called glochids. It grows on the rocky slopes around Lake Mead.",
+   "fact": "Despite looking smooth, the glochids can irritate skin, so look but do not touch.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Opuntia%20basilaris&lat=36.04&lng=-114.805&radius=5&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Beavertail cactus in bloom among rocks, ridge north of Dante's View, Death Valley National Park.jpg",
+     "license": "CC0",
+     "artist": "Z3lvs",
+     "width": 4032
+    },
+    {
+     "file": "File:Beavertail cactus, Opuntia basilaris (15530690450).jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "Jim Morefield from Nevada, USA",
+     "width": 3648
+    }
+   ]
+  },
+  {
+   "common": "California barrel cactus",
+   "scientific": "Ferocactus cylindraceus",
+   "family": "Cactaceae",
+   "type": "cactus",
+   "stop": "Lake Mead National Recreation Area",
+   "where": "Lake Mead Lakeshore Road corridor",
+   "lat": 36.038,
+   "lon": -114.8267,
+   "december": "Ribbed barrels with stout red-to-yellow curved spines; yellow fruits may still crown some plants in winter.",
+   "desc": "A barrel-shaped cactus of the Mojave and Sonoran deserts, common on Lake Mead's rocky slopes. Its stout red spines are its signature.",
+   "fact": "Older plants often lean toward the south, which earned it the nickname compass barrel.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Ferocactus%20cylindraceus&lat=36.03&lng=-114.82&radius=10&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Barrel Cactus Mojave Desert 0022.jpg",
+     "license": "CC0",
+     "artist": "ImagePerson",
+     "width": 2995
+    },
+    {
+     "file": "File:California Barrel Cactus (8938525823).jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "BLM Nevada",
+     "width": 1891
+    }
+   ]
+  },
+  {
+   "common": "Creosote bush",
+   "scientific": "Larrea tridentata",
+   "family": "Zygophyllaceae",
+   "type": "shrub",
+   "stop": "Death Valley National Park",
+   "where": "Mesquite Flat Sand Dunes",
+   "lat": 36.6081,
+   "lon": -117.1176,
+   "december": "Evergreen olive-green shrubs scattered across the flats; after rain the air smells of the resin.",
+   "desc": "The signature shrub of the Mojave. Its waxy leaves hold up through winter, and the plant releases a strong resinous scent when wet.",
+   "fact": "Creosote bushes can regrow as rings from a single clone, and some rings are thought to be thousands of years old.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Larrea%20tridentata&lat=36.6081&lng=-117.1176&radius=5&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Creosote bush in flower Mesquite Dunes.jpg",
+     "license": "CC BY 4.0",
+     "artist": "Kognos",
+     "width": 6000
+    },
+    {
+     "file": "File:Larrea tridentata 2018-04-07 Death Valley Furnace Creek Visitor Center 01.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Agnieszka Kwiecień, Nova",
+     "width": 4573
+    }
+   ]
+  },
+  {
+   "common": "Desert holly",
+   "scientific": "Atriplex hymenelytra",
+   "family": "Amaranthaceae",
+   "type": "shrub",
+   "stop": "Death Valley National Park",
+   "where": "Zabriskie Point parking area",
+   "lat": 36.4208,
+   "lon": -116.8107,
+   "december": "Silvery, holly-shaped leaves glow in low winter sun on the rocky slopes; it is one of the most-observed plants in Death Valley iNaturalist records for this season.",
+   "desc": "A salt-tolerant shrub with silver-white scalloped leaves. It grows on dry, rocky desert slopes around Death Valley.",
+   "fact": "Its silver leaf coating reflects sunlight and helps it survive extreme heat.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Atriplex%20hymenelytra&lat=36.42&lng=-116.81&radius=5&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Atriplex hymenelytra kz2.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Krzysztof Ziarnek, Kenraiz",
+     "width": 3216
+    },
+    {
+     "file": "File:Atriplex hymenelytra kz05.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Krzysztof Ziarnek, Kenraiz",
+     "width": 4978
+    }
+   ]
+  }
+ ]
+}

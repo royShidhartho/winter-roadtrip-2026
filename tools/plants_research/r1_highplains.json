@@ -1,0 +1,192 @@
+{
+ "region": "High Plains and southern Colorado Plateau",
+ "also_look_for": "Bald eagles and other raptors often winter at lakes and open country along the Albuquerque and Flagstaff stretches, and sandhill cranes winter in large flocks on the Lubbock-area playas.",
+ "note": "The Arboretum at Flagstaff is closed for the season in December (reopens late April), so Buffalo Park and Walnut Canyon are the plant stops there. Dropped for lack of verified photos: Rio Grande cottonwood (bosque), fourwing saltbush, honey mesquite, blue grama.",
+ "plants": [
+  {
+   "common": "Southwestern ponderosa pine",
+   "scientific": "Pinus ponderosa var. brachyptera",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "Flagstaff, AZ",
+   "where": "Buffalo Park, Flagstaff",
+   "lat": 35.209,
+   "lon": -111.631,
+   "december": "Tall evergreens with orange-brown, puzzle-piece bark and long needle bundles; look for fallen cones and a snow-dusted park floor.",
+   "desc": "The signature tree of Flagstaff, forming one of the largest contiguous ponderosa forests on Earth around the San Francisco Peaks. Mature trunks have plated bark that glows orange in low winter sun.",
+   "fact": "Warm bark of big ponderosas is often said to smell of vanilla or butterscotch; sniff the crevices on a sunny afternoon.",
+   "native": true,
+   "source": "https://api.inaturalist.org/v1/observations/species_counts?lat=35.198&lng=-111.651&radius=12&iconic_taxa=Plantae&quality_grade=research&month=12,1,2",
+   "photos": [
+    {
+     "file": "File:Large Ponderosa Pine (7166797673).jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "Brady Smith; Coconino National Forest",
+     "width": 2848
+    },
+    {
+     "file": "File:Pinus ponderosa brachyptera foliage cones Arizona.jpg",
+     "license": "CC BY 2.0",
+     "artist": "Alan Levine",
+     "width": 2376
+    }
+   ]
+  },
+  {
+   "common": "Alligator juniper",
+   "scientific": "Juniperus deppeana",
+   "family": "Cupressaceae",
+   "type": "tree",
+   "stop": "Flagstaff, AZ",
+   "where": "Walnut Canyon National Monument, Rim Trail near the visitor center",
+   "lat": 35.1686,
+   "lon": -111.51,
+   "december": "Evergreen blue-green foliage and, on female trees, berry-like cones; the checkered bark is the star in any season. Check conditions first, as canyon trails can be icy.",
+   "desc": "A large juniper whose gray bark breaks into square, scaly plates that resemble alligator hide. It grows scattered through the pinyon-juniper woodland on the canyon rim.",
+   "fact": "Its berry-like cones take about two years to ripen, so a branch can carry cones of different ages.",
+   "native": true,
+   "source": "https://api.inaturalist.org/v1/observations/species_counts?lat=35.198&lng=-111.651&radius=12&iconic_taxa=Plantae&quality_grade=research&month=12,1,2",
+   "photos": [
+    {
+     "file": "File:Alligator Juniper Trunks.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Benjamin Cody",
+     "width": 2592
+    },
+    {
+     "file": "File:Juniperus deppeana (alligator juniper) in the Magdalena Mountains, New Mexico.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Matthew Kowal",
+     "width": 4672
+    }
+   ]
+  },
+  {
+   "common": "Colorado pinyon",
+   "scientific": "Pinus edulis",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "Flagstaff, AZ",
+   "where": "Walnut Canyon National Monument rim, Flagstaff",
+   "lat": 35.1696,
+   "lon": -111.5099,
+   "december": "Short, rounded, dark-green pines with stiff paired needles, often dotted with old cones; sometimes frosted or snow-covered in winter.",
+   "desc": "A small, slow-growing pine that dominates the pinyon-juniper woodlands of the southern Colorado Plateau. Its seeds are the edible pine nuts long gathered by Southwestern peoples.",
+   "fact": "It is the state tree of New Mexico.",
+   "native": true,
+   "source": "https://api.inaturalist.org/v1/observations?taxon_name=Pinus+edulis&lat=35.198&lng=-111.651&radius=15&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:2013-09-23 15 52 10 Pinus edulis near Panorama Point in Capitol Reef National Park.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Famartin",
+     "width": 3264
+    }
+   ]
+  },
+  {
+   "common": "Banana yucca",
+   "scientific": "Yucca baccata",
+   "family": "Asparagaceae",
+   "type": "succulent",
+   "stop": "Petrified Forest National Park",
+   "where": "Painted Desert Inn area, Petrified Forest National Park",
+   "lat": 35.0837,
+   "lon": -109.7887,
+   "december": "Stiff, blue-green rosettes of sword-shaped leaves with curling white fibers along the edges, standing out against tan Painted Desert slopes.",
+   "desc": "A broad, low yucca with thick, rigid leaves that grows in clumps across dry grassland and desert scrub. Its fleshy, banana-shaped fruits were an important food for Native peoples of the Southwest.",
+   "fact": "Yuccas depend on a single type of moth for pollination in a long-running partnership.",
+   "native": true,
+   "source": "https://api.inaturalist.org/v1/observations?taxon_name=Yucca+baccata&lat=35.066&lng=-109.782&radius=25&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Narrow leaf banana yucca (Yucca baccata) - Flickr - brewbooks.jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "brewbooks",
+     "width": 3226
+    }
+   ]
+  },
+  {
+   "common": "Whipple cholla",
+   "scientific": "Cylindropuntia whipplei",
+   "family": "Cactaceae",
+   "type": "cactus",
+   "stop": "Petrified Forest National Park",
+   "where": "Southern park road near Long Logs and Agate House",
+   "lat": 34.8925,
+   "lon": -109.795,
+   "december": "Low, branching, jointed gray-green cactus with dense spines, standing out among dormant shrubs; iNaturalist has a research-grade sighting in the park on December 21, 2019.",
+   "desc": "A compact cholla of the high desert whose cylindrical stems are covered in fine spines. It grows in the grassland and shrubland flats around the petrified logs.",
+   "fact": "Cholla joints break off easily and can root where they land, so a single plant can spread into a thicket.",
+   "native": true,
+   "source": "https://api.inaturalist.org/v1/observations?taxon_name=Cylindropuntia+whipplei&lat=35.066&lng=-109.782&radius=25&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:2016.05.28 07.40.03 DSC04419 - Flickr - andrey zharkikh.jpg",
+     "license": "CC BY 2.0",
+     "artist": "Andrey Zharkikh",
+     "width": 4896
+    }
+   ]
+  },
+  {
+   "common": "Tree cholla (cane cholla)",
+   "scientific": "Cylindropuntia imbricata",
+   "family": "Cactaceae",
+   "type": "cactus",
+   "stop": "drive: Albuquerque, NM",
+   "where": "Elena Gallegos Picnic Area, Albuquerque foothills",
+   "lat": 35.157,
+   "lon": -106.52,
+   "december": "Woody, branching trunks with lumpy tubercled joints; yellow, knobby fruits often hang on through winter.",
+   "desc": "A tall, tree-like cholla that can reach well over head height, common on Albuquerque's foothills and across the Chihuahuan Desert grasslands. It is a signature cactus of New Mexico.",
+   "fact": "Cane cholla fruits are persistent and typically hang on the plant through winter.",
+   "native": true,
+   "source": "https://api.inaturalist.org/v1/observations?taxon_name=Cylindropuntia+imbricata&lat=35.157&lng=-106.52&radius=2&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Cholla in snow.jpg",
+     "license": "Public domain",
+     "artist": "Unknown (public domain)",
+     "width": 1633
+    },
+    {
+     "file": "File:Cane Cholla, Albuquerque.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Skoch3",
+     "width": 3008
+    }
+   ]
+  },
+  {
+   "common": "Lace hedgehog cactus",
+   "scientific": "Echinocereus reichenbachii",
+   "family": "Cactaceae",
+   "type": "cactus",
+   "stop": "Lubbock, TX",
+   "where": "Canyon Lakes / east Lubbock prairie (research-grade iNaturalist sites, Dunbar-Manhattan Heights)",
+   "lat": 33.5696,
+   "lon": -101.8082,
+   "december": "A small, ribbed, cylindrical cactus tucked into short winter grass; its feathery spines are easiest to see on sunny afternoons, and the stem may look shriveled and tinged.",
+   "desc": "A palm-sized cactus of the Southern Great Plains whose comb-like spines overlap in a lace pattern. In spring it bears showy pink-to-magenta flowers, but in December it is an understated winter find.",
+   "fact": "The neat rows of flattened spines are called pectinate, from the Latin word for comb.",
+   "native": true,
+   "source": "https://api.inaturalist.org/v1/observations/species_counts?lat=33.578&lng=-101.855&radius=15&iconic_taxa=Plantae&quality_grade=research&month=12,1,2",
+   "photos": [
+    {
+     "file": "File:Echinocereus reichenbachii by RO.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Rationalobserver",
+     "width": 4953
+    },
+    {
+     "file": "File:Echinocereus reichenbachii (7268902876).jpg",
+     "license": "CC BY 2.0",
+     "artist": "Dornenwolf",
+     "width": 2000
+    }
+   ]
+  }
+ ]
+}

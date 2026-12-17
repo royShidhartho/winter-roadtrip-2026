@@ -1,0 +1,296 @@
+{
+ "region": "Southern Sierra and Central Valley",
+ "also_look_for": "Mule deer often graze near the Giant Forest meadows and the road edges, even in winter.",
+ "plants": [
+  {
+   "common": "Western sycamore",
+   "scientific": "Platanus racemosa",
+   "family": "Platanaceae",
+   "type": "tree",
+   "stop": "Bakersfield, CA",
+   "where": "Kern River Parkway, Bakersfield",
+   "lat": 35.3951,
+   "lon": -119.0288,
+   "december": "The big leaves have dropped, leaving ghostly, mottled white-and-tan limbs and dangling seed balls against the sky.",
+   "desc": "A riverside native tree of California's valleys and foothills, with bark that peels in patches to reveal pale layers. Along the Kern River it marks the cottonwood and sycamore woodland that once lined the valley's streams.",
+   "fact": "Its seeds are packed in round, fuzzy balls that hang in strings, which is why sycamores are sometimes called buttonball trees.",
+   "native": true,
+   "source": "https://www.inaturalist.org/taxa/48689-Platanus-racemosa",
+   "photos": [
+    {
+     "file": "File:Bare Platanus racemosa.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Downtowngal",
+     "width": 2112
+    },
+    {
+     "file": "File:Sunol Preserve Platanus Racemosa bark.jpg",
+     "license": "CC0",
+     "artist": "Awinch1001",
+     "width": 3024
+    }
+   ]
+  },
+  {
+   "common": "California buckeye",
+   "scientific": "Aesculus californica",
+   "family": "Sapindaceae",
+   "type": "tree",
+   "stop": "Sequoia National Park",
+   "where": "Potwisha, Generals Highway foothills",
+   "lat": 36.5172,
+   "lon": -118.8005,
+   "december": "Bare, smooth gray-white branches hold pear-shaped husks; the tree sheds its leaves in summer drought, so it looks dormant now.",
+   "desc": "A small foothill tree that drops its leaves early to survive dry summers, then leafs out again before most other trees. In the Sequoia foothills it grows on rocky slopes along the Kaweah River.",
+   "fact": "Its large seeds are toxic raw, but Native Californians leached them to make them edible.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Aesculus%20californica&lat=36.49&lng=-118.83&radius=15&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Aesculus californica drought deciduous Mount Diablo 10.jpg",
+     "license": "CC BY 4.0",
+     "artist": "Awinch1001",
+     "width": 4608
+    },
+    {
+     "file": "File:Aesculus californica Fruit Mount Diablo 9.jpg",
+     "license": "CC BY 4.0",
+     "artist": "Awinch1001",
+     "width": 4608
+    }
+   ]
+  },
+  {
+   "common": "Toyon",
+   "scientific": "Heteromeles arbutifolia",
+   "family": "Rosaceae",
+   "type": "shrub",
+   "stop": "Sequoia National Park",
+   "where": "Potwisha, Generals Highway foothills",
+   "lat": 36.5172,
+   "lon": -118.8005,
+   "december": "Glossy evergreen leaves with clusters of bright red berries, the closest thing to a native Christmas shrub.",
+   "desc": "A large evergreen chaparral shrub with toothed leaves and heavy berry clusters that ripen in late fall and winter. Birds such as robins and waxwings feed on the berries.",
+   "fact": "It is often called California holly or Christmas berry, and a popular story links it to the name of Hollywood.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Heteromeles%20arbutifolia&lat=36.516&lng=-118.7997&radius=15&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Toyon berries.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "LittleT889",
+     "width": 3024
+    },
+    {
+     "file": "File:Toyon - Elfin Forest.jpg",
+     "license": "CC0",
+     "artist": "Z3lvs",
+     "width": 3024
+    }
+   ]
+  },
+  {
+   "common": "Whiteleaf manzanita",
+   "scientific": "Arctostaphylos viscida",
+   "family": "Ericaceae",
+   "type": "shrub",
+   "stop": "Sequoia National Park",
+   "where": "Foothills Visitor Center garden, Ash Mountain",
+   "lat": 36.4894,
+   "lon": -118.8295,
+   "december": "Smooth, deep red-brown limbs and waxy gray-green leaves stand out against the winter grass; some manzanitas start flower buds now.",
+   "desc": "A stiff evergreen shrub of Sierra foothill chaparral and oak woodland with twisting, mahogany-colored bark. It is common on dry slopes along the lower Generals Highway.",
+   "fact": "Manzanita is Spanish for little apple, after its small round fruits.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Arctostaphylos%20viscida&lat=36.49&lng=-118.83&radius=15&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Arctostaphylos viscida - Flickr - brewbooks.jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "brewbooks from near Seattle, USA",
+     "width": 3264
+    },
+    {
+     "file": "File:Arctostaphylos viscida kz1.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Krzysztof Ziarnek, Kenraiz",
+     "width": 1976
+    }
+   ]
+  },
+  {
+   "common": "Chaparral yucca (Our Lord's candle)",
+   "scientific": "Hesperoyucca whipplei",
+   "family": "Asparagaceae",
+   "type": "succulent",
+   "stop": "Sequoia National Park",
+   "where": "Hospital Rock area, Generals Highway",
+   "lat": 36.5336,
+   "lon": -118.7724,
+   "december": "A spiky silver-green rosette sits on dry rocky slopes, often with last spring's dried flower stalk still standing.",
+   "desc": "A stemless yucca of dry canyon slopes and chaparral whose stiff, needle-tipped leaves form a dense ball. It sends up a towering stalk of creamy flowers in spring.",
+   "fact": "Each rosette flowers once and then dies, so the tall stalk marks the plant's one big bloom.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Hesperoyucca%20whipplei&lat=36.5261&lng=-118.8003&radius=15&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Chaparral Yucca - Elfin Forest.jpg",
+     "license": "CC0",
+     "artist": "Z3lvs",
+     "width": 3024
+    },
+    {
+     "file": "File:Chaparral Yucca - Menifee Hills 1.jpg",
+     "license": "CC0",
+     "artist": "Z3lvs",
+     "width": 6048
+    }
+   ]
+  },
+  {
+   "common": "Canyon live oak",
+   "scientific": "Quercus chrysolepis",
+   "family": "Fagaceae",
+   "type": "tree",
+   "stop": "Sequoia National Park",
+   "where": "Potwisha, Kaweah River",
+   "lat": 36.5172,
+   "lon": -118.8005,
+   "december": "Evergreen, holly-like leaves with a pale golden fuzz underneath, and a sprawling trunk gray with lichen.",
+   "desc": "A tough, long-lived evergreen oak of steep canyons and rocky slopes in the Sierra foothills. Its acorn caps are covered in a golden, felty fuzz.",
+   "fact": "Its very hard wood earned it the nickname maul oak, after the splitting mauls early settlers made from it.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Quercus%20chrysolepis&lat=36.5172&lng=-118.8005&radius=15&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Quercus chrysolepis kz1.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Krzysztof Ziarnek, Kenraiz",
+     "width": 3216
+    },
+    {
+     "file": "File:Quercus chrysolepis acorns.jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "Doug Beckers on Flickr",
+     "width": 2816
+    }
+   ]
+  },
+  {
+   "common": "Incense cedar",
+   "scientific": "Calocedrus decurrens",
+   "family": "Cupressaceae",
+   "type": "tree",
+   "stop": "Sequoia National Park",
+   "where": "Giant Forest Museum",
+   "lat": 36.5614,
+   "lon": -118.7704,
+   "december": "Flat, scale-like green sprays and shaggy cinnamon-red, fluted trunks stand out dark against the snow.",
+   "desc": "A tall native conifer of the mid-elevation Sierra with deeply furrowed, reddish bark and fragrant foliage. Look for it mixed in among the giant sequoias.",
+   "fact": "Most wooden pencils in the United States have long been made from its wood.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Calocedrus%20decurrens&lat=36.56&lng=-118.77&radius=15&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Calocedrus decurrens bark.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Gmihail at Serbian Wikipedia",
+     "width": 3240
+    },
+    {
+     "file": "File:Incense Cedar (Calocedrus decurrens) 6164.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Chris Light",
+     "width": 6000
+    }
+   ]
+  },
+  {
+   "common": "Sugar pine",
+   "scientific": "Pinus lambertiana",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "Sequoia National Park",
+   "where": "General Sherman Tree parking area",
+   "lat": 36.5816,
+   "lon": -118.7514,
+   "december": "Straight-trunked giants with long, drooping cones hanging from the tips of high branches.",
+   "desc": "The tallest and largest pine in the world, growing in Sierra mixed conifer forest alongside giant sequoia. Its cones are the longest of any conifer.",
+   "fact": "Its cones can reach about 20 inches long, longer than a loaf of bread.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Pinus%20lambertiana&lat=36.5816&lng=-118.7514&radius=15&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Pinus lambertiana trees Sequoia NP.jpg",
+     "license": "CC BY 2.0",
+     "artist": "Silversyrpher (very busy at the moment)",
+     "width": 3174
+    },
+    {
+     "file": "File:Pinus lambertiana female cone (01).jpg",
+     "license": "CC BY 4.0",
+     "artist": "Aaron Liston",
+     "width": 1536
+    }
+   ]
+  },
+  {
+   "common": "White fir",
+   "scientific": "Abies concolor",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "Sequoia National Park",
+   "where": "Crescent Meadow",
+   "lat": 36.5522,
+   "lon": -118.7455,
+   "december": "Dark, snow-dusted evergreens with soft, flat needles; moss often grows on the lower bark.",
+   "desc": "A common fir of the Sierra's mixed conifer belt, with long, flat, blue-green needles that curve upward on the branch. In the Sierra it grows in the same forest as giant sequoia.",
+   "fact": "Crushed needles give off a citrusy scent, and the cones stand upright on the branches instead of hanging.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations?taxon_name=Abies%20concolor&lat=36.565&lng=-118.773&radius=15&quality_grade=research",
+   "photos": [
+    {
+     "file": "File:Moss on White Fir tree.jpg",
+     "license": "CC0",
+     "artist": "Drakonfly",
+     "width": 1224
+    },
+    {
+     "file": "File:White Fir Forest (7589428356).jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "David Prasad from Welches, OR., United States",
+     "width": 4928
+    }
+   ]
+  },
+  {
+   "common": "Giant sequoia",
+   "scientific": "Sequoiadendron giganteum",
+   "family": "Cupressaceae",
+   "type": "tree",
+   "stop": "Sequoia National Park",
+   "where": "General Sherman Tree and Congress Trail, Giant Forest",
+   "lat": 36.5816,
+   "lon": -118.7514,
+   "december": "Towering, rusty-red fluted trunks with evergreen crowns, often with snow on the ground and a hush under the trees.",
+   "desc": "The largest tree on Earth by volume, found only in scattered groves on the western slope of the Sierra Nevada. The General Sherman Tree is the biggest of them, and the Congress Trail loops through a grove of giants.",
+   "fact": "Its thick, fibrous bark helps it survive fire, and fire helps release seeds from its small cones.",
+   "native": true,
+   "source": "https://www.nps.gov/seki/learn/nature/sherman.htm",
+   "photos": [
+    {
+     "file": "File:General Sherman Tree Trail, Sequoia (29438575702).jpg",
+     "license": "CC BY 2.0",
+     "artist": "Fabio Achilli from Milano, Italy",
+     "width": 4608
+    },
+    {
+     "file": "File:Congress Trail, Sequoia (28927221793).jpg",
+     "license": "CC BY 2.0",
+     "artist": "Fabio Achilli from Milano, Italy",
+     "width": 4608
+    }
+   ]
+  }
+ ]
+}

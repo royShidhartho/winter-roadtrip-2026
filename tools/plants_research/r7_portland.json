@@ -1,0 +1,412 @@
+{
+ "region": "Portland week and Oregon day trips",
+ "also_look_for": "Wintering tundra swans and Canada geese on the Willamette Valley refuges and Sauvie Island, and bald eagles along the Columbia.",
+ "plants": [
+  {
+   "common": "Douglas-fir",
+   "scientific": "Pseudotsuga menziesii",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "Portland, OR",
+   "where": "Hoyt Arboretum, Washington Park",
+   "lat": 45.5104,
+   "lon": -122.7165,
+   "december": "Towering evergreen trunks with deeply furrowed bark and cones whose three-pointed bracts stick out between the scales. The arboretum grounds are open 5 am to 10 pm daily; check hoytarboretum.org for visitor center holiday hours.",
+   "desc": "The dominant conifer of Pacific Northwest forests and Oregon's state tree. It grows from the coast ranges to the Cascade foothills and anchors the forests around Portland.",
+   "fact": "It is not a true fir; the genus name Pseudotsuga means 'false hemlock'.",
+   "native": true,
+   "source": "https://www.hoytarboretum.org/?p=108",
+   "photos": [
+    {
+     "file": "File:Pseudotsuga menziesii 28226.JPG",
+     "license": "CC BY 2.5",
+     "artist": "Walter Siegmund",
+     "width": 1920
+    },
+    {
+     "file": "File:Pseudotsuga menziesii 7456.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Walter Siegmund (talk)",
+     "width": 2848
+    }
+   ]
+  },
+  {
+   "common": "Western hemlock",
+   "scientific": "Tsuga heterophylla",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "Portland, OR",
+   "where": "Wildwood Trail, Forest Park",
+   "lat": 45.56,
+   "lon": -122.77,
+   "december": "Feathery, evergreen foliage and a drooping leader at the top of each tree; research-grade December and January sightings are recorded in Forest Park, which is free and open all week.",
+   "desc": "A shade-tolerant conifer that fills the understory and canopy of wet Pacific Northwest forests. Its fine, flat sprays of short needles of two lengths give it a soft look.",
+   "fact": "The nodding tip of the tree is a quick way to tell it from Douglas-fir and cedar.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations/105591402",
+   "photos": [
+    {
+     "file": "File:Tsuga heterophylla near Rainier.jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "Alex O'Neal",
+     "width": 2420
+    },
+    {
+     "file": "File:Western Hemlock (Tsuga heterophylla) (30829521717).jpg",
+     "license": "Public domain",
+     "artist": "GlacierNPS",
+     "width": 3424
+    }
+   ]
+  },
+  {
+   "common": "Western redcedar",
+   "scientific": "Thuja plicata",
+   "family": "Cupressaceae",
+   "type": "tree",
+   "stop": "Silver Falls State Park",
+   "where": "Trail of Ten Falls, Silver Falls State Park",
+   "lat": 44.879,
+   "lon": -122.654,
+   "december": "Flat, scaly evergreen sprays and shaggy, fibrous reddish bark, dripping and mossy in winter rain. Check Oregon State Parks for winter trail conditions and closures before you go.",
+   "desc": "A giant of wet forests whose rot-resistant wood has been central to Pacific Northwest Native cultures for house planks, canoes and clothing. Old trees have buttressed, fluted trunks.",
+   "fact": "It is not a true cedar; it belongs to the cypress family.",
+   "native": true,
+   "source": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=137",
+   "photos": [
+    {
+     "file": "File:Giant Western Redcedar in South Whidbey State Park.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Jtmorgan",
+     "width": 2304
+    },
+    {
+     "file": "File:Foliage 3389.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Chris Light",
+     "width": 3072
+    }
+   ]
+  },
+  {
+   "common": "Bigleaf maple",
+   "scientific": "Acer macrophyllum",
+   "family": "Sapindaceae",
+   "type": "tree",
+   "stop": "Portland, OR",
+   "where": "Lower Macleay Trail, Forest Park",
+   "lat": 45.5355,
+   "lon": -122.7123,
+   "december": "Bare branches wrapped in thick green moss, with licorice ferns growing along the limbs; in late December the whole trail looks like a green cave.",
+   "desc": "A native maple with the largest leaves of any maple. Its trunks and limbs hold some of the thickest moss and fern gardens in the temperate rainforest.",
+   "fact": "Its leaves can be a foot or more across.",
+   "native": true,
+   "source": "https://www.fs.usda.gov/database/feis/plants/tree/acemac/all.html",
+   "photos": [
+    {
+     "file": "File:Acer macrophyllum in Hoh ValleyB.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "WolfmanSF",
+     "width": 3970
+    },
+    {
+     "file": "File:Acer macrophyllum 3.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Thayne Tuason",
+     "width": 2576
+    }
+   ]
+  },
+  {
+   "common": "Licorice fern",
+   "scientific": "Polypodium glycyrrhiza",
+   "family": "Polypodiaceae",
+   "type": "fern",
+   "stop": "Columbia River Gorge",
+   "where": "Wahkeena Trail and Multnomah Falls",
+   "lat": 45.5762,
+   "lon": -122.1158,
+   "december": "Bright green fronds that sprout from mossy maple limbs and basalt ledges; it is dormant in summer and fresh and green through winter rains.",
+   "desc": "A native fern that perches on trees and rocks instead of the ground. Its sweet-tasting rhizomes gave it its name.",
+   "fact": "It does the opposite of most plants: it grows in the wet winter and goes dormant in the dry summer.",
+   "native": true,
+   "source": "https://www.inaturalist.org/taxa/55104-Polypodium-glycyrrhiza",
+   "photos": [
+    {
+     "file": "File:Licorice ferns growing on bigleaf maple.jpg",
+     "license": "CC BY 4.0",
+     "artist": "Totalirus",
+     "width": 3024
+    },
+    {
+     "file": "File:Polypodium glycyrrhiza on mossy tree.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Russetburbank",
+     "width": 1920
+    }
+   ]
+  },
+  {
+   "common": "Western sword fern",
+   "scientific": "Polystichum munitum",
+   "family": "Dryopteridaceae",
+   "type": "fern",
+   "stop": "Silver Falls State Park",
+   "where": "Trail of Ten Falls, Silver Falls State Park",
+   "lat": 44.879,
+   "lon": -122.654,
+   "december": "Dense, evergreen clumps of dark glossy fronds covering the forest floor and lining the trail, often frosted or dripping; a research-grade January 1 sighting is recorded in the park.",
+   "desc": "The most common fern of Pacific Northwest forests, with long, sword-shaped, leathery fronds. It stays green all winter.",
+   "fact": "Pacific Northwest Native peoples used the fronds to line cooking pits and berry baskets.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations/147066431",
+   "photos": [
+    {
+     "file": "File:Polystichum munitum 4296.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Chris Light",
+     "width": 6000
+    },
+    {
+     "file": "File:Sword fern (Polystichum munitum) 6027.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Chris Light",
+     "width": 4608
+    }
+   ]
+  },
+  {
+   "common": "Salal",
+   "scientific": "Gaultheria shallon",
+   "family": "Ericaceae",
+   "type": "shrub",
+   "stop": "Portland, OR",
+   "where": "Wildwood Trail, Forest Park",
+   "lat": 45.56,
+   "lon": -122.77,
+   "december": "Glossy, leathery evergreen leaves forming a waist-high thicket under the conifers; dried berries may linger on some stems.",
+   "desc": "A tough native evergreen of Pacific Northwest forest understories and a member of the blueberry and heather family. Florists use its leaves in cut-flower arrangements.",
+   "fact": "Its name, salal, comes from the Chinook Jargon of the Pacific Northwest.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations/38236448",
+   "photos": [
+    {
+     "file": "File:Gaultheria shallon, Nehalem, Oregon.jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "Jami Dwyer from Portland, OR, USA",
+     "width": 2471
+    },
+    {
+     "file": "File:Gaultheria shallon RF.jpg",
+     "license": "CC BY 4.0",
+     "artist": "Robert Flogaus-Faust",
+     "width": 2316
+    }
+   ]
+  },
+  {
+   "common": "Tall Oregon grape",
+   "scientific": "Berberis aquifolium",
+   "family": "Berberidaceae",
+   "type": "shrub",
+   "stop": "Portland, OR",
+   "where": "Hoyt Arboretum and Overlook Trail",
+   "lat": 45.511,
+   "lon": -122.716,
+   "december": "Holly-like leathery leaves that can turn bronze or purple in the cold, with yellow flower buds forming for spring; a research-grade December sighting is recorded on Portland's Overlook Trail.",
+   "desc": "Oregon's state flower, a native evergreen shrub of open woods and rocky slopes. Its yellow clusters bloom in late winter and spring and give way to blue berries.",
+   "fact": "It is not a grape at all; it belongs to the barberry family.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations/331027711",
+   "photos": [
+    {
+     "file": "File:Berberis aquifolium 8170.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Chris Light",
+     "width": 4608
+    },
+    {
+     "file": "File:Berberis aquifolium 6228.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Chris Light",
+     "width": 6000
+    }
+   ]
+  },
+  {
+   "common": "Oregon white oak",
+   "scientific": "Quercus garryana",
+   "family": "Fagaceae",
+   "type": "tree",
+   "stop": "Willamette Valley",
+   "where": "Baskett Slough National Wildlife Refuge",
+   "lat": 44.974,
+   "lon": -123.238,
+   "december": "Leafless, gnarled limbs thick with moss and lichen over wet winter grass; a research-grade January sighting is recorded on Baskett Butte.",
+   "desc": "The signature oak of the Willamette Valley's oak savanna and Oregon's most common native oak. These wide-crowned trees shelter wintering wildlife.",
+   "fact": "Indigenous burning kept the Willamette Valley savanna open for oaks.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations/269639752",
+   "photos": [
+    {
+     "file": "File:Oregon white oak (Quercus garryana) 9394.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Chris Light",
+     "width": 4000
+    },
+    {
+     "file": "File:Quercus garryana 1 (brewbooks).jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "J Brew",
+     "width": 2592
+    }
+   ]
+  },
+  {
+   "common": "Mountain hemlock",
+   "scientific": "Tsuga mertensiana",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "Mt. Hood",
+   "where": "Timberline Lodge area",
+   "lat": 45.3311,
+   "lon": -121.7113,
+   "december": "Snow-laden, dark blue-green evergreens with drooping tops at the edge of the treeline; Timberline Lodge advertises Mt. Hood's longest winter season; check road and weather conditions and Sno-Park permit rules before driving up.",
+   "desc": "A conifer of high, snowy mountains whose limber branches shed heavy snow. It is the characteristic tree of the subalpine forest on Mount Hood.",
+   "fact": "Its needles grow all around the twig in star-like tufts, unlike the flat sprays of western hemlock.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations/259807332",
+   "photos": [
+    {
+     "file": "File:Tsuga mertensiana 9248.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Walter Siegmund (talk)",
+     "width": 4272
+    },
+    {
+     "file": "File:Mountain Hemlock Tsuga mertensiana foliage in Alpine Lakes Wilderness.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Vertaholic",
+     "width": 2341
+    }
+   ]
+  },
+  {
+   "common": "Pacific madrone",
+   "scientific": "Arbutus menziesii",
+   "family": "Ericaceae",
+   "type": "tree",
+   "stop": "Portland, OR",
+   "where": "Oaks Bottom Wildlife Refuge bluff",
+   "lat": 45.4746,
+   "lon": -122.653,
+   "december": "Smooth cinnamon-red bark peeling in curls and glossy evergreen leaves; red-orange berries can still hang on the branches.",
+   "desc": "A broadleaf evergreen native that grows scattered along the Pacific coast and in the Portland area. It is one of the Pacific Northwest's most striking trees.",
+   "fact": "The bark peels away in thin papery sheets each year.",
+   "native": true,
+   "source": "https://www.inaturalist.org/observations/198548635",
+   "photos": [
+    {
+     "file": "File:Pacific Madrone Arbutus menziesii Peeling tree bark.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Photo by and (c)2007 Jina Lee",
+     "width": 2816
+    },
+    {
+     "file": "File:Pacific Madrone (10334915843).jpg",
+     "license": "CC BY 2.0",
+     "artist": "Oregon Caves from Cave Junction, USA",
+     "width": 1536
+    }
+   ]
+  },
+  {
+   "common": "Wintersweet",
+   "scientific": "Chimonanthus praecox",
+   "family": "Calycanthaceae",
+   "type": "shrub",
+   "stop": "Portland, OR",
+   "where": "Fragrance Courtyard, Lan Su Chinese Garden",
+   "lat": 45.5249,
+   "lon": -122.6727,
+   "december": "Waxy, translucent pale yellow flowers on bare twigs with a spicy scent. Lan Su is open daily 10 am to 4:30 pm (last entry 4 pm) but closed Dec 25 and Jan 1.",
+   "desc": "A Chinese shrub famous for blooming in the dead of winter. Lan Su's two plants (one near the Moon Gate, one in the northwest bed) usually start blooming in December.",
+   "fact": "Its flowers appear on leafless branches, and the fragrance carries across the courtyard.",
+   "native": false,
+   "source": "https://lansugarden.org/hort-tidbit-december-2025-wintersweet/",
+   "photos": [
+    {
+     "file": "File:Chimonanthus praecox 9zz.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Photo by David J. Stang",
+     "width": 2336
+    },
+    {
+     "file": "File:Wintersweet (25122427046).jpg",
+     "license": "CC BY 2.0",
+     "artist": "Melissa McMasters from Memphis, TN, United States",
+     "width": 4692
+    }
+   ]
+  },
+  {
+   "common": "Sasanqua camellia",
+   "scientific": "Camellia sasanqua",
+   "family": "Theaceae",
+   "type": "shrub",
+   "stop": "Portland, OR",
+   "where": "Fragrance Courtyard, Lan Su Chinese Garden",
+   "lat": 45.5249,
+   "lon": -122.6727,
+   "december": "Glossy evergreen shrubs with pink or white blooms at the Fragrance Courtyard; open daily 10 am to 4:30 pm (last entry 4 pm) but closed Dec 25 and Jan 1.",
+   "desc": "A fall-to-winter blooming camellia from Japan, named by Lan Su as a fragrant bloomer in the Fragrance Courtyard.",
+   "fact": "It is in the same genus as the tea plant.",
+   "native": false,
+   "source": "https://lansugarden.org/hort-tidbit-december-2025-wintersweet/",
+   "photos": [
+    {
+     "file": "File:Camellia sasanqua (flower).jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Alpsdake",
+     "width": 2400
+    },
+    {
+     "file": "File:Camellia sasanqua, Nagai Botanical Garden, January 2026 -1295.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Laitche",
+     "width": 6720
+    }
+   ]
+  },
+  {
+   "common": "Witch hazel",
+   "scientific": "Hamamelis x intermedia",
+   "family": "Hamamelidaceae",
+   "type": "shrub",
+   "stop": "Portland, OR",
+   "where": "Vietnam Veterans of Oregon Memorial, Hoyt Arboretum",
+   "lat": 45.5104,
+   "lon": -122.7165,
+   "december": "Spidery red, orange or yellow ribbon flowers on bare branches; Hoyt says most flowers open January to March, so late December shows swollen buds and a few early blooms. Park open 5 am to 10 pm.",
+   "desc": "Hoyt grows more than 60 taxa of witch hazel, most near the Vietnam Veterans of Oregon Memorial at the start of the Wildwood Trail. They are among the first shrubs to bloom in the new year.",
+   "fact": "Its seed capsules snap open and shoot the black seeds several yards, earning the nickname snapping hazel.",
+   "native": false,
+   "source": "https://www.hoytarboretum.org/witch-hazels/",
+   "photos": [
+    {
+     "file": "File:Hamamelis x intermedia.jpg",
+     "license": "CC BY 4.0",
+     "artist": "Bootleg bird",
+     "width": 2048
+    },
+    {
+     "file": "File:Hamamelis x intermedia 'Angelly' 01.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Dominicus Johannes Bergsma",
+     "width": 3323
+    }
+   ]
+  }
+ ]
+}

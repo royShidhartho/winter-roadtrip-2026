@@ -1,0 +1,260 @@
+{
+ "region": "Redwood coast and Oregon coast",
+ "also_look_for": "Gray whales migrate south past the coast headlands (Mendocino, Cape Perpetua, Depoe Bay) in late December, and Roosevelt elk graze in Prairie Creek's Elk Prairie.",
+ "plants": [
+  {
+   "common": "Coast redwood",
+   "scientific": "Sequoia sempervirens",
+   "family": "Cupressaceae",
+   "type": "tree",
+   "stop": "drive: Humboldt redwoods",
+   "where": "Founders Grove loop, Humboldt Redwoods State Park (Avenue of the Giants)",
+   "lat": 40.3518,
+   "lon": -123.9262,
+   "december": "Evergreen and unchanged in winter; fog and drizzle drip from the canopy and the forest floor is at its wettest and greenest.",
+   "desc": "The tallest tree species on Earth, found only in a narrow fog belt along the Pacific coast. Founders Grove has a flat, short loop trail suited to a family stop.",
+   "fact": "Coast redwoods can reach about 380 feet tall and take up fog water through their needles.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Sequoia_sempervirens",
+   "photos": [
+    {
+     "file": "File:Founders Grove, Humboldt Redwoods State Park - Coast Redwood (Sequoia sempervirens) - Flickr - Jay Sturner.jpg",
+     "license": "CC BY 2.0",
+     "artist": "Jay Sturner from USA",
+     "width": 1600
+    }
+   ]
+  },
+  {
+   "common": "Mendocino cypress and Bolander beach pine (pygmy forest)",
+   "scientific": "Hesperocyparis pygmaea (with Pinus contorta var. bolanderi)",
+   "family": "Cupressaceae / Pinaceae",
+   "type": "tree",
+   "stop": "drive: Mendocino coast",
+   "where": "Pygmy forest at Jug Handle State Natural Reserve (Ecological Staircase), Caspar",
+   "lat": 39.3722,
+   "lon": -123.8,
+   "december": "Evergreen year-round; the stunted trees stand in wet, boggy-looking acid soil and are easiest to appreciate on a damp winter day.",
+   "desc": "On the highest terrace of the Ecological Staircase, nutrient-poor, acidic soil keeps mature cypress and pine only a few feet tall. Mature trees can be decades old yet look like bonsai.",
+   "fact": "The Ecological Staircase at Jug Handle climbs five wave-cut terraces, each about 100,000 years older than the one below.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Pygmy_forest",
+   "photos": [
+    {
+     "file": "File:Mendocino Pygmy Forest in Van Damme State Park 3.jpg",
+     "license": "CC BY 2.0",
+     "artist": "Jason Sturner",
+     "width": 1600
+    }
+   ]
+  },
+  {
+   "common": "Coast silk tassel",
+   "scientific": "Garrya elliptica",
+   "family": "Garryaceae",
+   "type": "shrub",
+   "stop": "drive: Mendocino coast",
+   "where": "Coastal scrub along the Mendocino Headlands State Park trails, Mendocino",
+   "lat": 39.305,
+   "lon": -123.8087,
+   "december": "A genuine winter bloomer: gray-green male plants start hanging long silvery catkins in winter (peak is typically January to February), so look for early tassels.",
+   "desc": "An evergreen coastal shrub with leathery, wavy-edged leaves and separate male and female plants. Males carry showy, tassel-like catkins up to several inches long.",
+   "fact": "It is dioecious, meaning only the male plants show the dramatic long tassels.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Garrya_elliptica",
+   "photos": [
+    {
+     "file": "File:Garrya elliptica male catkins.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Nadiatalent",
+     "width": 960
+    }
+   ]
+  },
+  {
+   "common": "Western maidenhair (five-finger fern)",
+   "scientific": "Adiantum aleuticum",
+   "family": "Pteridaceae",
+   "type": "fern",
+   "stop": "drive: Del Norte redwoods",
+   "where": "Fern Canyon, Prairie Creek Redwoods State Park (Gold Bluffs Beach)",
+   "lat": 41.4001,
+   "lon": -124.0668,
+   "december": "Fern-draped 50-foot walls are at their wettest; ferns here are green year-round. Access road (Davison Road, creek crossings) can flood or close after winter storms, so check State Parks conditions before you go.",
+   "desc": "A delicate fern with fan-like fronds on glossy black stalks, clinging to constantly dripping canyon walls. At Fern Canyon it grows with sword fern, lady fern and other species in a narrow, fern-covered gorge.",
+   "fact": "Fern Canyon was a filming location for the 1997 movie The Lost World: Jurassic Park.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Adiantum_aleuticum",
+   "photos": [
+    {
+     "file": "File:Adiantum aleuticum Nisene Marks Forest.jpg",
+     "license": "CC0",
+     "artist": "Awinch1001",
+     "width": 3024
+    }
+   ]
+  },
+  {
+   "common": "Redwood sorrel",
+   "scientific": "Oxalis oregana",
+   "family": "Oxalidaceae",
+   "type": "wildflower",
+   "stop": "drive: Del Norte redwoods",
+   "where": "Stout Memorial Grove, Jedediah Smith Redwoods State Park (via Howland Hill Road)",
+   "lat": 41.7918,
+   "lon": -124.0837,
+   "december": "Evergreen clover-like leaves carpet the forest floor all winter. Howland Hill Road is narrow, unpaved and can be muddy, and the summer footbridge across the Smith River from the campground is removed in winter, so drive in.",
+   "desc": "A low, shamrock-leaved plant that forms bright green carpets beneath redwoods and tolerates deep shade. White to pink flowers appear in spring, but the foliage is the winter show.",
+   "fact": "Its leaflets fold down in direct sun and at night, a movement called photonasty.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Oxalis_oregana",
+   "photos": [
+    {
+     "file": "File:Oxalis oregana 1853.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Walter Siegmund (talk)",
+     "width": 4272
+    },
+    {
+     "file": "File:Redwood Sorrel (Oxalis oregana) - Flickr - brewbooks (1).jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "brewbooks from near Seattle, USA",
+     "width": 4608
+    }
+   ]
+  },
+  {
+   "common": "Sitka spruce",
+   "scientific": "Picea sitchensis",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "drive: Oregon central coast",
+   "where": "Giant Spruce Trail, Cape Perpetua Scenic Area, Yachats",
+   "lat": 44.2756,
+   "lon": -124.0905,
+   "december": "Evergreen with sharp, stiff needles; the trail along Cape Creek is shaded, wet and mossy in winter.",
+   "desc": "The largest spruce in the world and the signature conifer of the fog-washed Pacific coast. A short, mostly level trail from the visitor center leads to the Giant Spruce, estimated at more than 500 years old.",
+   "fact": "Sitka spruce wood was prized for aircraft frames in the early 20th century because it is light and strong.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Picea_sitchensis",
+   "photos": [
+    {
+     "file": "File:Picea sitchensis Wild Pacific Trail, Ucluelet 1.jpg",
+     "license": "CC BY 2.0",
+     "artist": "Roland Tanglao from Vancouver, Canada",
+     "width": 3456
+    },
+    {
+     "file": "File:Sitka 01.JPG",
+     "license": "CC BY-SA 4.0",
+     "artist": "Graaf van Vlaanderen",
+     "width": 3779
+    }
+   ]
+  },
+  {
+   "common": "California pitcher plant (cobra lily)",
+   "scientific": "Darlingtonia californica",
+   "family": "Sarraceniaceae",
+   "type": "wildflower",
+   "stop": "drive: Oregon central coast",
+   "where": "Darlingtonia State Natural Site, 5 miles north of Florence on US-101",
+   "lat": 44.02,
+   "lon": -124.11,
+   "december": "The hooded, cobra-shaped pitchers remain on the plants through the wet months but look weathered and paler than in summer; the boardwalk is short and flat.",
+   "desc": "A carnivorous plant that traps insects in tall, hooded tubes and grows in a seepage bog. The state natural site has a boardwalk and viewing platform, with a bog of hundreds of plants.",
+   "fact": "Unlike many pitcher plants, it has no rain-filled pool of its own; the plant pumps water into the tube and uses bacteria to digest prey.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Darlingtonia_californica",
+   "photos": [
+    {
+     "file": "File:Darlingtonia State Natural Site near Florence, Oregon 25.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "RickObst",
+     "width": 3360
+    },
+    {
+     "file": "File:Darlingtonia californica ne1.JPG",
+     "license": "CC BY 2.5",
+     "artist": "NoahElhardt (talk · contribs)",
+     "width": 2048
+    }
+   ]
+  },
+  {
+   "common": "Shore pine",
+   "scientific": "Pinus contorta var. contorta",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "drive: Oregon central coast",
+   "where": "Oregon Dunes National Recreation Area near Florence (Oregon Dunes Overlook, US-101)",
+   "lat": 43.8394,
+   "lon": -124.1252,
+   "december": "Evergreen, wind-twisted pines grow right at the edge of the sand, with the dunes often wet and darker in winter rain.",
+   "desc": "A short, crooked coastal form of lodgepole pine that anchors the shifting sand and forms the island forests of the Oregon Dunes. It tolerates salt wind and poor soil.",
+   "fact": "The Oregon Dunes are among the largest expanses of coastal sand dunes in North America.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Pinus_contorta",
+   "photos": [
+    {
+     "file": "File:Pinus contorta Pacific Rim NP 1.jpg",
+     "license": "CC BY 3.0",
+     "artist": "yvr101",
+     "width": 2560
+    }
+   ]
+  },
+  {
+   "common": "Licorice fern",
+   "scientific": "Polypodium glycyrrhiza",
+   "family": "Polypodiaceae",
+   "type": "fern",
+   "stop": "drive: Oregon central coast",
+   "where": "Bigleaf maple trunks along Cape Creek, Cape Perpetua Visitor Center area",
+   "lat": 44.279,
+   "lon": -124.102,
+   "december": "Dormant in summer and green again with the fall rains, so winter is the best time to see it carpeting mossy maple branches.",
+   "desc": "An epiphytic fern that grows on moss-covered bigleaf maple branches as well as mossy rocks. Its rhizome has a sweet licorice flavor.",
+   "fact": "Coastal Pacific Northwest peoples chewed the sweet rhizomes for flavor and as a cough remedy.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Polypodium_glycyrrhiza",
+   "photos": [
+    {
+     "file": "File:Licorice ferns growing on bigleaf maple.jpg",
+     "license": "CC BY 4.0",
+     "artist": "Totalirus",
+     "width": 3024
+    }
+   ]
+  },
+  {
+   "common": "Salal",
+   "scientific": "Gaultheria shallon",
+   "family": "Ericaceae",
+   "type": "shrub",
+   "stop": "Cannon Beach",
+   "where": "Forest understory along the Ecola Point trail, Ecola State Park",
+   "lat": 45.9206,
+   "lon": -123.9748,
+   "december": "Thick, leathery evergreen leaves stay glossy and dense all winter; most berries are gone, but the thickets are everywhere.",
+   "desc": "A dense evergreen shrub that forms thickets beneath coastal conifers from California to Alaska. Its dark purple berries are edible and its glossy leaves are widely used in the florist trade.",
+   "fact": "Pacific Northwest florists ship salal foliage worldwide as greenery for bouquets.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Gaultheria_shallon",
+   "photos": [
+    {
+     "file": "File:Gaultheria shallon RF.jpg",
+     "license": "CC BY 4.0",
+     "artist": "Robert Flogaus-Faust",
+     "width": 2316
+    },
+    {
+     "file": "File:Gaultheria shallon 31974.JPG",
+     "license": "CC BY 2.5",
+     "artist": "Walter Siegmund (talk)",
+     "width": 2560
+    }
+   ]
+  }
+ ]
+}

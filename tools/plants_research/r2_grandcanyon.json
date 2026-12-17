@@ -1,0 +1,179 @@
+{
+ "region": "Grand Canyon and Glen Canyon",
+ "also_look_for": "California condors are occasionally seen soaring off the South Rim, and mule deer browse along the rim in winter.",
+ "plants": [
+  {
+   "common": "Colorado Pinyon",
+   "scientific": "Pinus edulis",
+   "family": "Pinaceae",
+   "type": "tree",
+   "stop": "Grand Canyon National Park (South Rim)",
+   "where": "Rim Trail near Mather Point",
+   "lat": 36.0614,
+   "lon": -112.1075,
+   "december": "Dark-green, stubby evergreen needles in pairs, often with a few old cones still on the branches, scattered along the rim.",
+   "desc": "A small, slow-growing pine that forms the pinyon-juniper woodland on the South Rim. Its cones hold large edible pine nuts that birds, small mammals and people have eaten for centuries.",
+   "fact": "Some pinyons live more than 400 years despite staying only 15 to 30 feet tall.",
+   "native": true,
+   "source": "https://www.nps.gov/grca/learn/nature/plants.htm",
+   "photos": [
+    {
+     "file": "File:2013-09-23 14 33 04 Pinus edulis along Capitol Reef Scenic Drive 7.1 miles from Utah State Route 24.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Famartin",
+     "width": 3264
+    }
+   ]
+  },
+  {
+   "common": "Utah Juniper",
+   "scientific": "Juniperus osteosperma",
+   "family": "Cupressaceae",
+   "type": "tree",
+   "stop": "Grand Canyon National Park (South Rim)",
+   "where": "Rim Trail near Mather Point",
+   "lat": 36.061,
+   "lon": -112.109,
+   "december": "Scale-like evergreen foliage, shaggy, shredding bark, and frosty blue-gray berry-like cones on female trees.",
+   "desc": "The signature rim-edge tree, often twisted and half-dead on one side where it survives on thin soil. Its blue seed cones are eaten by birds, including robins and waxwings in winter.",
+   "fact": "Individual junipers can survive by letting part of the trunk die and feeding the rest of the tree through a narrow strip of live bark.",
+   "native": true,
+   "source": "https://www.nps.gov/grca/learn/nature/plants.htm",
+   "photos": [
+    {
+     "file": "File:2013-09-23 14 41 45 Juniperus osteosperma along Capitol Reef Scenic Drive 5.1 miles from Utah State Route 24.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Famartin",
+     "width": 3264
+    },
+    {
+     "file": "File:2013-09-23 14 43 17 Closeup of Juniperus osteosperma along Capitol Reef Scenic Drive 5.1 miles from Utah State Route 24.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Famartin",
+     "width": 2448
+    }
+   ]
+  },
+  {
+   "common": "Juniper Mistletoe",
+   "scientific": "Phoradendron juniperinum",
+   "family": "Santalaceae",
+   "type": "shrub",
+   "stop": "Grand Canyon National Park (South Rim)",
+   "where": "Rim Trail junipers near Mather Point",
+   "lat": 36.0612,
+   "lon": -112.1085,
+   "december": "Look for yellow-green, jointed, leafless clumps in the dark junipers; they stand out best in winter light.",
+   "desc": "A parasitic plant that grows on junipers and takes water and minerals from its host while still making some of its own food. Its small whitish berries feed birds.",
+   "fact": "It is a close relative of the Christmas mistletoe, which makes it a fitting find in late December.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Phoradendron_juniperinum",
+   "photos": [
+    {
+     "file": "File:Phoradendron juniperinum kz01.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Kenraiz",
+     "width": 3456
+    },
+    {
+     "file": "File:Juniper mistletoe, Phoradendron juniperinum (39119739342).jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "Jim Morefield",
+     "width": 3648
+    }
+   ]
+  },
+  {
+   "common": "Utah Agave",
+   "scientific": "Agave utahensis",
+   "family": "Asparagaceae",
+   "type": "succulent",
+   "stop": "Grand Canyon National Park (South Rim)",
+   "where": "South Kaibab Trailhead and Rim Trail ledges",
+   "lat": 36.0586,
+   "lon": -112.0845,
+   "december": "Gray-green rosettes of stiff, spine-tipped leaves cling to the limestone ledges below the rim; any dry flower stalk from summer may still stand.",
+   "desc": "A small agave that grows in rocky cracks and ledges of the canyon rim. It sends up a tall flower stalk once, then the rosette dies.",
+   "fact": "A local variety, the Kaibab agave, grows only in and around the Grand Canyon.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Agave_utahensis",
+   "photos": [
+    {
+     "file": "File:Agave along S Kaibab Trail.JPG",
+     "license": "CC BY-SA 3.0",
+     "artist": "Fredlyfish4",
+     "width": 3456
+    }
+   ]
+  },
+  {
+   "common": "Banana Yucca",
+   "scientific": "Yucca baccata",
+   "family": "Asparagaceae",
+   "type": "succulent",
+   "stop": "Grand Canyon National Park (South Rim)",
+   "where": "Desert View area, East Rim Drive",
+   "lat": 36.0437,
+   "lon": -111.8268,
+   "december": "Stiff blue-green sword-shaped leaves in a low rosette; old fruit stalks or dry fruit may remain.",
+   "desc": "A short, nearly trunkless yucca of the Colorado Plateau. Its fat, banana-shaped fruits were eaten by Indigenous peoples and the fibers used for cordage.",
+   "fact": "Banana yucca depends on one small moth species to pollinate it.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Yucca_baccata",
+   "photos": [
+    {
+     "file": "File:2016.05.29 07.02.19 DSC04601 - Flickr - andrey zharkikh.jpg",
+     "license": "CC BY 2.0",
+     "artist": "Andrey Zharkikh",
+     "width": 4896
+    }
+   ]
+  },
+  {
+   "common": "Stansbury Cliffrose",
+   "scientific": "Purshia stansburyana",
+   "family": "Rosaceae",
+   "type": "shrub",
+   "stop": "Grand Canyon National Park (South Rim)",
+   "where": "Shoshone Point trail",
+   "lat": 36.027,
+   "lon": -112.0378,
+   "december": "Small, dark, three-lobed evergreen leaves on a shaggy, shredding-bark shrub; plumed seed heads may linger.",
+   "desc": "A tough evergreen shrub of rocky rims, important winter browse for deer. It blooms cream-white in spring and fruits with feathery plumes.",
+   "fact": "It belongs to the rose family, the same family as apples.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Purshia_stansburyana",
+   "photos": [
+    {
+     "file": "File:2016.05.27 10.45.22 IMG 5764 - Flickr - andrey zharkikh.jpg",
+     "license": "CC BY 2.0",
+     "artist": "Andrey Zharkikh",
+     "width": 5472
+    }
+   ]
+  },
+  {
+   "common": "Navajo Yucca",
+   "scientific": "Yucca baileyi",
+   "family": "Asparagaceae",
+   "type": "succulent",
+   "stop": "Horseshoe Bend",
+   "where": "Horseshoe Bend overlook trail",
+   "lat": 36.8792,
+   "lon": -111.5103,
+   "december": "Narrow, curling blue-green leaves with threadlike edges in grass-like clumps, sitting in the sandy soil along the path.",
+   "desc": "A slender-leaved yucca of the Four Corners region, found in sandy desert near Page. Its fibrous leaves were traditionally used by Navajo people for weaving and cordage.",
+   "fact": "Its leaf margins peel into curly white threads.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Yucca_baileyi",
+   "photos": [
+    {
+     "file": "File:Yucca baileyi kz01.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Krzysztof Ziarnek, Kenraiz",
+     "width": 3072
+    }
+   ]
+  }
+ ]
+}

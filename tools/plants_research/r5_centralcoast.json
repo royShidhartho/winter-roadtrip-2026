@@ -1,0 +1,290 @@
+{
+ "region": "Central coast to Marin",
+ "also_look_for": "Thousands of wintering monarch butterflies cluster in the eucalyptus Monarch Grove at Natural Bridges State Beach, and gray whales pass the headlands on their southbound migration.",
+ "plants": [
+  {
+   "common": "Coast redwood",
+   "scientific": "Sequoia sempervirens",
+   "family": "Cupressaceae",
+   "type": "tree",
+   "stop": "Muir Woods National Monument",
+   "where": "Muir Woods, Cathedral Grove (Main Trail)",
+   "lat": 37.8968,
+   "lon": -122.5753,
+   "december": "Evergreen and unchanged in winter; look up for the feathery flat sprays and fog or low sun slanting through the trunks.",
+   "desc": "The world's tallest tree species, found only along a narrow band of the Pacific fog belt. At Muir Woods the tallest redwood reaches 258 feet, and most of the big trees are 500 to 800 years old.",
+   "fact": "Redwoods can sprout a ring of new trunks from the base of a parent tree, forming a 'fairy ring' or family circle.",
+   "native": true,
+   "source": "https://www.nps.gov/muwo/learn/nature/plants.htm",
+   "photos": [
+    {
+     "file": "File:Coast Redwood near Redwood Deck Loop, Pfeiffer Big Sur State Park, CA - July 2023.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Marty Aligata",
+     "width": 2410
+    },
+    {
+     "file": "File:California redwood trees looking up.JPG",
+     "license": "CC0",
+     "artist": "Tomwsulcer",
+     "width": 1944
+    }
+   ]
+  },
+  {
+   "common": "California fetid adderstongue",
+   "scientific": "Scoliopus bigelovii",
+   "family": "Liliaceae",
+   "type": "wildflower",
+   "stop": "Muir Woods National Monument",
+   "where": "Muir Woods, shaded creekside slopes beyond Cathedral Grove",
+   "lat": 37.9003,
+   "lon": -122.5785,
+   "december": "One of the first wildflowers of the year: mottled purple-and-green leaves lie flat on the damp forest floor and the first odd, greenish-brown flowers may be opening on thin stalks.",
+   "desc": "A small woodland lily with two broad, purple-mottled leaves and strange three-petaled flowers on threadlike stalks. It grows in shady redwood forest in northern and central California.",
+   "fact": "Its flowers are pollinated by fungus gnats, and the seeds are carried off by ants.",
+   "native": true,
+   "source": "https://www.nps.gov/muwo/learn/nature/plants.htm",
+   "photos": [
+    {
+     "file": "File:J20170125-0065—Scoliopus bigelovii—RPBG—DxO (31682162944).jpg",
+     "license": "CC BY 2.0",
+     "artist": "John Rusk from Berkeley, CA, United States of America",
+     "width": 3650
+    },
+    {
+     "file": "File:Scoliopus bigelovii flower.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Scoliopus-bigelovii",
+     "width": 2317
+    }
+   ]
+  },
+  {
+   "common": "Redwood sorrel",
+   "scientific": "Oxalis oregana",
+   "family": "Oxalidaceae",
+   "type": "wildflower",
+   "stop": "Muir Woods National Monument",
+   "where": "Muir Woods, Main Trail understory along Redwood Creek",
+   "lat": 37.8925,
+   "lon": -122.5709,
+   "december": "A bright green carpet of clover-like leaves covers the forest floor all winter, though the pink flowers wait until spring.",
+   "desc": "A low, shade-loving groundcover whose heart-shaped leaflets blanket redwood forests from California to Washington. NPS lists it with the ferns as a signature plant of the Muir Woods forest floor.",
+   "fact": "The leaflets fold down at midday sun or when touched, a way to avoid scorching in the rare patches of direct light. (iNaturalist files Muir Woods records under the name Oxalis smalliana, a recent split from O. oregana.)",
+   "native": true,
+   "source": "https://www.nps.gov/muwo/learn/nature/plants.htm",
+   "photos": [
+    {
+     "file": "File:Oxalis oregana - Armstrong Redwoods State Natural Reserve - January 2023 - Sarah Stierch.jpg",
+     "license": "CC0",
+     "artist": "Missvain",
+     "width": 3024
+    },
+    {
+     "file": "File:E20151217-0003—Oxalis oregana—RPBG (23808988706).jpg",
+     "license": "CC BY 2.0",
+     "artist": "John Rusk from Berkeley, CA, United States of America",
+     "width": 3741
+    }
+   ]
+  },
+  {
+   "common": "Western sword fern",
+   "scientific": "Polystichum munitum",
+   "family": "Dryopteridaceae",
+   "type": "fern",
+   "stop": "Muir Woods National Monument",
+   "where": "Muir Woods, Main Trail near Fern Creek",
+   "lat": 37.894,
+   "lon": -122.5725,
+   "december": "At its best in the wet season: fresh, glossy fronds up to waist height fill every shady slope, often dripping with fog.",
+   "desc": "The most common fern of the redwood understory, with dark green, leathery, sword-shaped fronds in a tufted clump. NPS names ferns, with redwood sorrel, as dominant forest-floor plants at Muir Woods.",
+   "fact": "Its species name munitum is Latin for 'armed', a nod to the toothed, sword-like leaflets.",
+   "native": true,
+   "source": "https://www.nps.gov/muwo/learn/nature/plants.htm",
+   "photos": [
+    {
+     "file": "File:Common sword fern.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "FuriousYogi",
+     "width": 6000
+    },
+    {
+     "file": "File:02 Sword fern 6870.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Chris Light",
+     "width": 4608
+    }
+   ]
+  },
+  {
+   "common": "Pacific madrone",
+   "scientific": "Arbutus menziesii",
+   "family": "Ericaceae",
+   "type": "tree",
+   "stop": "Muir Woods National Monument",
+   "where": "Muir Woods, drier slopes near the entrance (Hillside Trail)",
+   "lat": 37.8925,
+   "lon": -122.5709,
+   "december": "Smooth, peeling, cinnamon-red bark glows against dark foliage, and clusters of orange-red berries may hang from the branches.",
+   "desc": "A broadleaf evergreen with peeling terra-cotta bark and a sculptural, twisting trunk. It grows on sunnier, drier slopes above the redwoods.",
+   "fact": "The bark peels in thin papery sheets each year, leaving a smooth greenish-pink surface underneath.",
+   "native": true,
+   "source": "https://www.inaturalist.org/taxa/51046-Arbutus-menziesii",
+   "photos": [
+    {
+     "file": "File:Arbutus menziesii (Pacific madrone tree) (near Calistoga, California, USA) 1 (49095163082).jpg",
+     "license": "CC BY 2.0",
+     "artist": "James St. John",
+     "width": 3008
+    },
+    {
+     "file": "File:Arbutus menziesii 1.jpg",
+     "license": "CC BY-SA 3.0",
+     "artist": "Franz Xaver",
+     "width": 1000
+    }
+   ]
+  },
+  {
+   "common": "Monterey cypress",
+   "scientific": "Hesperocyparis macrocarpa",
+   "family": "Cupressaceae",
+   "type": "tree",
+   "stop": "Big Sur, CA",
+   "where": "Point Lobos State Natural Reserve, Sea Lion Point Trail",
+   "lat": 36.5187,
+   "lon": -121.9499,
+   "december": "Wind-sculpted, flat-topped cypresses lean over the cliffs, many draped in orange algae and lacy gray lichens that glow in winter light.",
+   "desc": "One of the rarest conifers in the world, with natural stands only here and at Cypress Point in Pebble Beach. Salt wind and fog twist the trees into the shapes seen on the Point Lobos headlands.",
+   "fact": "The orange coating on the trunks is a green alga, Trentepohlia, whose color comes from carotenoid pigments.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Hesperocyparis_macrocarpa",
+   "photos": [
+    {
+     "file": "File:Cupressus macrocarpa path - Point Lobos State Reserve - DSC07102.JPG",
+     "license": "CC0",
+     "artist": "Daderot",
+     "width": 5472
+    },
+    {
+     "file": "File:Monterey cypress and algae.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "XanaG",
+     "width": 3000
+    }
+   ]
+  },
+  {
+   "common": "Bluff lettuce",
+   "scientific": "Dudleya farinosa",
+   "family": "Crassulaceae",
+   "type": "succulent",
+   "stop": "Big Sur, CA",
+   "where": "Point Lobos State Natural Reserve, north shore bluffs",
+   "lat": 36.5222,
+   "lon": -121.9538,
+   "december": "Powdery blue-green rosettes cling to rocky ledges and sea cliffs, plump and fresh from winter rain.",
+   "desc": "A native succulent that forms tight, chalky rosettes on coastal bluffs from Oregon to central California. It is an easy one to spot even when nothing else is in flower.",
+   "fact": "Its species name farinosa means 'floury', for the white powder on its leaves.",
+   "native": true,
+   "source": "https://www.inaturalist.org/taxa/51889-Dudleya-farinosa",
+   "photos": [
+    {
+     "file": "File:Dudleya farinosa (4858513301).jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "Franco Folini from San Francisco, USA",
+     "width": 2322
+    },
+    {
+     "file": "File:Bluff Lettuce 174652031.jpg",
+     "license": "CC BY 4.0",
+     "artist": "(c) Franco Folini, some rights reserved (CC BY)",
+     "width": 2048
+    }
+   ]
+  },
+  {
+   "common": "Tasmanian blue gum",
+   "scientific": "Eucalyptus globulus",
+   "family": "Myrtaceae",
+   "type": "tree",
+   "stop": "Natural Bridges State Beach",
+   "where": "Natural Bridges State Beach, Monarch Grove",
+   "lat": 36.9507,
+   "lon": -122.0564,
+   "december": "Tall trees with long ribbons of shedding bark and sickle-shaped leaves; look for clustered monarch butterflies hanging in the canopy on mild days.",
+   "desc": "A fast-growing Australian eucalyptus planted widely in California in the 1800s. The grove at Natural Bridges is where monarchs spend the winter, so the tree is a visitor but a central one to the scene.",
+   "fact": "Blue gum bark sheds in long strips, and its leaves smell strongly of eucalyptus oil when crushed.",
+   "native": false,
+   "source": "https://www.inaturalist.org/taxa/53398-Eucalyptus-globulus",
+   "photos": [
+    {
+     "file": "File:OAK Shedding Eucalyptus Tree 20150924.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Niranjan Arminius",
+     "width": 2754
+    },
+    {
+     "file": "File:OAK Shedding Eucalyptus Tree 2 20150924.jpg",
+     "license": "CC BY-SA 4.0",
+     "artist": "Niranjan Arminius",
+     "width": 4896
+    }
+   ]
+  },
+  {
+   "common": "Coast silktassel",
+   "scientific": "Garrya elliptica",
+   "family": "Garryaceae",
+   "type": "shrub",
+   "stop": "San Francisco, CA",
+   "where": "San Francisco Botanical Garden, Golden Gate Park (check holiday hours)",
+   "lat": 37.7662,
+   "lon": -122.4701,
+   "december": "Long gray-green male catkins dangle like tassels from leathery, wavy-edged evergreen leaves, a rare winter-flowering shrub on the coast.",
+   "desc": "A native evergreen shrub with silvery, tassel-like catkins on male plants. It blooms in winter when little else is flowering.",
+   "fact": "Male and female flowers grow on separate plants, and the male catkins are the showier ones.",
+   "native": true,
+   "source": "https://en.wikipedia.org/wiki/Garrya_elliptica",
+   "photos": [
+    {
+     "file": "File:Coast Silk Tassel (Garrya elliptica), Presidio, San Francisco, California 1.jpg",
+     "license": "CC0",
+     "artist": "marcus_t",
+     "width": 1536
+    },
+    {
+     "file": "File:Garrya elliptica 'Evie' - Golden Gate Park - San Francisco, CA.jpg",
+     "license": "CC0",
+     "artist": "Daderot",
+     "width": 2268
+    }
+   ]
+  },
+  {
+   "common": "Toyon",
+   "scientific": "Heteromeles arbutifolia",
+   "family": "Rosaceae",
+   "type": "shrub",
+   "stop": "San Francisco, CA",
+   "where": "Presidio, Anza Trail near 11th Avenue",
+   "lat": 37.7874,
+   "lon": -122.4703,
+   "december": "Heavy clusters of bright red berries cover the shrub, the peak of the season and the reason it is also called Christmas berry.",
+   "desc": "A large native evergreen shrub of coastal hills and chaparral with serrated, leathery leaves. Its winter berries feed birds.",
+   "fact": "The Christmas-berry nickname comes from the red berries that ripen in December, and birds such as robins and cedar waxwings strip the bushes through winter.",
+   "native": true,
+   "source": "https://www.inaturalist.org/taxa/53405-Heteromeles-arbutifolia",
+   "photos": [
+    {
+     "file": "File:Toyon (Heteromeles arbutifolia) Tree (31892009192).jpg",
+     "license": "CC BY-SA 2.0",
+     "artist": "Chris Hunkeler from Carlsbad, California, USA",
+     "width": 4160
+    }
+   ]
+  }
+ ]
+}
