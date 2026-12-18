@@ -1,6 +1,6 @@
 # Road conditions: "Check roads" button — plan
 
-Date: 2026-12-18 · Repo: `winter-roadtrip-2026` · Status: awaiting Sid's go-ahead (G1)
+Date: 2026-12-18 · Repo: `winter-roadtrip-2026` · Status: steps 1–7 done on feat/road-conditions; waiting on G4 (going live)
 
 ## Goal
 
@@ -66,11 +66,11 @@ Notes:
 
 ## Steps
 
-- [ ] 1. Save the 35 NPS snapshots as fixtures in `tools/fixtures/seki/`
-- [ ] 2. Write `roads.js`: fetchers (NPS page, NPS alerts, Caltrans, NWS) and the classifier
-- [ ] 3. Fixture test `tools/test_roads.mjs` (runs the classifier on every snapshot) — G2
-- [ ] 4. Sequoia segment geometry from OSRM, cut at the NPS segment ends (`tools/build_roads.py` → `roads_geo.js`)
-- [ ] 5. Button, verdict banner, map coloring, popups, stop-card badges in `index.html`
-- [ ] 6. Local check, desktop + phone, forced-failure case — G3
-- [ ] 7. Commit on `feat/road-conditions`, push the branch — then G4
+- [x] 1. Save the 35 NPS snapshots as fixtures in `tools/fixtures/seki/`
+- [x] 2. Write `roads.js`: fetchers (NPS page, NPS alerts, Caltrans, NWS) and the classifier
+- [x] 3. Fixture test `tools/test_roads.mjs` (runs the classifier on every snapshot) — G2
+- [x] 4. Sequoia segment geometry from OSRM, cut at the NPS segment ends (`tools/build_roads.py` → `roads_geo.js`)
+- [x] 5. Button, verdict banner, map coloring, popups, stop-card badges in `index.html`
+- [x] 6. Local check, desktop + phone, forced-failure case — G3
+- [x] 7. Commit on `feat/road-conditions`, push the branch — then G4
 - [ ] 8. After your word: merge into `gh-pages`, check the live link — G5
