@@ -1,6 +1,6 @@
 # Road conditions: "Check roads" button — plan
 
-Date: 2026-12-18 · Repo: `winter-roadtrip-2026` · Status: steps 1–7 done on feat/road-conditions; waiting on G4 (going live)
+Date: 2026-12-18 · Repo: `winter-roadtrip-2026` · Status: all 8 steps done; live on gh-pages since 2026-12-18
 
 ## Goal
 
@@ -73,4 +73,4 @@ Notes:
 - [x] 5. Button, verdict banner, map coloring, popups, stop-card badges in `index.html`
 - [x] 6. Local check, desktop + phone, forced-failure case — G3
 - [x] 7. Commit on `feat/road-conditions`, push the branch — then G4
-- [ ] 8. After your word: merge into `gh-pages`, check the live link — G5
+- [x] 8. After your word: merge into `gh-pages`, check the live link — G5
