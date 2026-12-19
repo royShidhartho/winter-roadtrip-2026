@@ -2,163 +2,168 @@
 window.SPOTS = [
  {
   "day": "2026-12-20",
-  "tag": "top",
+  "tag": "pick",
   "name": "Blue Hole, Santa Rosa",
-  "lat": 34.9406,
-  "lon": -104.6728,
+  "lat": 34.940447,
+  "lon": -104.673239,
   "time": "15 min · 5 min off I-40",
-  "note": "Bright blue spring-fed pool right off the highway. A good leg-stretch about 3½ hours in.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=34.9406%2C-104.6728"
- },
- {
-  "day": "2026-12-20",
-  "tag": "maybe",
-  "name": "Albuquerque Old Town",
-  "lat": 35.0961,
-  "lon": -106.6697,
-  "time": "1 h · 15 min off I-40",
-  "note": "Plaza, adobe church and New Mexican food. Eat in Gallup instead if running late.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=35.0961%2C-106.6697"
- },
- {
-  "day": "2026-12-20",
-  "tag": "top",
-  "name": "Wigwam Motel and dinosaurs",
-  "lat": 34.9026,
-  "lon": -110.1688,
-  "time": "15 min · in Holbrook",
-  "note": "Route 66 teepee motel and roadside dinosaurs.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=34.9026%2C-110.1688"
+  "note": "Bright blue spring-fed pool right off the highway.",
+  "link": "https://maps.app.goo.gl/uaDen6pkZZftYkm17",
+  "maps": "https://www.google.com/maps/search/?api=1&query=34.940447%2C-104.673239"
  },
  {
   "day": "2026-12-21",
-  "tag": "top",
-  "name": "Giant Logs + Rainbow Forest Museum",
-  "lat": 34.8152,
-  "lon": -109.8658,
-  "time": "45 min · south entrance",
-  "note": "The biggest petrified logs, on a 0.4-mile loop behind the museum.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=34.8152%2C-109.8658"
- },
- {
-  "day": "2026-12-21",
-  "tag": "top",
-  "name": "Crystal Forest + Agate Bridge",
-  "lat": 34.8653,
-  "lon": -109.7892,
-  "time": "40 min · park road",
-  "note": "Glittering quartz logs on a flat loop, plus a log bridging a gully.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=34.8653%2C-109.7892"
- },
- {
-  "day": "2026-12-21",
-  "tag": "top",
-  "name": "Blue Mesa loop",
-  "lat": 34.9381,
-  "lon": -109.7609,
-  "time": "1 h · park road",
-  "note": "The best walk in the park: a 1-mile trail down into blue-and-purple badlands.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=34.9381%2C-109.7609"
- },
- {
-  "day": "2026-12-21",
-  "tag": "top",
-  "name": "Newspaper Rock + Puerco Pueblo",
-  "lat": 34.9764,
-  "lon": -109.7938,
-  "time": "35 min · park road",
-  "note": "Hundreds of petroglyphs and a 600-year-old pueblo.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=34.9764%2C-109.7938"
- },
- {
-  "day": "2026-12-21",
-  "tag": "top",
+  "tag": "pick",
   "name": "Painted Desert Inn + Kachina Point",
-  "lat": 35.084,
-  "lon": -109.788,
+  "lat": 35.0845158,
+  "lon": -109.7881035,
   "time": "30 min · north end",
   "note": "Red-and-pink Painted Desert views; the north visitor center.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=35.084%2C-109.788"
+  "link": "https://maps.app.goo.gl/TceHhqsQABQJLC7i6",
+  "maps": "https://www.google.com/maps/search/?api=1&query=35.0845158%2C-109.7881035"
  },
  {
   "day": "2026-12-21",
-  "tag": "maybe",
+  "tag": "pick",
+  "name": "Blue Mesa loop",
+  "lat": 34.939453,
+  "lon": -109.7562697,
+  "time": "1 h · park road",
+  "note": "1-mile trail down into blue-and-purple badlands.",
+  "link": "https://maps.app.goo.gl/LiSPm3a6JE3nTdzs7",
+  "maps": "https://www.google.com/maps/search/?api=1&query=34.939453%2C-109.7562697"
+ },
+ {
+  "day": "2026-12-21",
+  "tag": "pick",
+  "name": "Agate Bridge",
+  "lat": 34.892627,
+  "lon": -109.794007,
+  "time": "15 min · park road",
+  "note": "A petrified log bridging a gully.",
+  "link": "https://maps.app.goo.gl/YsefzPV1RVuKnJkSA",
+  "maps": "https://www.google.com/maps/search/?api=1&query=34.892627%2C-109.794007"
+ },
+ {
+  "day": "2026-12-21",
+  "tag": "pick",
+  "name": "Crystal Forest",
+  "lat": 34.8637689,
+  "lon": -109.7918444,
+  "time": "30 min · park road",
+  "note": "Glittering quartz logs on a flat loop.",
+  "link": "https://maps.app.goo.gl/Sm7zw6DqDLCdviqu9",
+  "maps": "https://www.google.com/maps/search/?api=1&query=34.8637689%2C-109.7918444"
+ },
+ {
+  "day": "2026-12-21",
+  "tag": "pick",
+  "name": "Newspaper Rock",
+  "lat": 34.9619617,
+  "lon": -109.7988885,
+  "time": "20 min · park road",
+  "note": "Hundreds of petroglyphs.",
+  "link": "https://maps.app.goo.gl/8FPVufJUAPg46Q659",
+  "maps": "https://www.google.com/maps/search/?api=1&query=34.9619617%2C-109.7988885"
+ },
+ {
+  "day": "2026-12-21",
+  "tag": "pick",
+  "name": "Giant Logs",
+  "lat": 34.8154923,
+  "lon": -109.8669432,
+  "time": "45 min · south entrance",
+  "note": "The biggest petrified logs, on a 0.4-mile loop behind the museum.",
+  "link": "https://maps.app.goo.gl/WF2BbDP4aw7WQye67",
+  "maps": "https://www.google.com/maps/search/?api=1&query=34.8154923%2C-109.8669432"
+ },
+ {
+  "day": "2026-12-21",
+  "tag": "pick",
   "name": "Meteor Crater",
-  "lat": 35.0271,
-  "lon": -111.0184,
+  "lat": 35.0277544,
+  "lon": -111.0221934,
   "time": "1¼ h · 6 mi off I-40",
-  "note": "Crater nearly a mile across. Last entry before 5 PM: leave the park by 1:30.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=35.0271%2C-111.0184"
+  "note": "Crater nearly a mile across. Last entry before 5 PM.",
+  "link": "https://maps.app.goo.gl/Ug4t1oK2D7Gj2pDh7",
+  "maps": "https://www.google.com/maps/search/?api=1&query=35.0277544%2C-111.0221934"
  },
  {
   "day": "2026-12-22",
-  "tag": "top",
+  "tag": "pick",
   "name": "Horseshoe Bend",
   "lat": 36.8791,
   "lon": -111.5104,
   "time": "1 h · 10 min from Antelope",
   "note": "1.5-mile round-trip walk to the river bend. Paid parking.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.8791%2C-111.5104"
  },
  {
   "day": "2026-12-22",
-  "tag": "top",
-  "name": "Cameron Trading Post",
-  "lat": 35.877,
-  "lon": -111.4128,
-  "time": "45 min · US-89",
-  "note": "Lunch (Navajo tacos) and gas at the turn for the Grand Canyon.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=35.877%2C-111.4128"
+  "tag": "pick",
+  "name": "Mather Point (sunset)",
+  "lat": 36.0617153,
+  "lon": -112.1077222,
+  "time": "45 min · Grand Canyon Village",
+  "note": "Sunset spot with easy parking.",
+  "link": "https://maps.app.goo.gl/HFdSJmrQ7yP25fRC7",
+  "maps": "https://www.google.com/maps/search/?api=1&query=36.0617153%2C-112.1077222"
  },
  {
   "day": "2026-12-22",
-  "tag": "maybe",
-  "name": "Little Colorado River Gorge",
-  "lat": 35.9236,
-  "lon": -111.5653,
-  "time": "15 min · AZ-64",
-  "note": "Deep side gorge just off the road. Navajo Nation fee.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=35.9236%2C-111.5653"
+  "tag": "pick",
+  "name": "Hopi Point",
+  "lat": 36.0743964,
+  "lon": -112.1549687,
+  "time": "45 min · Hermit Road",
+  "note": "Open to cars in December for vehicles under 22 ft, when there's no snow.",
+  "link": "https://maps.app.goo.gl/AnkHDSzwStL5uBtj6",
+  "maps": "https://www.google.com/maps/search/?api=1&query=36.0743964%2C-112.1549687"
  },
  {
   "day": "2026-12-22",
-  "tag": "top",
+  "tag": "pick",
   "name": "Desert View Watchtower",
-  "lat": 36.0441,
-  "lon": -111.8264,
+  "lat": 36.0440058,
+  "lon": -111.8253721,
   "time": "30 min · east entrance",
   "note": "1930s stone tower with the first big view of the canyon.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=36.0441%2C-111.8264"
+  "link": "https://maps.app.goo.gl/N8MSaRskhg558EM26",
+  "maps": "https://www.google.com/maps/search/?api=1&query=36.0440058%2C-111.8253721"
  },
  {
   "day": "2026-12-22",
-  "tag": "top",
-  "name": "Lipan + Navajo Point",
-  "lat": 36.0331,
-  "lon": -111.853,
-  "time": "25 min · Desert View Drive",
-  "note": "The widest river views, from pull-outs on the drive west.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=36.0331%2C-111.853"
- },
- {
-  "day": "2026-12-22",
-  "tag": "top",
-  "name": "Sunset at Mather Point",
-  "lat": 36.0617,
-  "lon": -112.1077,
-  "time": "45 min · Grand Canyon Village",
-  "note": "Easy parking, then leave south through Williams. Yavapai Point is next door.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=36.0617%2C-112.1077"
+  "tag": "pick",
+  "name": "Navajo Point",
+  "lat": 36.0381014,
+  "lon": -111.8378028,
+  "time": "15 min · Desert View Drive",
+  "note": "Wide river views just west of the Watchtower.",
+  "link": "https://maps.app.goo.gl/BGYNfidYaVTwnP7H7",
+  "maps": "https://www.google.com/maps/search/?api=1&query=36.0381014%2C-111.8378028"
  },
  {
   "day": "2026-12-23",
-  "tag": "top",
-  "name": "Red Rock Scenic Drive (Calico I)",
-  "lat": 36.1509,
-  "lon": -115.4404,
-  "time": "1½ h · timed entry",
-  "note": "13-mile one-way loop: Calico I and II, then High Point Overlook.",
-  "maps": "https://www.google.com/maps/search/?api=1&query=36.1509%2C-115.4404"
+  "tag": "pick",
+  "name": "Red Rock Canyon Overlook",
+  "lat": 36.1171083,
+  "lon": -115.4447558,
+  "time": "15 min · on NV-159",
+  "note": "Main overlook of the escarpment.",
+  "link": "https://maps.app.goo.gl/p3jHJMhLNw5UBwMs7",
+  "maps": "https://www.google.com/maps/search/?api=1&query=36.1171083%2C-115.4447558"
+ },
+ {
+  "day": "2026-12-23",
+  "tag": "pick",
+  "name": "Calico 1",
+  "lat": 36.1462998,
+  "lon": -115.4312022,
+  "time": "30 min · Scenic Drive",
+  "note": "Red sandstone beside the first pull-out. Timed entry needed.",
+  "link": "https://maps.app.goo.gl/5aA4cvEczQzqpZ8u8",
+  "maps": "https://www.google.com/maps/search/?api=1&query=36.1462998%2C-115.4312022"
  },
  {
   "day": "2026-12-23",
@@ -168,6 +173,7 @@ window.SPOTS = [
   "lon": -116.8102,
   "time": "30 min · Hwy 190",
   "note": "The signature gold badlands view, a short walk up from the lot.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.4204%2C-116.8102"
  },
  {
@@ -178,6 +184,7 @@ window.SPOTS = [
   "lon": -116.767,
   "time": "1¼ h round trip · 17 mi south",
   "note": "Lowest point in North America. Reopened Dec 9 after the floods.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.23%2C-116.767"
  },
  {
@@ -188,6 +195,7 @@ window.SPOTS = [
   "lon": -116.8262,
   "time": "20 min · off Badwater Rd",
   "note": "Jagged salt crystals. Its side road may still be closed.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.2858%2C-116.8262"
  },
  {
@@ -198,6 +206,7 @@ window.SPOTS = [
   "lon": -116.8656,
   "time": "45 min · Hwy 190",
   "note": "Lunch, fuel and restrooms before the long drive to Bakersfield.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.4617%2C-116.8656"
  },
  {
@@ -208,6 +217,7 @@ window.SPOTS = [
   "lon": -117.1155,
   "time": "45 min · Hwy 190, sunset",
   "note": "Walk out a few hundred yards. Best light in the last hour.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.6064%2C-117.1155"
  },
  {
@@ -218,6 +228,7 @@ window.SPOTS = [
   "lon": -116.168,
   "time": "1 h · 15 min from west entrance",
   "note": "1-mile loop through a ring of boulders. The park's best short walk.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=34.0124%2C-116.168"
  },
  {
@@ -228,6 +239,7 @@ window.SPOTS = [
   "lon": -116.1422,
   "time": "45 min · near Hidden Valley",
   "note": "Trail partly closed for work; the petroglyphs are still reachable.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=34.0251%2C-116.1422"
  },
  {
@@ -238,6 +250,7 @@ window.SPOTS = [
   "lon": -116.1876,
   "time": "40 min · 20 min detour",
   "note": "Ridge view over the Coachella Valley to the San Andreas Fault.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=33.9268%2C-116.1876"
  },
  {
@@ -248,6 +261,7 @@ window.SPOTS = [
   "lon": -116.0597,
   "time": "15 min · 20 min farther east",
   "note": "Roadside skull-shaped boulder. Trail partly closed; visible from the road.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=33.9977%2C-116.0597"
  },
  {
@@ -258,6 +272,7 @@ window.SPOTS = [
   "lon": -118.8123,
   "time": "5 min · Generals Hwy",
   "note": "A road once ran under this boulder, just past the entrance.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.5021%2C-118.8123"
  },
  {
@@ -268,6 +283,7 @@ window.SPOTS = [
   "lon": -118.7735,
   "time": "1 h · Giant Forest",
   "note": "Flat 0.7-mile boardwalk around a meadow ringed by sequoias. Museum may be closed on Christmas.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.5647%2C-118.7735"
  },
  {
@@ -278,6 +294,7 @@ window.SPOTS = [
   "lon": -118.7514,
   "time": "1 h · Giant Forest",
   "note": "Largest tree on Earth. Paved 0.5-mile trail, steep coming back up.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.5816%2C-118.7514"
  },
  {
@@ -288,6 +305,7 @@ window.SPOTS = [
   "lon": -122.4795,
   "time": "20 min · north end of the bridge",
   "note": "The easy lot for a big van. Battery Spencer's lot is tiny.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=37.8324%2C-122.4795"
  },
  {
@@ -298,6 +316,7 @@ window.SPOTS = [
   "lon": -122.5137,
   "time": "1 h · NW San Francisco",
   "note": "Cliff trail with bridge views and the old baths' ruins.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=37.7804%2C-122.5137"
  },
  {
@@ -308,6 +327,7 @@ window.SPOTS = [
   "lon": -122.4328,
   "time": "20 min",
   "note": "The row of Victorian houses. Street parking is hard with a van.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=37.7762%2C-122.4328"
  },
  {
@@ -318,6 +338,7 @@ window.SPOTS = [
   "lon": -122.4187,
   "time": "20 min",
   "note": "The crooked street. Walk it rather than drive the van.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=37.8021%2C-122.4187"
  },
  {
@@ -328,6 +349,7 @@ window.SPOTS = [
   "lon": -122.4098,
   "time": "1½ h · dinner",
   "note": "Sea lions and dinner, then about 1 hour to San Jose.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=37.8087%2C-122.4098"
  },
  {
@@ -338,6 +360,7 @@ window.SPOTS = [
   "lon": -123.9246,
   "time": "45 min · beside US-101",
   "note": "31-mile redwood drive; Founders Grove is a flat 0.5-mile loop.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=40.3517%2C-123.9246"
  },
  {
@@ -348,6 +371,7 @@ window.SPOTS = [
   "lon": -124.02,
   "time": "45 min · near Orick",
   "note": "1.5-mile loop in old-growth redwoods. Skip after 3:30 PM.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=41.303%2C-124.02"
  },
  {
@@ -358,6 +382,7 @@ window.SPOTS = [
   "lon": -124.366,
   "time": "45 min · day 2, Oregon",
   "note": "Sea arches and stacks at pull-outs north of Brookings.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=42.191%2C-124.366"
  },
  {
@@ -368,6 +393,7 @@ window.SPOTS = [
   "lon": -123.9686,
   "time": "45 min · day 2, last stop",
   "note": "The big sea stack, about 1½ hours before Portland.",
+  "link": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=45.8844%2C-123.9686"
  }
 ];

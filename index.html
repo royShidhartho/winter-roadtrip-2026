@@ -84,6 +84,7 @@ ul.notes{margin:0;padding-left:19px;font-size:14.5px;display:flex;flex-direction
 .spotbtn:focus-visible,.spotrow:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .sdot{width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid;box-shadow:0 1px 3px rgba(0,0,0,.45)}
 .sdot.maybe{border-style:dotted;background:#fffbe8}
+.sdot.pick{border-color:#fff!important;width:18px;height:18px;border-width:3px}
 .spots{background:var(--panel);border:1.5px dashed #e07a12;border-radius:12px;padding:10px 12px}
 body:not(.spots-on) .spots{display:none!important}
 .spots h3{margin:0 0 6px;font:700 14px var(--body);color:var(--muted)}
@@ -264,18 +265,18 @@ function select(n, open, fly) {
 }
 
 // Top spots: an optional layer of extra stops, shown with the "Top spots" button.
-const spotLayer = L.layerGroup(), spotMarkers = [], SPOT_TAG = {top:"Top pick", maybe:"If time"};
+const spotLayer = L.layerGroup(), spotMarkers = [], SPOT_TAG = {pick:"Your pick", top:"Top pick", maybe:"If time"};
 SPOTS.forEach(p => {
   const col = DAYS[p.day].color;
-  const m = L.marker([p.lat, p.lon], {title:p.name, icon:L.divIcon({className:"", iconSize:[16,16], iconAnchor:[8,8], html:`<div class="sdot ${p.tag}" style="border-color:${col}"></div>`})})
-    .bindTooltip(esc(p.name)).bindPopup(`<div class="spotpop"><b>${esc(p.name)}</b>${SPOT_TAG[p.tag]} · ${esc(p.time)}<p>${esc(p.note)}</p><a href="${esc(p.maps)}" target="_blank" rel="noopener">Google Maps</a></div>`);
+  const m = L.marker([p.lat, p.lon], {title:p.name, icon:L.divIcon({className:"", iconSize:[16,16], iconAnchor:[8,8], html:`<div class="sdot ${p.tag}" style="border-color:${col}${p.tag === "pick" ? ";background:" + col : ""}"></div>`})})
+    .bindTooltip(esc(p.name)).bindPopup(`<div class="spotpop"><b>${esc(p.name)}</b>${SPOT_TAG[p.tag]} · ${esc(p.time)}<p>${esc(p.note)}</p>${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">Parking (your link)</a>` : `<a href="${esc(p.maps)}" target="_blank" rel="noopener">Google Maps</a>`}</div>`);
   m.addTo(spotLayer); spotMarkers.push([p, m]);
 });
 [...new Set(SPOTS.map(p => p.day))].forEach(day => {
   const box = document.createElement("div"); box.className = "spots"; box.dataset.day = day;
   const ps = SPOTS.map((p, i) => [p, i]).filter(([p]) => p.day === day);
   box.innerHTML = `<h3>Top spots on ${esc(DAYS[day].label)} (${ps.length})</h3>` + ps.map(([p, i]) =>
-    `<button class="spotrow" type="button" data-i="${i}"><span class="sdot ${p.tag}" style="border-color:${DAYS[day].color}"></span><span><b>${esc(p.name)}</b> · ${SPOT_TAG[p.tag]}</span><small>${esc(p.time)}</small></button>`).join("");
+    `<button class="spotrow" type="button" data-i="${i}"><span class="sdot ${p.tag}" style="border-color:${DAYS[day].color}${p.tag === "pick" ? ";background:" + DAYS[day].color : ""}"></span><span><b>${esc(p.name)}</b> · ${SPOT_TAG[p.tag]}</span><small>${esc(p.time)}</small></button>`).join("");
   box.querySelectorAll(".spotrow").forEach(b => b.addEventListener("click", () => {
     const [p, m] = spotMarkers[+b.dataset.i]; map.flyTo([p.lat, p.lon], Math.max(map.getZoom(), 12), {duration:.8}); m.openPopup();
   }));

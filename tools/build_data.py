@@ -11,7 +11,8 @@ def get(u):
 # ---- routes: consecutive stops in driving order; Joshua Tree is an out-and-back from Bakersfield
 ROUTE_AT = {}
 # The drive to Portland takes the coast road (CA-1 / US-101), not I-5: Mendocino, the redwoods, the Oregon coast, Cannon Beach
-VIA = {("San Jose, CA", "Portland, OR"): [(37.8078, -122.4750), (39.307, -123.799), (39.4457, -123.8053), (40.351, -123.926), (41.363, -124.023),
+VIA = {("Holbrook, AZ", "Petrified Forest National Park"): [(34.8155, -109.8669), (34.8638, -109.7918), (34.9395, -109.7563), (34.9620, -109.7989)],  # south entrance, then the park road north
+       ("San Jose, CA", "Portland, OR"): [(37.8078, -122.4750), (39.307, -123.799), (39.4457, -123.8053), (40.351, -123.926), (41.363, -124.023),
        (41.756, -124.201), (42.4071, -124.4210), (43.3665, -124.2179), (43.7022, -124.0960), (43.983, -124.100), (44.3112, -124.1040),
        (44.6368, -124.0535), (44.9582, -124.0179), (45.4562, -123.8440), (45.892, -123.961)]}
 # OSRM public-server times run about a third slower than Google Maps for these legs

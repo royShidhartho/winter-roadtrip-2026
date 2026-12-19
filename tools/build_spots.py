@@ -1,25 +1,25 @@
 """Builds spots.js: optional top spots shown with the map's "Top spots" toggle.
-Each row: day, verdict (top = top pick, maybe = if time), name, lat, lon, time needed, note.
+Each row: day, verdict (pick = Sid's own pick, top = top pick, maybe = if time), name, lat, lon, time needed, note, optional parking link.
 Coordinates checked against OpenStreetMap (Nominatim) on 2026-12-19. Edit here, then rerun."""
 import json, os, urllib.parse
 here = os.path.dirname(__file__)
 R = [
- ("2026-12-20", "top",   "Blue Hole, Santa Rosa", 34.9406, -104.6728, "15 min · 5 min off I-40", "Bright blue spring-fed pool right off the highway. A good leg-stretch about 3½ hours in."),
- ("2026-12-20", "maybe", "Albuquerque Old Town", 35.0961, -106.6697, "1 h · 15 min off I-40", "Plaza, adobe church and New Mexican food. Eat in Gallup instead if running late."),
- ("2026-12-20", "top",   "Wigwam Motel and dinosaurs", 34.9026, -110.1688, "15 min · in Holbrook", "Route 66 teepee motel and roadside dinosaurs."),
- ("2026-12-21", "top",   "Giant Logs + Rainbow Forest Museum", 34.8152, -109.8658, "45 min · south entrance", "The biggest petrified logs, on a 0.4-mile loop behind the museum."),
- ("2026-12-21", "top",   "Crystal Forest + Agate Bridge", 34.8653, -109.7892, "40 min · park road", "Glittering quartz logs on a flat loop, plus a log bridging a gully."),
- ("2026-12-21", "top",   "Blue Mesa loop", 34.9381, -109.7609, "1 h · park road", "The best walk in the park: a 1-mile trail down into blue-and-purple badlands."),
- ("2026-12-21", "top",   "Newspaper Rock + Puerco Pueblo", 34.9764, -109.7938, "35 min · park road", "Hundreds of petroglyphs and a 600-year-old pueblo."),
- ("2026-12-21", "top",   "Painted Desert Inn + Kachina Point", 35.0840, -109.7880, "30 min · north end", "Red-and-pink Painted Desert views; the north visitor center."),
- ("2026-12-21", "maybe", "Meteor Crater", 35.0271, -111.0184, "1¼ h · 6 mi off I-40", "Crater nearly a mile across. Last entry before 5 PM: leave the park by 1:30."),
- ("2026-12-22", "top",   "Horseshoe Bend", 36.8791, -111.5104, "1 h · 10 min from Antelope", "1.5-mile round-trip walk to the river bend. Paid parking."),
- ("2026-12-22", "top",   "Cameron Trading Post", 35.8770, -111.4128, "45 min · US-89", "Lunch (Navajo tacos) and gas at the turn for the Grand Canyon."),
- ("2026-12-22", "maybe", "Little Colorado River Gorge", 35.9236, -111.5653, "15 min · AZ-64", "Deep side gorge just off the road. Navajo Nation fee."),
- ("2026-12-22", "top",   "Desert View Watchtower", 36.0441, -111.8264, "30 min · east entrance", "1930s stone tower with the first big view of the canyon."),
- ("2026-12-22", "top",   "Lipan + Navajo Point", 36.0331, -111.8530, "25 min · Desert View Drive", "The widest river views, from pull-outs on the drive west."),
- ("2026-12-22", "top",   "Sunset at Mather Point", 36.0617, -112.1077, "45 min · Grand Canyon Village", "Easy parking, then leave south through Williams. Yavapai Point is next door."),
- ("2026-12-23", "top",   "Red Rock Scenic Drive (Calico I)", 36.1509, -115.4404, "1½ h · timed entry", "13-mile one-way loop: Calico I and II, then High Point Overlook."),
+# Dec 20 to Red Rock: Sid's own picks and parking links from the "Pick your trip spots" page (2026-12-19).
+ ("2026-12-20", "pick", "Blue Hole, Santa Rosa", 34.940447, -104.673239, "15 min · 5 min off I-40", "Bright blue spring-fed pool right off the highway.", "https://maps.app.goo.gl/uaDen6pkZZftYkm17"),
+ ("2026-12-21", "pick", "Painted Desert Inn + Kachina Point", 35.0845158, -109.7881035, "30 min · north end", "Red-and-pink Painted Desert views; the north visitor center.", "https://maps.app.goo.gl/TceHhqsQABQJLC7i6"),
+ ("2026-12-21", "pick", "Blue Mesa loop", 34.939453, -109.7562697, "1 h · park road", "1-mile trail down into blue-and-purple badlands.", "https://maps.app.goo.gl/LiSPm3a6JE3nTdzs7"),
+ ("2026-12-21", "pick", "Agate Bridge", 34.892627, -109.794007, "15 min · park road", "A petrified log bridging a gully.", "https://maps.app.goo.gl/YsefzPV1RVuKnJkSA"),
+ ("2026-12-21", "pick", "Crystal Forest", 34.8637689, -109.7918444, "30 min · park road", "Glittering quartz logs on a flat loop.", "https://maps.app.goo.gl/Sm7zw6DqDLCdviqu9"),
+ ("2026-12-21", "pick", "Newspaper Rock", 34.9619617, -109.7988885, "20 min · park road", "Hundreds of petroglyphs.", "https://maps.app.goo.gl/8FPVufJUAPg46Q659"),
+ ("2026-12-21", "pick", "Giant Logs", 34.8154923, -109.8669432, "45 min · south entrance", "The biggest petrified logs, on a 0.4-mile loop behind the museum.", "https://maps.app.goo.gl/WF2BbDP4aw7WQye67"),
+ ("2026-12-21", "pick", "Meteor Crater", 35.0277544, -111.0221934, "1¼ h · 6 mi off I-40", "Crater nearly a mile across. Last entry before 5 PM.", "https://maps.app.goo.gl/Ug4t1oK2D7Gj2pDh7"),
+ ("2026-12-22", "pick", "Horseshoe Bend", 36.8791, -111.5104, "1 h · 10 min from Antelope", "1.5-mile round-trip walk to the river bend. Paid parking.", ""),
+ ("2026-12-22", "pick", "Mather Point (sunset)", 36.0617153, -112.1077222, "45 min · Grand Canyon Village", "Sunset spot with easy parking.", "https://maps.app.goo.gl/HFdSJmrQ7yP25fRC7"),
+ ("2026-12-22", "pick", "Hopi Point", 36.0743964, -112.1549687, "45 min · Hermit Road", "Open to cars in December for vehicles under 22 ft, when there's no snow.", "https://maps.app.goo.gl/AnkHDSzwStL5uBtj6"),
+ ("2026-12-22", "pick", "Desert View Watchtower", 36.0440058, -111.8253721, "30 min · east entrance", "1930s stone tower with the first big view of the canyon.", "https://maps.app.goo.gl/N8MSaRskhg558EM26"),
+ ("2026-12-22", "pick", "Navajo Point", 36.0381014, -111.8378028, "15 min · Desert View Drive", "Wide river views just west of the Watchtower.", "https://maps.app.goo.gl/BGYNfidYaVTwnP7H7"),
+ ("2026-12-23", "pick", "Red Rock Canyon Overlook", 36.1171083, -115.4447558, "15 min · on NV-159", "Main overlook of the escarpment.", "https://maps.app.goo.gl/p3jHJMhLNw5UBwMs7"),
+ ("2026-12-23", "pick", "Calico 1", 36.1462998, -115.4312022, "30 min · Scenic Drive", "Red sandstone beside the first pull-out. Timed entry needed.", "https://maps.app.goo.gl/5aA4cvEczQzqpZ8u8"),
  ("2026-12-23", "top",   "Zabriskie Point", 36.4204, -116.8102, "30 min · Hwy 190", "The signature gold badlands view, a short walk up from the lot."),
  ("2026-12-23", "top",   "Badwater Basin", 36.2300, -116.7670, "1¼ h round trip · 17 mi south", "Lowest point in North America. Reopened Dec 9 after the floods."),
  ("2026-12-23", "maybe", "Devil's Golf Course", 36.2858, -116.8262, "20 min · off Badwater Rd", "Jagged salt crystals. Its side road may still be closed."),
@@ -42,7 +42,7 @@ R = [
  ("2026-12-27", "top",   "Samuel H. Boardman corridor", 42.1910, -124.3660, "45 min · day 2, Oregon", "Sea arches and stacks at pull-outs north of Brookings."),
  ("2026-12-27", "top",   "Cannon Beach, Haystack Rock", 45.8844, -123.9686, "45 min · day 2, last stop", "The big sea stack, about 1½ hours before Portland."),
 ]
-S = [dict(day=d, tag=t, name=n, lat=a, lon=o, time=tm, note=nt,
-          maps="https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(f"{a},{o}")) for d, t, n, a, o, tm, nt in R]
+S = [dict(day=d, tag=t, name=n, lat=a, lon=o, time=tm, note=nt, link=(rest[0] if rest else ""),
+          maps="https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(f"{a},{o}")) for d, t, n, a, o, tm, nt, *rest in R]
 open(os.path.join(here, "..", "spots.js"), "w").write("// Generated by tools/build_spots.py. Edit that file, then rerun it.\nwindow.SPOTS = " + json.dumps(S, indent=1, ensure_ascii=False) + ";\n")
 print(len(S), "spots")
