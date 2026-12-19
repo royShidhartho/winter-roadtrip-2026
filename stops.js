@@ -628,7 +628,7 @@ window.STOPS = [
    "Tire chains must be carried in winter and may be required even on 4-wheel drive. Rent them in Three Rivers. Check the road line: 559-565-3341.",
    "The last hour up to the General Sherman Tree is steep and winding.",
    "Christmas Day: visitor centers and the Giant Forest Museum may be closed. Pack food.",
-   "Leave by about 2 PM: Sequoia to Pacifica is 5 to 6 hours, mostly after dark."
+   "Leave by about 2 PM: Sequoia to Pacifica is about 4½ hours, mostly after dark."
   ],
   "photos": [
    {

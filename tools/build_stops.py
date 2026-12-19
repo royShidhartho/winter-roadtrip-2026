@@ -66,7 +66,7 @@ stop("Joshua Tree National Park", "2026-12-24", 34.0128, -116.1680, "park", 59, 
      ph("Joshua Tree National Park 2013.jpg", "Giant Marbles in Joshua Tree", "Joschua Tree National Park Rock formation"), q="Joshua Tree National Park West Entrance")
 stop("Sequoia National Park", "2026-12-25", 36.5647, -118.7727, "park", 40, 24, "Cold; snow on the ground in the Giant Forest",
      w("red", "yellow", "cobalt", "pink"), "Cinnamon-red trunks, dark green, and snow: red, yellow, and bright blue stand out. Skip white, brown, and green.",
-     ["Tire chains must be carried in winter and may be required even on 4-wheel drive. Rent them in Three Rivers. Check the road line: 559-565-3341.", "The last hour up to the General Sherman Tree is steep and winding.", "Christmas Day: visitor centers and the Giant Forest Museum may be closed. Pack food.", "Leave by about 2 PM: Sequoia to Pacifica is 5 to 6 hours, mostly after dark."],
+     ["Tire chains must be carried in winter and may be required even on 4-wheel drive. Rent them in Three Rivers. Check the road line: 559-565-3341.", "The last hour up to the General Sherman Tree is steep and winding.", "Christmas Day: visitor centers and the Giant Forest Museum may be closed. Pack food.", "Leave by about 2 PM: Sequoia to Pacifica is about 4½ hours, mostly after dark."],
      ph("Red Fir by Crescent Meadow.jpg", "Tharp's log.jpg", "Kaweah downValley.jpg"))
 stop("Pacifica, CA", "2026-12-25", 37.6138, -122.4869, "stay", 57, 45, "Cool, damp, windy by the water",
      w("mustard", "navy", "cream"), "Gray coast: a mustard or cream layer brightens photos.",
