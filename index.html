@@ -69,6 +69,9 @@ ul.notes{margin:0;padding-left:19px;font-size:14.5px;display:flex;flex-direction
 .btn.primary{background:var(--ink);color:var(--bg)}
 .sleep{font-size:14px;font-weight:600}
 .drive{font-size:14.5px;background:var(--bg);border-radius:8px;padding:7px 10px}
+.leg{display:flex;align-items:center;gap:8px;margin:-4px 0 -4px 26px;padding:4px 0 4px 16px;border-left:2px dashed var(--line);font-size:14px;color:var(--muted)}
+.leg b{color:var(--ink);font-weight:700}
+.leg svg{flex:none;width:16px;height:16px;fill:currentColor}
 .wxtext{font-size:14.5px}
 .van{max-width:1400px;margin:0 auto 14px;padding:0 18px}
 .van summary{cursor:pointer;font:700 15px var(--body);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
@@ -169,7 +172,7 @@ const list = document.getElementById("list"), chips = document.getElementById("c
 const map = L.map("map", {scrollWheelZoom:true});
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:18, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
 
-const fmtH = m => Math.floor(m/60) + " h" + (m%60 ? " " + String(m%60).padStart(2,"0") + " min" : "");
+const fmtH = m => m < 60 ? m + " min" : Math.floor(m/60) + " h" + (m%60 ? " " + String(m%60).padStart(2,"0") + " min" : "");
 const fmtD = mi => mi.toLocaleString() + " mi (" + Math.round(mi*1.609).toLocaleString() + " km)";
 const dayTotals = {};
 LEGS.forEach(l => {
@@ -180,6 +183,14 @@ LEGS.forEach(l => {
 });
 const legsTo = n => LEGS.filter(l => l.to_n === n), legBack = name => LEGS.find(l => l.to_n === null && l.frm === name);
 
+const isStay = name => STOPS.some(x => x.name === name && x.sleep);
+const CAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4a1 1 0 0 1-1 1h-1a2 2 0 0 1-4 0H9a2 2 0 0 1-4 0H4a1 1 0 0 1-1-1v-4a2 2 0 0 1 2-2zm2.1 0h9.8l-1.2-3.6a.6.6 0 0 0-.6-.4H8.9a.6.6 0 0 0-.6.4L7.1 11zM7 16.5a1.5 1.5 0 1 0 0-.01zm10 0a1.5 1.5 0 1 0 0-.01z"/></svg>';
+function legRow(l, day, back) {
+  const r = document.createElement("div"); r.className = "leg"; r.dataset.day = day;
+  const from = esc(l.frm) + (isStay(l.frm) && !back ? " (stay)" : "");
+  r.innerHTML = `${CAR}<span>${back ? "Drive back to " + esc(l.to) : "From " + from}: <b>${fmtD(l.mi)} · about ${fmtH(l.min)}</b></span>`;
+  return r;
+}
 const wetLine = s => `Rain or snow on ${s.precip}% of days` + (s.snow ? ` · Snow ${s.snow}%` : "");
 const markers = {}, cards = {};
 let lastDay = null;
@@ -193,6 +204,7 @@ STOPS.forEach(s => {
     list.append(h);
     if (d.warn) { const w = document.createElement("div"); w.className = "warn"; w.dataset.day = s.day; w.innerHTML = d.warn.replace("{mi}", T ? T.mi : "").replace("{h}", T ? fmtH(T.min) : ""); list.append(w); }
   }
+  legsTo(s.n).forEach(l => list.append(legRow(l, s.day)));
   const c = document.createElement("article"); c.className = "card"; c.dataset.day = s.day; c.id = "stop-" + s.n;
   c.innerHTML = `
     <button class="head" aria-expanded="false" aria-controls="body-${s.n}">
@@ -216,6 +228,7 @@ STOPS.forEach(s => {
       </div>
     </div>`;
   list.append(c); cards[s.n] = c;
+  if (legBack(s.name)) list.append(legRow(legBack(s.name), s.day, true));
   c.querySelector(".head").addEventListener("click", () => select(s.n, !c.classList.contains("open"), true));
   const m = L.marker([s.lat, s.lon], {title:s.name, icon:L.divIcon({className:"", iconSize:[28,28], iconAnchor:[14,14], html:`<div class="pin" style="background:${d.color};width:28px;height:28px">${s.n}</div>`})}).addTo(map);
   m.on("click", () => { select(s.n, true, false); cards[s.n].scrollIntoView({behavior:"smooth", block:"start"}); });
