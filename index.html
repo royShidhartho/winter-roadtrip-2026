@@ -79,6 +79,20 @@ ul.notes{margin:0;padding-left:19px;font-size:14.5px;display:flex;flex-direction
 .van ul{margin:10px 0 0;padding-left:22px;font-size:14.5px;display:flex;flex-direction:column;gap:5px;max-width:80ch}
 .pin{border-radius:50%;color:#fff;font:700 12px/24px var(--display);text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.5)}
 .pin.sel{outline:3px solid #18223a;outline-offset:1px}
+.spotbtn{display:inline-flex;align-items:center;gap:7px;font:700 14.5px var(--body);color:var(--ink);background:var(--panel);border:2px solid #e07a12;padding:7px 15px 7px 11px;border-radius:999px;min-height:44px;cursor:pointer}
+.spotbtn[aria-pressed="true"]{background:#e07a12;color:#fff}
+.spotbtn:focus-visible,.spotrow:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sdot{width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid;box-shadow:0 1px 3px rgba(0,0,0,.45)}
+.sdot.maybe{border-style:dotted;background:#fffbe8}
+.spots{background:var(--panel);border:1.5px dashed #e07a12;border-radius:12px;padding:10px 12px}
+body:not(.spots-on) .spots{display:none!important}
+.spots h3{margin:0 0 6px;font:700 14px var(--body);color:var(--muted)}
+.spotrow{display:grid;grid-template-columns:16px minmax(0,1fr);gap:4px 10px;align-items:start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:8px 2px;color:var(--ink);font:400 14.5px var(--body);cursor:pointer;min-height:44px}
+.spotrow:first-of-type{border-top:0}
+.spotrow .sdot{margin-top:3px;width:14px;height:14px;border-width:3px}
+.spotrow b{font-weight:700}
+.spotrow small{grid-column:2;color:var(--muted);font-size:13.5px}
+.spotpop b{display:block;font-size:14.5px}.spotpop p{margin:4px 0}.spotpop a{font-weight:700}
 .chk{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;font:700 14.5px var(--body);color:#fff;background:#18223a;border:0;padding:7px 15px 7px 11px;border-radius:999px;min-height:44px;cursor:pointer}
 :root[data-theme="dark"] .chk{background:#e9edf6;color:#18223a}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chk{background:#e9edf6;color:#18223a}}
@@ -122,6 +136,7 @@ footer{max-width:1400px;margin:0 auto;padding:0 18px 40px;color:var(--muted);fon
   <p class="sub">Dec 20, 2026 to Jan 2, 2027 · 18 stops · tap a stop for weather, photos, and what to wear</p>
   <div class="hbtns">
   <button class="chk" id="chkroads" type="button"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 2h2v4h-2zM11 9h2v6h-2zM11 18h2v4h-2zM3 22 8 2h2L5 22zM21 22 16 2h-2l5 20z"/></svg>Check roads</button>
+  <button class="spotbtn" id="spotsbtn" type="button" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 14.9 8.6 22 9.3l-5.4 4.8 1.6 7L12 17.4 5.8 21.1l1.6-7L2 9.3l7.1-.7z"/></svg><span>Show top spots</span></button>
   <a class="bio" href="plants.html"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 3c-9 0-15 4-15 12 0 1.6.4 3 1 4.2C7.8 14.6 11 11.4 15 9.6c-3.3 2.3-6 5.7-7.4 10.2 1.1.5 2.3.7 3.6.7C18 20.5 21 13 20 3z"/></svg>Biodiversity: plants on the route</a>
   </div>
   <div class="chips" id="chips" role="group" aria-label="Filter by day"></div>
@@ -149,6 +164,7 @@ footer{max-width:1400px;margin:0 auto;padding:0 18px 40px;color:var(--muted);fon
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="stops.js"></script>
 <script src="routes.js"></script>
+<script src="spots.js"></script>
 <script>
 const DAYS = {
   "2026-12-20": {label:"Sun, Dec 20", sub:"Lubbock to Holbrook", color:"#b8407a"},
@@ -247,9 +263,40 @@ function select(n, open, fly) {
   if (open && fly) map.flyTo([s.lat, s.lon], Math.max(map.getZoom(), 8), {duration:.8});
 }
 
+// Top spots: an optional layer of extra stops, shown with the "Top spots" button.
+const spotLayer = L.layerGroup(), spotMarkers = [], SPOT_TAG = {top:"Top pick", maybe:"If time"};
+SPOTS.forEach(p => {
+  const col = DAYS[p.day].color;
+  const m = L.marker([p.lat, p.lon], {title:p.name, icon:L.divIcon({className:"", iconSize:[16,16], iconAnchor:[8,8], html:`<div class="sdot ${p.tag}" style="border-color:${col}"></div>`})})
+    .bindTooltip(esc(p.name)).bindPopup(`<div class="spotpop"><b>${esc(p.name)}</b>${SPOT_TAG[p.tag]} · ${esc(p.time)}<p>${esc(p.note)}</p><a href="${esc(p.maps)}" target="_blank" rel="noopener">Google Maps</a></div>`);
+  m.addTo(spotLayer); spotMarkers.push([p, m]);
+});
+[...new Set(SPOTS.map(p => p.day))].forEach(day => {
+  const box = document.createElement("div"); box.className = "spots"; box.dataset.day = day;
+  const ps = SPOTS.map((p, i) => [p, i]).filter(([p]) => p.day === day);
+  box.innerHTML = `<h3>Top spots on ${esc(DAYS[day].label)} (${ps.length})</h3>` + ps.map(([p, i]) =>
+    `<button class="spotrow" type="button" data-i="${i}"><span class="sdot ${p.tag}" style="border-color:${DAYS[day].color}"></span><span><b>${esc(p.name)}</b> · ${SPOT_TAG[p.tag]}</span><small>${esc(p.time)}</small></button>`).join("");
+  box.querySelectorAll(".spotrow").forEach(b => b.addEventListener("click", () => {
+    const [p, m] = spotMarkers[+b.dataset.i]; map.flyTo([p.lat, p.lon], Math.max(map.getZoom(), 12), {duration:.8}); m.openPopup();
+  }));
+  const els = [...list.children].filter(el => el.dataset.day === day), last = els[els.length - 1];
+  last ? last.after(box) : list.append(box);
+});
+let spotsOn = false, curDay = "";
+function setSpots(on) {
+  spotsOn = on; document.body.classList.toggle("spots-on", on);
+  const b = document.getElementById("spotsbtn"); b.setAttribute("aria-pressed", on); b.querySelector("span").textContent = on ? "Hide top spots" : "Show top spots";
+  on ? spotLayer.addTo(map) : spotLayer.remove();
+  try { localStorage.setItem("trip-spots", on ? "1" : "0"); } catch (e) {}
+  filter(curDay);
+}
+document.getElementById("spotsbtn").addEventListener("click", () => setSpots(!spotsOn));
+
 function filter(day) {
+  curDay = day || "";
+  spotMarkers.forEach(([p, m]) => m.setOpacity(!day || p.day === day ? 1 : .3));
   [...list.children].forEach(el => el.style.display = (!day || el.dataset.day === day) ? "" : "none");
-  const shown = STOPS.filter(s => !day || s.day === day);
+  const shown = [...STOPS, ...(spotsOn ? SPOTS : [])].filter(s => !day || s.day === day);
   Object.entries(markers).forEach(([k, m]) => m.setOpacity(!day || STOPS[k-1].day === day ? 1 : .3));
   map.fitBounds(L.latLngBounds(shown.map(s => [s.lat, s.lon])).pad(.15), {maxZoom:10});
   chips.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", (b.dataset.day || "") === (day || "")));
@@ -260,6 +307,7 @@ function filter(day) {
   b.addEventListener("click", () => filter(k)); chips.append(b);
 });
 filter(""); select(1, true, false);
+try { if (localStorage.getItem("trip-spots") === "1") setSpots(true); } catch (e) {}
 { const mi = LEGS.reduce((a, l) => a + l.mi, 0), mn = LEGS.reduce((a, l) => a + l.min, 0);
   document.getElementById("tot").textContent = fmtD(mi) + " and about " + Math.round(mn/60) + " hours on the road in total";
   document.getElementById("gal").textContent = Math.round(mi / 15 / 10) * 10; }
