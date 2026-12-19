@@ -2,11 +2,11 @@
 window.STOPS = [
  {
   "name": "Lubbock, TX",
-  "day": "2026-12-21",
+  "day": "2026-12-20",
   "lat": 33.5779,
   "lon": -101.8552,
   "kind": "start",
-  "hi": 15,
+  "hi": 14,
   "lo": -3,
   "sky": "Sunny, dry, windy",
   "wear": [
@@ -25,7 +25,7 @@ window.STOPS = [
   ],
   "why": "A long car day: comfortable layers. Rust and denim suit the plains light at sunrise.",
   "notes": [
-   "Leave before sunrise: Petrified Forest closes around 5 PM and it is the longest leg of the day.",
+   "About 7 to 8 hours to Holbrook. Petrified Forest waits for tomorrow morning, so no rush to beat the park gates.",
    "Time zone changes to Mountain time in New Mexico (gain 1 hour)."
   ],
   "photos": [
@@ -47,6 +47,54 @@ window.STOPS = [
   "n": 1,
   "precip": 6,
   "snow": 1
+ },
+ {
+  "name": "Holbrook, AZ",
+  "day": "2026-12-20",
+  "lat": 34.9022,
+  "lon": -110.1582,
+  "kind": "stay",
+  "hi": 10,
+  "lo": -8,
+  "sky": "Cold, dry, clear nights",
+  "wear": [
+   [
+    "Denim",
+    "#4a6f9c"
+   ],
+   [
+    "Mustard",
+    "#d9a520"
+   ],
+   [
+    "Cream",
+    "#efe3c8"
+   ]
+  ],
+  "why": "A rest stop on Route 66: comfortable layers.",
+  "notes": [
+   "Petrified Forest is close: the south entrance (Rainbow Forest) is about 20 minutes away on US-180.",
+   "Nights drop well below freezing at 1,550 m (5,100 ft). Fill the tank here; services inside the park are few."
+  ],
+  "photos": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wigwam_Motel%2C_Holbrook%2C_AZ_2023-10-05.jpg/960px-Wigwam_Motel%2C_Holbrook%2C_AZ_2023-10-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Wigwam_Motel,_Holbrook,_AZ_2023-10-05.jpg",
+    "credit": "Schwerdf",
+    "license": "CC BY 4.0"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Dinosaurs_of_Holbrook%2C_AZ.jpg/960px-Dinosaurs_of_Holbrook%2C_AZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dinosaurs_of_Holbrook,_AZ.jpg",
+    "credit": "Eden Aviv",
+    "license": "CC0"
+   }
+  ],
+  "sleep": "Airbnb, Dec 20 to 21",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Holbrook%2C%20AZ",
+  "n": 2,
+  "precip": 7,
+  "snow": 0
  },
  {
   "name": "Petrified Forest National Park",
@@ -78,7 +126,7 @@ window.STOPS = [
   "why": "The Painted Desert is red, pink, and lavender. Teal, blue, and white stand out; red and brown blend in.",
   "notes": [
    "Park road gates close in late afternoon; last entry is earlier. Check hours on the day.",
-   "28-mile park road runs north to south; exit at the south end onto US-180 toward Holbrook, then I-40 to Flagstaff."
+   "From Holbrook, enter at the south end (US-180) and drive the 28-mile park road north; it ends at I-40, which goes west to Flagstaff."
   ],
   "photos": [
    {
@@ -102,7 +150,7 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Petrified%20Forest%20National%20Park",
-  "n": 2,
+  "n": 3,
   "precip": 13,
   "snow": 0
  },
@@ -136,7 +184,7 @@ window.STOPS = [
   "why": "Snow and dark pines: warm red and mustard look best. Skip white outerwear in snow.",
   "notes": [
    "Elevation 2,100 m (7,000 ft): nights well below freezing. Pack real winter coats, gloves, and hats.",
-   "Roads can be icy in the morning."
+   "Roads can be icy in the morning, and Dec 22 starts before sunrise to reach Antelope Canyon by 9 AM."
   ],
   "photos": [
    {
@@ -154,9 +202,59 @@ window.STOPS = [
   ],
   "sleep": "Airbnb, Dec 21 to 22",
   "maps": "https://www.google.com/maps/search/?api=1&query=Flagstaff%2C%20AZ",
-  "n": 3,
+  "n": 4,
   "precip": 16,
   "snow": 11
+ },
+ {
+  "name": "Antelope Canyon",
+  "day": "2026-12-22",
+  "lat": 36.8619,
+  "lon": -111.3743,
+  "kind": "sight",
+  "hi": 7,
+  "lo": -3,
+  "sky": "Cold outside; the slot is shaded and still",
+  "wear": [
+   [
+    "White",
+    "#f5f3ec"
+   ],
+   [
+    "Cobalt blue",
+    "#1f4fb5"
+   ],
+   [
+    "Black",
+    "#1c1c1c"
+   ]
+  ],
+  "why": "The canyon walls glow orange and red: white, cobalt, or black stand out. Avoid orange and red.",
+  "notes": [
+   "Tour slot at 9 AM. Use the check-in address on the booking (Upper and Lower canyons check in at different places) and arrive 30 minutes early.",
+   "Flagstaff to Antelope Canyon is about 2 h 30 min on US-89 with no stops: leave by 6 AM, before sunrise, and allow for ice.",
+   "Arizona time: Page and the Navajo Nation are on the same clock in December.",
+   "Bags are usually not allowed in the canyon; phones are fine."
+  ],
+  "photos": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Upper_Antelope_Canyon_03_2013.jpg/960px-Upper_Antelope_Canyon_03_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Upper_Antelope_Canyon_03_2013.jpg",
+    "credit": "Tuxyso",
+    "license": "CC BY-SA 3.0"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Lower_Antelope_Canyon_November_2018_006.jpg/960px-Lower_Antelope_Canyon_November_2018_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Lower_Antelope_Canyon_November_2018_006.jpg",
+    "credit": "King of Hearts",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
+  "sleep": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Antelope%20Canyon%2C%20Page%2C%20AZ",
+  "n": 5,
+  "precip": 14,
+  "snow": 6
  },
  {
   "name": "Grand Canyon National Park (South Rim)",
@@ -188,7 +286,8 @@ window.STOPS = [
   "why": "The canyon is layered orange and red with a haze of blue. Cobalt, teal, and yellow separate you from the rock.",
   "notes": [
    "Rim paths can be icy; wear shoes with grip.",
-   "Leave east on Desert View Drive (AZ-64) toward Cameron to reach Page without backtracking."
+   "Leave south on AZ-64 to Williams, then I-40 and US-93 to Las Vegas. Sunset is about 5:15 PM, so most of that drive is in the dark.",
+   "From Page, US-89 to Cameron, then AZ-64 in at the east (Desert View) entrance: Desert View Drive has the overlooks on the way to Grand Canyon Village."
   ],
   "photos": [
    {
@@ -212,216 +311,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Grand%20Canyon%20National%20Park%20%28South%20Rim%29",
-  "n": 4,
+  "n": 6,
   "precip": 11,
   "snow": 6
- },
- {
-  "name": "Horseshoe Bend",
-  "day": "2026-12-22",
-  "lat": 36.8791,
-  "lon": -111.5104,
-  "kind": "sight",
-  "hi": 7,
-  "lo": -3,
-  "sky": "Cool, sunny, breezy at the rim",
-  "wear": [
-   [
-    "White",
-    "#f5f3ec"
-   ],
-   [
-    "Yellow",
-    "#f4cf2b"
-   ],
-   [
-    "Turquoise",
-    "#22b3b0"
-   ],
-   [
-    "Coral",
-    "#f0705a"
-   ]
-  ],
-  "why": "Orange cliffs around a green river. White and yellow pop on the rim; turquoise echoes the water.",
-  "notes": [
-   "City of Page parking fee (about $10 per car). 1.5-mile round-trip walk.",
-   "Reached from the Grand Canyon by Desert View Drive and US-89."
-  ],
-  "photos": [
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Grand_Canyon_Horseshoe_Bend.jpg/960px-Grand_Canyon_Horseshoe_Bend.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Horseshoe_Bend.jpg",
-    "credit": "Thomas Wolf, www.foto-tw.de",
-    "license": "CC BY-SA 3.0"
-   },
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Horse_Shoe_Bend_Hike.jpg/960px-Horse_Shoe_Bend_Hike.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Horse_Shoe_Bend_Hike.jpg",
-    "credit": "Drums600",
-    "license": "CC BY-SA 4.0"
-   }
-  ],
-  "sleep": null,
-  "maps": "https://www.google.com/maps/search/?api=1&query=Horseshoe%20Bend",
-  "n": 5,
-  "precip": 9,
-  "snow": 4
- },
- {
-  "name": "Page, AZ (1501 Coppermine Rd)",
-  "day": "2026-12-22",
-  "lat": 36.9,
-  "lon": -111.458,
-  "kind": "sight",
-  "hi": 7,
-  "lo": -3,
-  "sky": "Cool, sunny",
-  "wear": [
-   [
-    "White",
-    "#f5f3ec"
-   ],
-   [
-    "Turquoise",
-    "#22b3b0"
-   ],
-   [
-    "Mustard",
-    "#d9a520"
-   ]
-  ],
-  "why": "Sandstone and desert sky: light, bright colors read well.",
-  "notes": [
-   "Pin is approximate: I could not confirm what is at 1501 Coppermine Rd. Tap the Google Maps button for the exact spot.",
-   "Good place for fuel and food before the long drive west."
-  ],
-  "photos": [
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Page%2C_Arizona.JPG/960px-Page%2C_Arizona.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Page,_Arizona.JPG",
-    "credit": "PRA",
-    "license": "CC BY 2.5"
-   },
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Glen_Canyon_Dam_MC.jpg/960px-Glen_Canyon_Dam_MC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Glen_Canyon_Dam_MC.jpg",
-    "credit": "Christian Mehlführer, User:Chmehl",
-    "license": "CC BY 2.5"
-   }
-  ],
-  "sleep": null,
-  "maps": "https://www.google.com/maps/search/?api=1&query=1501%20Coppermine%20Rd%2C%20Page%2C%20AZ%2086040",
-  "n": 6,
-  "precip": 13,
-  "snow": 4
- },
- {
-  "name": "The Wave (Coyote Buttes North)",
-  "day": "2026-12-22",
-  "lat": 36.9959,
-  "lon": -112.0062,
-  "kind": "sight",
-  "hi": 6,
-  "lo": -6,
-  "sky": "Cold, sunny; no shade or water",
-  "wear": [
-   [
-    "White",
-    "#f5f3ec"
-   ],
-   [
-    "Cobalt blue",
-    "#1f4fb5"
-   ],
-   [
-    "Turquoise",
-    "#22b3b0"
-   ],
-   [
-    "Black",
-    "#1c1c1c"
-   ]
-  ],
-  "why": "The rock is striped red, orange, and cream. Solid white, blue, or black gives the cleanest photos.",
-  "notes": [
-   "PERMIT REQUIRED and checked by rangers. Advance lottery is 4 months ahead; the daily lottery is entered 2 days before from the Page/Kanab area on the Recreation.gov app. Without a permit already in hand, this stop cannot happen on Dec 22.",
-   "6.4-mile round-trip hike with no marked trail, 3 to 4 hours, from Wire Pass on an unpaved road.",
-   "Alternative with no permit: Toadstool Hoodoos, right on US-89 between Page and Kanab (1.8-mile round trip)."
-  ],
-  "photos": [
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/TheWave_1600pixels.jpg/960px-TheWave_1600pixels.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:TheWave_1600pixels.jpg",
-    "credit": "Gb11111",
-    "license": "CC0"
-   },
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Wave_Panorama.jpg/960px-Wave_Panorama.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Wave_Panorama.jpg",
-    "credit": "Matthew Alan Festa",
-    "license": "CC BY-SA 4.0"
-   },
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Landscape-Arizona-Wave-Jan-2008-Web-003472.jpg/960px-Landscape-Arizona-Wave-Jan-2008-Web-003472.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Landscape-Arizona-Wave-Jan-2008-Web-003472.jpg",
-    "credit": "Gleb Tarro",
-    "license": "CC BY-SA 4.0"
-   }
-  ],
-  "sleep": null,
-  "maps": "https://www.google.com/maps/search/?api=1&query=The%20Wave%20Trail%2C%20Kanab%2C%20UT%2084741",
-  "n": 7,
-  "precip": 14,
-  "snow": 9
- },
- {
-  "name": "Lake Mead National Recreation Area",
-  "day": "2026-12-22",
-  "lat": 36.0106,
-  "lon": -114.796,
-  "kind": "park",
-  "hi": 14,
-  "lo": 3,
-  "sky": "Mild, sunny",
-  "wear": [
-   [
-    "White",
-    "#f5f3ec"
-   ],
-   [
-    "Coral",
-    "#f0705a"
-   ],
-   [
-    "Yellow",
-    "#f4cf2b"
-   ]
-  ],
-  "why": "Deep blue water against pale desert hills: white and warm brights contrast both.",
-  "notes": [
-   "You will likely arrive after sunset (about 4:30 PM); consider moving this to the morning of Dec 23.",
-   "Time zone changes to Pacific time in Nevada (gain 1 hour)."
-  ],
-  "photos": [
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lake_Mead_1.jpg/960px-Lake_Mead_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Lake_Mead_1.jpg",
-    "credit": "No machine-readable author provided. Kjkolb assumed (based o",
-    "license": "CC BY 2.5"
-   },
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/LakeMead-redstone.jpg/960px-LakeMead-redstone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:LakeMead-redstone.jpg",
-    "credit": "No machine-readable author provided. Nebular110 assumed (bas",
-    "license": "CC BY 2.5"
-   }
-  ],
-  "sleep": null,
-  "maps": "https://www.google.com/maps/search/?api=1&query=Lake%20Mead%20National%20Recreation%20Area",
-  "n": 8,
-  "precip": 17,
-  "snow": 0
  },
  {
   "name": "Las Vegas, NV",
@@ -429,7 +321,7 @@ window.STOPS = [
   "lat": 36.1147,
   "lon": -115.1728,
   "kind": "stay",
-  "hi": 14,
+  "hi": 13,
   "lo": 3,
   "sky": "Mild days, cold nights",
   "wear": [
@@ -452,7 +344,8 @@ window.STOPS = [
   ],
   "why": "Neon at night: black with one bright or metallic piece looks sharp on the Strip.",
   "notes": [
-   "Staying in North Las Vegas, about 20 minutes from the Strip.",
+   "Staying in North Las Vegas, about 20 minutes from the Strip. Expect to arrive late in the evening.",
+   "Time zone changes to Pacific time in Nevada (gain 1 hour).",
    "Evenings drop to about 3 °C; bring a jacket for walking the Strip."
   ],
   "photos": [
@@ -477,7 +370,7 @@ window.STOPS = [
   ],
   "sleep": "Airbnb in North Las Vegas, Dec 22 to 23",
   "maps": "https://www.google.com/maps/search/?api=1&query=Las%20Vegas%2C%20NV",
-  "n": 9,
+  "n": 7,
   "precip": 14,
   "snow": 0
  },
@@ -535,7 +428,7 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Red%20Rock%20Canyon%20National%20Conservation%20Area",
-  "n": 10,
+  "n": 8,
   "precip": 20,
   "snow": 0
  },
@@ -593,7 +486,7 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Death%20Valley%20National%20Park",
-  "n": 11,
+  "n": 9,
   "precip": 10,
   "snow": 0
  },
@@ -622,7 +515,7 @@ window.STOPS = [
   ],
   "why": "A rest stop: comfortable layers.",
   "notes": [
-   "Two nights here. Tule fog can cut visibility to near zero in the morning; drive slowly."
+   "Two nights here: Joshua Tree is a day trip on Dec 24. Tule fog can cut visibility to near zero in the morning; drive slowly."
   ],
   "photos": [
    {
@@ -640,17 +533,76 @@ window.STOPS = [
   ],
   "sleep": "Airbnb, Dec 23 to 25",
   "maps": "https://www.google.com/maps/search/?api=1&query=Bakersfield%2C%20CA",
-  "n": 12,
+  "n": 10,
   "precip": 26,
   "snow": 0
  },
  {
-  "name": "Sequoia National Park",
+  "name": "Joshua Tree National Park",
   "day": "2026-12-24",
+  "lat": 34.0128,
+  "lon": -116.168,
+  "kind": "park",
+  "hi": 12,
+  "lo": 1,
+  "sky": "Mild, sunny days; cold after sunset",
+  "wear": [
+   [
+    "Cobalt blue",
+    "#1f4fb5"
+   ],
+   [
+    "Red",
+    "#c8232c"
+   ],
+   [
+    "White",
+    "#f5f3ec"
+   ],
+   [
+    "Teal",
+    "#12808a"
+   ]
+  ],
+  "why": "Tan boulders and gray-green Joshua trees: cobalt, red, and white stand out against the rock.",
+  "notes": [
+   "Day trip from Bakersfield and back: a long day in the car (see the day total). Leave early; sunset is about 4:40 PM.",
+   "Enter at the west entrance (town of Joshua Tree). Hidden Valley, Barker Dam, and Keys View are close to it.",
+   "Christmas Eve: the park is open; visitor centers may close early. No food or fuel inside the park."
+  ],
+  "photos": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Joshua_Tree_National_Park_2013.jpg/960px-Joshua_Tree_National_Park_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_2013.jpg",
+    "credit": "Tuxyso",
+    "license": "CC BY-SA 3.0"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Giant_Marbles_in_Joshua_Tree_National_Park.jpg/960px-Giant_Marbles_in_Joshua_Tree_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Giant_Marbles_in_Joshua_Tree_National_Park.jpg",
+    "credit": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Joschua_Tree_National_Park_Rock_formation_near_Barker_Dam_2013.jpg/960px-Joschua_Tree_National_Park_Rock_formation_near_Barker_Dam_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Joschua_Tree_National_Park_Rock_formation_near_Barker_Dam_2013.jpg",
+    "credit": "Tuxyso",
+    "license": "CC BY-SA 3.0"
+   }
+  ],
+  "sleep": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Joshua%20Tree%20National%20Park%20West%20Entrance",
+  "n": 11,
+  "precip": 27,
+  "snow": 3
+ },
+ {
+  "name": "Sequoia National Park",
+  "day": "2026-12-25",
   "lat": 36.5647,
   "lon": -118.7727,
   "kind": "park",
-  "hi": 7,
+  "hi": 6,
   "lo": -4,
   "sky": "Cold; snow on the ground in the Giant Forest",
   "wear": [
@@ -675,7 +627,8 @@ window.STOPS = [
   "notes": [
    "Tire chains must be carried in winter and may be required even on 4-wheel drive. Rent them in Three Rivers. Check the road line: 559-565-3341.",
    "The last hour up to the General Sherman Tree is steep and winding.",
-   "Christmas Eve: visitor center hours are short."
+   "Christmas Day: visitor centers and the Giant Forest Museum may be closed. Pack food.",
+   "Leave by about 2 PM: Sequoia to Pacifica is 5 to 6 hours, mostly after dark."
   ],
   "photos": [
    {
@@ -699,120 +652,9 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Sequoia%20National%20Park",
-  "n": 13,
-  "precip": 36,
-  "snow": 21
- },
- {
-  "name": "Big Sur, CA",
-  "day": "2026-12-25",
-  "lat": 36.3715,
-  "lon": -121.9018,
-  "kind": "sight",
-  "hi": 15,
-  "lo": 6,
-  "sky": "Cool; rain and wind are possible",
-  "wear": [
-   [
-    "Red",
-    "#c8232c"
-   ],
-   [
-    "Mustard",
-    "#d9a520"
-   ],
-   [
-    "White",
-    "#f5f3ec"
-   ],
-   [
-    "Orange",
-    "#ee7a1c"
-   ]
-  ],
-  "why": "Blue-gray ocean and green cliffs: red, mustard, and orange stand out even under cloud.",
-  "notes": [
-   "Route from Bakersfield runs by Paso Robles and Monterey.",
-   "Highway 1 often has storm closures south of Big Sur; check Caltrans QuickMap that morning. Bixby Bridge is reachable from the north (Carmel).",
-   "Christmas Day: most restaurants and shops are closed. Pack food."
-  ],
-  "photos": [
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Bixby_Bridge_por_Gustavo_Gerdel.jpg/960px-Bixby_Bridge_por_Gustavo_Gerdel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Bixby_Bridge_por_Gustavo_Gerdel.jpg",
-    "credit": "Ggerdel - Photo by: Gustavo Gerdel",
-    "license": "CC BY-SA 4.0"
-   },
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/McWay_Falls_04-17-2009.jpg/960px-McWay_Falls_04-17-2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:McWay_Falls_04-17-2009.jpg",
-    "credit": "Brocken Inaglory",
-    "license": "CC BY-SA 3.0"
-   },
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Central_Californian_Coastline%2C_Big_Sur_-_May_2013.jpg/960px-Central_Californian_Coastline%2C_Big_Sur_-_May_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Central_Californian_Coastline,_Big_Sur_-_May_2013.jpg",
-    "credit": "Diliff",
-    "license": "CC BY-SA 3.0"
-   }
-  ],
-  "sleep": null,
-  "maps": "https://www.google.com/maps/search/?api=1&query=Bixby%20Creek%20Bridge%2C%20Big%20Sur%2C%20CA",
-  "n": 14,
-  "precip": 37,
-  "snow": 0
- },
- {
-  "name": "Natural Bridges State Beach",
-  "day": "2026-12-25",
-  "lat": 36.9503,
-  "lon": -122.0575,
-  "kind": "sight",
-  "hi": 15,
-  "lo": 5,
-  "sky": "Cool, breezy",
-  "wear": [
-   [
-    "Orange",
-    "#ee7a1c"
-   ],
-   [
-    "Yellow",
-    "#f4cf2b"
-   ],
-   [
-    "Coral",
-    "#f0705a"
-   ],
-   [
-    "White",
-    "#f5f3ec"
-   ]
-  ],
-  "why": "Monarch butterflies winter here and the sunsets are gold: orange, yellow, and coral match the scene.",
-  "notes": [
-   "Monarch butterflies cluster in the eucalyptus grove from mid-October through January.",
-   "Sunset about 4:55 PM, a good time for the rock arch."
-  ],
-  "photos": [
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2025-08-11_15_22_42_The_last_remaining_natural_bridge_at_Natural_Bridges_State_Beach_in_Santa_Cruz%2C_Santa_Cruz_County%2C_California.jpg/960px-2025-08-11_15_22_42_The_last_remaining_natural_bridge_at_Natural_Bridges_State_Beach_in_Santa_Cruz%2C_Santa_Cruz_County%2C_California.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:2025-08-11_15_22_42_The_last_remaining_natural_bridge_at_Natural_Bridges_State_Beach_in_Santa_Cruz,_Santa_Cruz_County,_California.jpg",
-    "credit": "Famartin",
-    "license": "CC BY-SA 4.0"
-   },
-   {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2025-08-11_16_34_37_The_beach_and_the_last_remaining_natural_bridge_at_Natural_Bridges_State_Beach_in_Santa_Cruz%2C_Santa_Cruz_County%2C_California.jpg/960px-2025-08-11_16_34_37_The_beach_and_the_last_remaining_natural_bridge_at_Natural_Bridges_State_Beach_in_Santa_Cruz%2C_Santa_Cruz_County%2C_California.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:2025-08-11_16_34_37_The_beach_and_the_last_remaining_natural_bridge_at_Natural_Bridges_State_Beach_in_Santa_Cruz,_Santa_Cruz_County,_California.jpg",
-    "credit": "Famartin",
-    "license": "CC BY-SA 4.0"
-   }
-  ],
-  "sleep": null,
-  "maps": "https://www.google.com/maps/search/?api=1&query=Natural%20Bridges%20State%20Beach%2C%20Santa%20Cruz%2C%20CA",
-  "n": 15,
-  "precip": 43,
-  "snow": 0
+  "n": 12,
+  "precip": 39,
+  "snow": 24
  },
  {
   "name": "Pacifica, CA",
@@ -839,7 +681,7 @@ window.STOPS = [
   ],
   "why": "Gray coast: a mustard or cream layer brightens photos.",
   "notes": [
-   "20 minutes south of San Francisco."
+   "20 minutes south of San Francisco. Expect to arrive late on Christmas night."
   ],
   "photos": [
    {
@@ -857,7 +699,7 @@ window.STOPS = [
   ],
   "sleep": "Airbnb, Dec 25 to 26",
   "maps": "https://www.google.com/maps/search/?api=1&query=Pacifica%2C%20CA",
-  "n": 16,
+  "n": 13,
   "precip": 36,
   "snow": 0
  },
@@ -915,7 +757,7 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Golden%20Gate%20Bridge%20Welcome%20Center%2C%20San%20Francisco",
-  "n": 17,
+  "n": 14,
   "precip": 40,
   "snow": 0
  },
@@ -949,7 +791,7 @@ window.STOPS = [
   "why": "A dark green and brown forest with low light: red, yellow, and white keep you visible in photos.",
   "notes": [
    "Parking or shuttle reservation is required in advance (gomuirwoods.com). No cell signal at the park.",
-   "From here the trip takes the coast road (CA-1 and US-101) to Portland: about two days of driving, with Crescent City near the halfway point."
+   "Muir Woods to San Jose is about 1 h 30 min; leave before the evening traffic."
   ],
   "photos": [
    {
@@ -967,13 +809,61 @@ window.STOPS = [
   ],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Muir%20Woods%20National%20Monument",
-  "n": 18,
+  "n": 15,
   "precip": 43,
   "snow": 0
  },
  {
-  "name": "Portland, OR",
+  "name": "San Jose, CA",
   "day": "2026-12-26",
+  "lat": 37.3382,
+  "lon": -121.8863,
+  "kind": "stay",
+  "hi": 14,
+  "lo": 6,
+  "sky": "Mild; showers possible",
+  "wear": [
+   [
+    "Navy",
+    "#1d2f55"
+   ],
+   [
+    "Mustard",
+    "#d9a520"
+   ],
+   [
+    "Cream",
+    "#efe3c8"
+   ]
+  ],
+  "why": "A city night: easy layers.",
+  "notes": [
+   "Pin is downtown San Jose; tap Google Maps for the Airbnb.",
+   "From here the trip takes the coast road (CA-1 and US-101) to Portland: about two days of driving, with Crescent City near the halfway point."
+  ],
+  "photos": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/San_Jose_California_Skyline.jpg/960px-San_Jose_California_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Jose_California_Skyline.jpg",
+    "credit": "Michael from San Jose, California, USA",
+    "license": "CC BY 2.0"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/California_downtown_San_Jose_street_scene.JPG/960px-California_downtown_San_Jose_street_scene.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:California_downtown_San_Jose_street_scene.JPG",
+    "credit": "Tomwsulcer",
+    "license": "CC0"
+   }
+  ],
+  "sleep": "Airbnb, Dec 26 to 27",
+  "maps": "https://www.google.com/maps/search/?api=1&query=San%20Jose%2C%20CA",
+  "n": 16,
+  "precip": 40,
+  "snow": 0
+ },
+ {
+  "name": "Portland, OR",
+  "day": "2026-12-27",
   "lat": 45.5152,
   "lon": -122.6784,
   "kind": "stay",
@@ -1000,7 +890,7 @@ window.STOPS = [
   ],
   "why": "Gray skies and evergreen: mustard and red rain jackets look great. Waterproof shoes matter more than color.",
   "notes": [
-   "Base for the week, Dec 26 to Jan 2.",
+   "Base until Jan 2. Leaving San Jose on Dec 27 with a night on the coast puts arrival on Dec 28.",
    "Day-trip ideas: Columbia River Gorge and Multnomah Falls (40 min), Cannon Beach (1 h 30 min), Mt. Hood (1 h 30 min; carry chains).",
    "Winter storms can close stretches of US-101 with slides or flooding; check Caltrans QuickMap and Oregon TripCheck before the drive north."
   ],
@@ -1030,9 +920,9 @@ window.STOPS = [
     "license": "CC BY-SA 3.0"
    }
   ],
-  "sleep": "Portland area, Dec 26 to Jan 2",
+  "sleep": "Portland area, until Jan 2",
   "maps": "https://www.google.com/maps/search/?api=1&query=Portland%2C%20OR",
-  "n": 19,
+  "n": 17,
   "precip": 67,
   "snow": 11
  },
@@ -1042,7 +932,7 @@ window.STOPS = [
   "lat": 45.5898,
   "lon": -122.5951,
   "kind": "end",
-  "hi": 7,
+  "hi": 8,
   "lo": 2,
   "sky": "Rain likely",
   "wear": [
@@ -1062,7 +952,7 @@ window.STOPS = [
   "photos": [],
   "sleep": null,
   "maps": "https://www.google.com/maps/search/?api=1&query=Portland%20International%20Airport",
-  "n": 20,
+  "n": 18,
   "precip": 73,
   "snow": 9
  }

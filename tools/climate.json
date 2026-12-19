@@ -1,9 +1,16 @@
 {
  "Lubbock, TX": {
-  "hi": 59,
+  "hi": 58,
   "lo": 33,
   "precip": 6,
   "snow": 1,
+  "n": 70
+ },
+ "Holbrook, AZ": {
+  "hi": 50,
+  "lo": 26,
+  "precip": 7,
+  "snow": 0,
   "n": 70
  },
  "Petrified Forest National Park": {
@@ -20,6 +27,13 @@
   "snow": 11,
   "n": 70
  },
+ "Antelope Canyon": {
+  "hi": 45,
+  "lo": 31,
+  "precip": 14,
+  "snow": 6,
+  "n": 70
+ },
  "Grand Canyon National Park (South Rim)": {
   "hi": 44,
   "lo": 26,
@@ -27,36 +41,8 @@
   "snow": 6,
   "n": 70
  },
- "Horseshoe Bend": {
-  "hi": 45,
-  "lo": 31,
-  "precip": 9,
-  "snow": 4,
-  "n": 70
- },
- "Page, AZ (1501 Coppermine Rd)": {
-  "hi": 45,
-  "lo": 31,
-  "precip": 13,
-  "snow": 4,
-  "n": 70
- },
- "The Wave (Coyote Buttes North)": {
-  "hi": 42,
-  "lo": 27,
-  "precip": 14,
-  "snow": 9,
-  "n": 70
- },
- "Lake Mead National Recreation Area": {
-  "hi": 58,
-  "lo": 42,
-  "precip": 17,
-  "snow": 0,
-  "n": 70
- },
  "Las Vegas, NV": {
-  "hi": 57,
+  "hi": 56,
   "lo": 41,
   "precip": 14,
   "snow": 0,
@@ -83,25 +69,18 @@
   "snow": 0,
   "n": 70
  },
+ "Joshua Tree National Park": {
+  "hi": 54,
+  "lo": 42,
+  "precip": 27,
+  "snow": 3,
+  "n": 70
+ },
  "Sequoia National Park": {
-  "hi": 44,
-  "lo": 26,
-  "precip": 36,
-  "snow": 21,
-  "n": 70
- },
- "Big Sur, CA": {
-  "hi": 59,
-  "lo": 51,
-  "precip": 37,
-  "snow": 0,
-  "n": 70
- },
- "Natural Bridges State Beach": {
-  "hi": 59,
-  "lo": 46,
-  "precip": 43,
-  "snow": 0,
+  "hi": 42,
+  "lo": 25,
+  "precip": 39,
+  "snow": 24,
   "n": 70
  },
  "Pacifica, CA": {
@@ -125,16 +104,23 @@
   "snow": 0,
   "n": 70
  },
+ "San Jose, CA": {
+  "hi": 57,
+  "lo": 43,
+  "precip": 40,
+  "snow": 0,
+  "n": 70
+ },
  "Portland, OR": {
   "hi": 45,
-  "lo": 35,
+  "lo": 36,
   "precip": 67,
   "snow": 11,
   "n": 70
  },
  "Portland International Airport (PDX)": {
-  "hi": 45,
-  "lo": 35,
+  "hi": 46,
+  "lo": 36,
   "precip": 73,
   "snow": 9,
   "n": 70

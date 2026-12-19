@@ -94,7 +94,7 @@ function drawSeki(rows, err) {
   if (err) {
     Object.values(ROADGEO).forEach(line => L.polyline(line, {color: COL.gray, weight: 7, opacity: .9, dashArray: "6 6"}).addTo(layer)
       .bindPopup(`<b>Could not read the NPS page.</b><br>Call ${HOTLINE} (press 1, then 1).`));
-    return `<div class="verdict" style="--c:${COL.gray}"><span>Sequoia day trip route</span><b>Could not read</b>
+    return `<div class="verdict" style="--c:${COL.gray}"><span>Sequoia route (Dec 25)</span><b>Could not read</b>
       <p>The NPS page did not load or its layout changed. Call the road hotline ${HOTLINE} (press 1, then 1), or <a href="${SEKI_URL}" target="_blank" rel="noopener">open the official page</a>.</p></div>`;
   }
   const bySeg = {}; rows.forEach(r => { if (r.seg) bySeg[r.seg] = r; });
@@ -110,7 +110,7 @@ function drawSeki(rows, err) {
   });
   const seg = r => `<li>${dot(r.level)}<span><b>${e(r.name)}</b> <span class="rhead" style="color:${COL[r.level]}">${e(r.head)}</span>${r.detail ? `<br><span class="rdet">${e(r.detail)}</span>` : ""}</span></li>`;
   const drawn = rows.filter(r => r.seg), other = rows.filter(r => !r.seg);
-  return `<div class="verdict" style="--c:${COL[v]}"><span>Sequoia day trip route: Ash Mountain entrance to Giant Forest and the Sherman Tree</span><b>${e(verdictWord)}</b>
+  return `<div class="verdict" style="--c:${COL[v]}"><span>Sequoia route (Dec 25): Ash Mountain entrance to Giant Forest and the Sherman Tree</span><b>${e(verdictWord)}</b>
       <p>${mine.map(r => `${dot(r.level)}${e(r.name)}: ${e(r.head)}`).join("<br>")}</p>
       <button class="btn small" id="showseki">Show Sequoia roads on the map</button></div>
     <details class="rsec" open><summary>Sequoia and Kings Canyon roads (${drawn.length} on the map)</summary><ul class="rlist">${drawn.map(seg).join("")}</ul></details>

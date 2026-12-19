@@ -8,16 +8,16 @@ def get(u):
         try: return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "trip-map-builder/1.0"}), timeout=60))
         except Exception as e: print("retry", e); time.sleep(5 * (k + 1))
     raise SystemExit("failed " + u)
-# ---- routes: consecutive stops in driving order; Sequoia is an out-and-back from Bakersfield
-ROUTE_AT = {"The Wave (Coyote Buttes North)": (37.0191, -112.0247)}  # route to the Wire Pass trailhead
+# ---- routes: consecutive stops in driving order; Joshua Tree is an out-and-back from Bakersfield
+ROUTE_AT = {}
 # The drive to Portland takes the coast road (CA-1 / US-101), not I-5: Mendocino, the redwoods, the Oregon coast, Cannon Beach
-VIA = {("Muir Woods National Monument", "Portland, OR"): [(39.307, -123.799), (39.4457, -123.8053), (40.351, -123.926), (41.363, -124.023),
+VIA = {("San Jose, CA", "Portland, OR"): [(37.8078, -122.4750), (39.307, -123.799), (39.4457, -123.8053), (40.351, -123.926), (41.363, -124.023),
        (41.756, -124.201), (42.4071, -124.4210), (43.3665, -124.2179), (43.7022, -124.0960), (43.983, -124.100), (44.3112, -124.1040),
        (44.6368, -124.0535), (44.9582, -124.0179), (45.4562, -123.8440), (45.892, -123.961)]}
 pts = []
 for i, s in enumerate(S):
     pts.append(s)
-    if s["name"].startswith("Sequoia"): pts.append(dict(S[i - 1], back=True))
+    if s["name"].startswith("Joshua Tree"): pts.append(dict(S[i - 1], back=True))
 legs = []
 for a, b in zip(pts, pts[1:]):
     (la, lo_), (lb, lob) = [ROUTE_AT.get(x["name"], (x["lat"], x["lon"])) for x in (a, b)]

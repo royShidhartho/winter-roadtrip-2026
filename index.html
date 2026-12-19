@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Winter Road Trip 2026</title>
-<meta name="description" content="Family road trip map: Lubbock to Portland, Dec 21 to Jan 2. Stops, weather, photos, and what to wear.">
+<meta name="description" content="Family road trip map: Lubbock to Portland, Dec 20 to Jan 2. Stops, weather, photos, and what to wear.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
@@ -116,7 +116,7 @@ footer{max-width:1400px;margin:0 auto;padding:0 18px 40px;color:var(--muted);fon
 <body>
 <header>
   <h1>Winter Road Trip: Lubbock to Portland</h1>
-  <p class="sub">Dec 21, 2026 to Jan 2, 2027 · 20 stops · tap a stop for weather, photos, and what to wear</p>
+  <p class="sub">Dec 20, 2026 to Jan 2, 2027 · 18 stops · tap a stop for weather, photos, and what to wear</p>
   <div class="hbtns">
   <button class="chk" id="chkroads" type="button"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 2h2v4h-2zM11 9h2v6h-2zM11 18h2v4h-2zM3 22 8 2h2L5 22zM21 22 16 2h-2l5 20z"/></svg>Check roads</button>
   <a class="bio" href="plants.html"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 3c-9 0-15 4-15 12 0 1.6.4 3 1 4.2C7.8 14.6 11 11.4 15 9.6c-3.3 2.3-6 5.7-7.4 10.2 1.1.5 2.3.7 3.6.7C18 20.5 21 13 20 3z"/></svg>Biodiversity: plants on the route</a>
@@ -148,15 +148,18 @@ footer{max-width:1400px;margin:0 auto;padding:0 18px 40px;color:var(--muted);fon
 <script src="routes.js"></script>
 <script>
 const DAYS = {
-  "2026-12-21": {label:"Mon, Dec 21", sub:"Lubbock to Flagstaff", color:"#c2336b"},
-  "2026-12-22": {label:"Tue, Dec 22", sub:"Flagstaff to Las Vegas", color:"#e07a12",
-    warn:"<b>This day is too full.</b> Every stop listed adds up to {mi} miles and about {h} on the road, and there are under 10 hours of daylight (sunrise 7:30 AM, sunset 5:15 PM). Pick the Grand Canyon plus Horseshoe Bend, and plan to reach Las Vegas after dark."},
+  "2026-12-20": {label:"Sun, Dec 20", sub:"Lubbock to Holbrook", color:"#b8407a"},
+  "2026-12-21": {label:"Mon, Dec 21", sub:"Petrified Forest, then Flagstaff", color:"#c2336b"},
+  "2026-12-22": {label:"Tue, Dec 22", sub:"Antelope Canyon, Grand Canyon, Las Vegas", color:"#e07a12",
+    warn:"<b>Long day:</b> {mi} miles and about {h} on the road, with under 10 hours of daylight (sunrise about 7:30 AM, sunset 5:15 PM). Leave Flagstaff by 6 AM for the 9 AM Antelope Canyon slot; expect to reach Las Vegas well after dark."},
   "2026-12-23": {label:"Wed, Dec 23", sub:"Las Vegas to Bakersfield", color:"#8a5cd0"},
-  "2026-12-24": {label:"Thu, Dec 24", sub:"Sequoia day trip", color:"#1f8a5b"},
-  "2026-12-25": {label:"Fri, Dec 25", sub:"Bakersfield to Pacifica by the coast", color:"#1c7fc4",
-    warn:"<b>Christmas Day:</b> many restaurants, shops, and visitor centers are closed. Fuel up and pack food."},
-  "2026-12-26": {label:"Sat, Dec 26", sub:"San Francisco, then the coast road to Oregon", color:"#0c8f98",
-    warn:"<b>Two days of driving:</b> the coast road (CA-1 and US-101) is {mi} miles and about {h} on the road. Stopping overnight on the coast (Crescent City is near halfway) means reaching Portland on Dec 27, one night after the Portland stay begins."},
+  "2026-12-24": {label:"Thu, Dec 24", sub:"Joshua Tree day trip", color:"#b5651d",
+    warn:"<b>Long round trip:</b> Bakersfield to Joshua Tree and back is {mi} miles and about {h} on the road. Leave at first light to have a few hours in the park before the 4:40 PM sunset."},
+  "2026-12-25": {label:"Fri, Dec 25", sub:"Sequoia, then Pacifica", color:"#1f8a5b",
+    warn:"<b>Christmas Day:</b> {mi} miles and about {h} on the road. Many restaurants, shops, and visitor centers are closed; fuel up and pack food."},
+  "2026-12-26": {label:"Sat, Dec 26", sub:"San Francisco and Muir Woods, then San Jose", color:"#1c7fc4"},
+  "2026-12-27": {label:"Sun, Dec 27", sub:"The coast road to Oregon", color:"#0c8f98",
+    warn:"<b>Two days of driving:</b> the coast road (CA-1 and US-101) is {mi} miles and about {h} on the road. Stopping overnight on the coast (Crescent City is near halfway) means reaching Portland on Dec 28."},
   "2027-01-02": {label:"Sat, Jan 2", sub:"Fly home from Portland", color:"#4b5a7a"}
 };
 const WMO = c => c===0?"Clear":c<=2?"Partly cloudy":c===3?"Cloudy":c<=48?"Fog":c<=57?"Drizzle":c<=67?"Rain":c<=77?"Snow":c<=82?"Rain showers":c<=86?"Snow showers":"Thunderstorms";

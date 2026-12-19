@@ -1,6 +1,6 @@
 # Winter Road Trip 2026
 
-Family itinerary map: Lubbock, TX to Portland, OR, Dec 21 to Jan 2.
+Family itinerary map: Lubbock, TX to Portland, OR, Dec 20 to Jan 2.
 
 Open the site: https://royshidhartho.github.io/winter-roadtrip-2026/
 
